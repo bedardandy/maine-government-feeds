@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0f5e6a3a9f13e471@fed-meb-cmecf-entries.maine-government-feeds
+DTSTAMP:20261129T202825Z
+DTSTART;VALUE=DATE:20261129
+SUMMARY:[Federal Maine-Related] 26-20296 Melody J. Cote and Jeffrey R. Day
+DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
+ nsent] 24\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101726
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101726
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a097e6ba4bb83229@fed-meb-cmecf-entries.maine-government-feeds
 DTSTAMP:20261127T211205Z
 DTSTART;VALUE=DATE:20261127
@@ -571,18 +582,6 @@ SUMMARY:[Federal Maine-Related] 21-20145 Kenneth A. Johnson and Linda H. J
 DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
  nsent] 55\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98614
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98614
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f3ca434c23e4e30f@fed-meb-cmecf-entries.maine-government-feeds
-DTSTAMP:20260924T213026Z
-DTSTART;VALUE=DATE:20260924
-SUMMARY:[Federal Maine-Related] 25-20305 Artstock d/b/a Artist & Craftsman
-  Supply
-DESCRIPTION:Type: bk Office: 2 Chapter: 11  [Response] (\n412\n)\nhttps://
- ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101193
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101193
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

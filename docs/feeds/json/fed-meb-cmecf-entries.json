@@ -6,6 +6,19 @@
   "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101726#0f5e6a3a9f13e471",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101726",
+      "title": "26-20296 Melody J. Cote and Jeffrey R. Day",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 24",
+      "date_published": "2026-11-29T19:31:52+00:00",
+      "_first_seen": "2026-11-29T20:28:25.111611+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 24",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101724#a097e6ba4bb83229",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101724",
       "title": "26-20295 Shannon L. Johnson",
@@ -696,19 +709,6 @@
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",
         "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101193#f3ca434c23e4e30f",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101193",
-      "title": "25-20305 Artstock d/b/a Artist & Craftsman Supply",
-      "content_text": "Type: bk Office: 2 Chapter: 11  [Response] (\n412\n)",
-      "date_published": "2026-09-24T18:44:54+00:00",
-      "_first_seen": "2026-09-24T21:30:26.561906+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005614563?de_seq_num=1567&amp;caseid=101193&amp;pdf_header=\">412</a>)",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
       ]
     }
   ]
