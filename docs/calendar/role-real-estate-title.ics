@@ -24,6 +24,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:7b8c71e8c06f6617@role-real-estate-title.maine-government-feeds
+DTSTAMP:20261201T015433Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:[Curated Role Feeds] 2:26-cv-00588 SMIALEK v. DIRIGO PROPERTY SOLU
+ TIONS INC
+DESCRIPTION:[Procedural Order Re: Removal of Case] (\n3\n)\nhttps://ecf.me
+ d.uscourts.gov/cgi-bin/DktRpt.pl?71652
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71652
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bb512363e6a6afbc@role-real-estate-title.maine-government-feeds
 DTSTAMP:20261126T080941Z
 DTSTART;VALUE=DATE:20261126
@@ -1214,20 +1226,6 @@ DESCRIPTION:This page's content changed since the last check. Visit the pa
  LOSED SEPTEMBER 7\, 2026.\nhttps://sagadahoccountyme.gov/departments/regis
  try_of_deeds.php
 URL:https://sagadahoccountyme.gov/departments/registry_of_deeds.php
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0fa550e3ca813319@role-real-estate-title.maine-government-feeds
-DTSTAMP:20260908T210826Z
-DTSTART;VALUE=DATE:20260908
-SUMMARY:[Curated Role Feeds] Page updated: Kennebec County Registry of Dee
- ds
-DESCRIPTION:This page's content changed since the last check. Visit the pa
- ge directly to review the update.\n\nWhat changed (text excerpt):\nRemoved
- :\n  - County offices will be closed Monday\, September 7\n  - th\n  - for
-  Labor Day\nhttps://kennebec.gov/deeds/
-URL:https://kennebec.gov/deeds/
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
