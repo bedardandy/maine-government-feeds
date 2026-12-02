@@ -6,6 +6,45 @@
   "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101512#55cb5725711f946c",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101512",
+      "title": "26-20170 RM Ferrante LLC",
+      "content_text": "Type: bk Office: 2 Chapter: 11  [Response] (\n129\n)",
+      "date_published": "2026-12-01T19:59:32+00:00",
+      "_first_seen": "2026-12-02T02:11:37.618557+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005638390?caseid=101512&amp;pdf_header=&amp;de_seq_num=581\">129</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101564#b06a4a38c223d7d4",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101564",
+      "title": "26-20208 Margaret E. Daly",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 23",
+      "date_published": "2026-12-01T06:56:52+00:00",
+      "_first_seen": "2026-12-02T02:11:37.618557+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 23",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101290#a823955cbe0817cf",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101290",
+      "title": "26-20050 Meghan L Faulkner",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 49",
+      "date_published": "2026-12-01T03:00:53+00:00",
+      "_first_seen": "2026-12-02T02:11:37.618557+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 49",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755#74891049509a0aca",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755",
       "title": "26-02020 Ford v. Beliveau et al",
@@ -15,7 +54,8 @@
       "content_html": "Type: ap Office: 2 Chapter:  Trustee: Ford, Edmond J. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005637895?caseid=101755&amp;pdf_header=&amp;de_seq_num=93\">18</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ],
       "_meta": {
         "docket": [
@@ -33,7 +73,8 @@
       "content_html": "Type: ap Office: 2 Chapter:   [Answer to Complaint] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005637885?de_seq_num=19&amp;caseid=101851&amp;pdf_header=\">4</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ],
       "_meta": {
         "docket": [
@@ -51,7 +92,8 @@
       "content_html": "Type: ap Office: 2 Chapter:   [Answer to Complaint] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005637834?pdf_header=&amp;caseid=101852&amp;de_seq_num=20\">4</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ],
       "_meta": {
         "docket": [
@@ -676,48 +718,6 @@
       "date_published": "2026-10-03T12:37:14+00:00",
       "_first_seen": "2026-10-03T16:16:14.092458+00:00",
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 36",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101587#c5b730fa6f6a073d",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101587",
-      "title": "26-10135 George S Gilbert",
-      "content_text": "Type: bk Office: 1 Chapter: 12 Trustee: Mawhinney, David A. [Response] (\n25\n)",
-      "date_published": "2026-10-02T03:20:52+00:00",
-      "_first_seen": "2026-10-02T05:32:47.103534+00:00",
-      "content_html": "Type: bk Office: 1 Chapter: 12 Trustee: Mawhinney, David A. [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005617249?caseid=101587&amp;de_seq_num=97&amp;pdf_header=\">25</a>)",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100680#06a037dcb4d882a1",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100680",
-      "title": "25-10029 Todd Nickles",
-      "content_text": "Type: bk Office: 1 Chapter: 12 Trustee: Dudley, Andrew M. [Response] (\n143\n)",
-      "date_published": "2026-10-02T01:43:13+00:00",
-      "_first_seen": "2026-10-02T05:32:47.103534+00:00",
-      "content_html": "Type: bk Office: 1 Chapter: 12 Trustee: Dudley, Andrew M. [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005617228?de_seq_num=559&amp;pdf_header=&amp;caseid=100680\">143</a>)",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101704#886ce8ffa9d3c939",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101704",
-      "title": "26-20281 Byron J. Bouchard",
-      "content_text": "Type: bk Office: 2 Chapter: 11 Trustee: Gray, Stephen S [Objection] (\n34\n)",
-      "date_published": "2026-09-29T20:13:54+00:00",
-      "_first_seen": "2026-09-29T22:13:45.476229+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 11 Trustee: Gray, Stephen S [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005616266?pdf_header=&amp;caseid=101704&amp;de_seq_num=139\">34</a>)",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",

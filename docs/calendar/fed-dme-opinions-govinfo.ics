@@ -25,6 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:960b54a341a45533@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261202T021118Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:[Federal Maine-Related] 24-386 - DEUTSCHE BANK NATIONAL TRUST COMP
+ ANY v. BEAVIS
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00386/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00386/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:37ba732811dd61ca@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261126T212809Z
 DTSTART;VALUE=DATE:20261126
@@ -626,19 +639,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00043/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00043/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bf28f8f928a66784@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261014T213943Z
-DTSTART;VALUE=DATE:20261014
-SUMMARY:[Federal Maine-Related] 25-146 - UNITED STATES DEPARTMENT OF AGRIC
- ULTURE v. FLYNN et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00146/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00146/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
