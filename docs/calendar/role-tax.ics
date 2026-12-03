@@ -24,6 +24,34 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:98b802855d8a70ca@role-tax.maine-government-feeds
+DTSTAMP:20261203T070433Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:[Curated Role Feeds] CFPB Expands Financial Education Resources to
+  Support Families’ Use of Trump Accounts
+DESCRIPTION:Today the CFPB announced the release of five new family activi
+ ties designed to help parents and caregivers talk with children about savi
+ ng\, investing\, and planning for the future through tax-advantaged Trump 
+ Accounts.\nhttps://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-
+ financial-education-resources-to-support-families-use-of-trump-accounts/
+URL:https://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-financi
+ al-education-resources-to-support-families-use-of-trump-accounts/
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:396397c1f2865f0b@role-tax.maine-government-feeds
+DTSTAMP:20261203T070425Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:[Curated Role Feeds] 1:25-cv-00459 KORRAPATI v. UNITED STATES OF A
+ MERICA DEPARTMENT OF TREASURY INTERNAL REVENUE SERVICE
+DESCRIPTION:[Order on Motion to Intervene]\nhttps://ecf.med.uscourts.gov/c
+ gi-bin/DktRpt.pl?68910
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68910
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:99df053ff7b1164e@role-tax.maine-government-feeds
 DTSTAMP:20261126T080942Z
 DTSTART;VALUE=DATE:20261127
@@ -1420,35 +1448,6 @@ DESCRIPTION:This page's content changed since the last check. Visit the pa
  \nhttps://www.franklincountymaine.gov/county-operations/registry-of-deeds/
 URL:https://www.franklincountymaine.gov/county-operations/registry-of-deed
  s/
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ec9c5f7796d01f31@role-tax.maine-government-feeds
-DTSTAMP:20260730T194858Z
-DTSTART;VALUE=DATE:20260730
-SUMMARY:[Curated Role Feeds] Page updated: Maine Revenue Services Tax Retu
- rn Forms
-DESCRIPTION:This page's content changed since the last check. Visit the pa
- ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
- n  + Composite Filing of Maine Income Tax for Nonresident Owners\n  + (104
- 0C-ME)\n  + Partnership Audit Return (PAR)\nRemoved:\n  - Composite Filing
-  of Maine Income Tax for Nonresident Owners and Partnership Audit Return (
- 1040C-ME)\nhttps://www.maine.gov/revenue/tax-return-forms
-URL:https://www.maine.gov/revenue/tax-return-forms
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:30a8a4f6f539c32c@role-tax.maine-government-feeds
-DTSTAMP:20260720T195510Z
-DTSTART;VALUE=DATE:20260814
-SUMMARY:[Curated Role Feeds] 825 Tribal Member Income from Sources on Trib
- al Land (PDF)
-DESCRIPTION:https://www.maine.gov/revenue/sites/maine.gov.revenue/files/in
- line-files/Proposed_Rule_825_July_2026.pdf
-URL:https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-fil
- es/Proposed_Rule_825_July_2026.pdf
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

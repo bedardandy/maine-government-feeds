@@ -25,6 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:c255e60e87c80a87@fed-meb-local-rules.maine-government-feeds
+DTSTAMP:20261203T070424Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:[Federal Maine-Related] Page updated: U.S. Bankruptcy Court\, Dist
+ rict of Maine — Local Rules
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + Local Rules (effective December 1\, 2026)\n  + Local Rules (effective
+  12/1/2025 through 11/30/2026)\nRemoved:\n  - Local Rules (effective Decem
+ ber 1\, 2025)\n  - Summary of Changes to Local Bankruptcy Rules\nhttps://w
+ ww.meb.uscourts.gov/local-rules
+URL:https://www.meb.uscourts.gov/local-rules
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:156ce506267317f4@fed-meb-local-rules.maine-government-feeds
 DTSTAMP:20260721T141930Z
 DTSTART;VALUE=DATE:20260721

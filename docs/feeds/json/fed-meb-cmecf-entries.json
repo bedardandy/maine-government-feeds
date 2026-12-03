@@ -6,6 +6,19 @@
   "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98867#d72d1b10fed72d4f",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98867",
+      "title": "21-10296 Anthony B Andrews",
+      "content_text": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 30",
+      "date_published": "2026-12-02T15:27:37+00:00",
+      "_first_seen": "2026-12-03T07:04:26.174084+00:00",
+      "content_html": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 30",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101512#55cb5725711f946c",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101512",
       "title": "26-20170 RM Ferrante LLC",
@@ -15,7 +28,8 @@
       "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005638390?caseid=101512&amp;pdf_header=&amp;de_seq_num=581\">129</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:business-corporate"
       ]
     },
     {
@@ -28,7 +42,8 @@
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 23",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ]
     },
     {
@@ -41,7 +56,8 @@
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 49",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ]
     },
     {
@@ -259,10 +275,10 @@
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101216#72e04d75897ec5fe",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101216",
       "title": "26-20001 James E. Dillon",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 53",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 58",
       "date_published": "2026-10-27T13:32:50+00:00",
       "_first_seen": "2026-09-29T05:41:10.222106+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 53",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 58",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",
@@ -704,20 +720,6 @@
       "date_published": "2026-10-05T15:30:16+00:00",
       "_first_seen": "2026-10-06T00:02:29.876892+00:00",
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 42",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101298#9afa398501a7ef6f",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101298",
-      "title": "26-20055 Michael Benny Arsenault and Sherrie Claire Arsenault",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 36",
-      "date_published": "2026-10-03T12:37:14+00:00",
-      "_first_seen": "2026-10-03T16:16:14.092458+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 36",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",

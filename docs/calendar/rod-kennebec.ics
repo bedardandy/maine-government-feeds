@@ -24,6 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:893ce4dcd0147312@rod-kennebec.maine-government-feeds
+DTSTAMP:20261203T070405Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:[Registries of Deeds] Page updated: Kennebec County Registry of De
+ eds
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + County offices will be closed Friday\, December 25\n  + for Christmas
+ \nRemoved:\n  - County offices will be closed Thursday and Friday\, Novemb
+ er 26\n  - and 27\n  - th\n  - in observance of Thanksgiving\nhttps://kenn
+ ebec.gov/deeds/
+URL:https://kennebec.gov/deeds/
+CATEGORIES:Registries of Deeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ddd01797104fdc55@rod-kennebec.maine-government-feeds
 DTSTAMP:20261123T235020Z
 DTSTART;VALUE=DATE:20261123

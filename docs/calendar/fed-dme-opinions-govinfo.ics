@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:68ccba3eebd74e51@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261203T070417Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:[Federal Maine-Related] 25-466 - DEAL v. MCCLOUD et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00466/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00466/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46a7a4e660f2a72b@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261203T070417Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:[Federal Maine-Related] 26-529 - PAUL DAVIS RESTORATION INC v. PIO
+ US BIRD LLC et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00529/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00529/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:960b54a341a45533@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261202T021118Z
 DTSTART;VALUE=DATE:20261201
@@ -614,31 +639,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00510/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00510/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c4269e70c7032dff@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261016T042751Z
-DTSTART;VALUE=DATE:20261016
-SUMMARY:[Federal Maine-Related] 26-460 - ALBERT v. AMAZON.COM SERVICES LLC
-  et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00460/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00460/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1dd15f4c2750e131@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261016T042751Z
-DTSTART;VALUE=DATE:20261016
-SUMMARY:[Federal Maine-Related] 26-043 - USA v. BISHOP
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00043/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00043/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

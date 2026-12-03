@@ -24,6 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:98b802855d8a70ca@role-consumer-protection.maine-government-feeds
+DTSTAMP:20261203T070433Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:[Curated Role Feeds] CFPB Expands Financial Education Resources to
+  Support Families’ Use of Trump Accounts
+DESCRIPTION:Today the CFPB announced the release of five new family activi
+ ties designed to help parents and caregivers talk with children about savi
+ ng\, investing\, and planning for the future through tax-advantaged Trump 
+ Accounts.\nhttps://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-
+ financial-education-resources-to-support-families-use-of-trump-accounts/
+URL:https://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-financi
+ al-education-resources-to-support-families-use-of-trump-accounts/
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ea1b8d52ce5809bd@role-consumer-protection.maine-government-feeds
 DTSTAMP:20261125T213910Z
 DTSTART;VALUE=DATE:20261125
@@ -1728,18 +1744,6 @@ DESCRIPTION:This page's content changed since the last check. Visit the pa
  nhttps://www.franklincountymaine.gov/county-operations/registry-of-deeds/
 URL:https://www.franklincountymaine.gov/county-operations/registry-of-deed
  s/
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b88360bd6d75c159@role-consumer-protection.maine-government-feeds
-DTSTAMP:20260802T083530Z
-DTSTART;VALUE=DATE:20260505
-SUMMARY:[Curated Role Feeds] 5/5/2026: Maine Judicial Branch Warns of Scam
-  Texts Sending Fake "Final Enforcement Notices" for Traffic-related Offens
- es
-DESCRIPTION:https://www.courts.maine.gov/news/article.html?id=13348211
-URL:https://www.courts.maine.gov/news/article.html?id=13348211
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
