@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:cb1de2b34f3e91f9@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261204T075304Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:[Federal Maine-Related] 26-528 - BAXTER v. DISCOVERY
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00528/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00528/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:68ccba3eebd74e51@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261203T070417Z
 DTSTART;VALUE=DATE:20261202
@@ -627,18 +639,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00360/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00360/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ec92119b0f813ea3@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261010T054805Z
-DTSTART;VALUE=DATE:20261016
-SUMMARY:[Federal Maine-Related] 26-510 - ROSADO v. TRUMP et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00510/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00510/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -6,6 +6,32 @@
   "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101878#0b4f4b1a1c0db2ce",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101878",
+      "title": "26-10254 Bryan Raymond Kelley",
+      "content_text": "Type: bk Office: 1 Chapter: 12 Trustee: Mawhinney, David A. [Objection] (\n20\n)",
+      "date_published": "2026-12-04T03:40:04+00:00",
+      "_first_seen": "2026-12-04T07:53:12.896255+00:00",
+      "content_html": "Type: bk Office: 1 Chapter: 12 Trustee: Mawhinney, David A. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639346?caseid=101878&amp;pdf_header=&amp;de_seq_num=96\">20</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101914#4a4b09487c217c18",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101914",
+      "title": "26-20385 Nelson Property Services, Inc.",
+      "content_text": "Type: bk Office: 2 Chapter: 11  [Response] (\n29\n)",
+      "date_published": "2026-12-03T21:51:06+00:00",
+      "_first_seen": "2026-12-04T07:53:12.896255+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639334?pdf_header=&amp;de_seq_num=125&amp;caseid=101914\">29</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98867#d72d1b10fed72d4f",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98867",
       "title": "21-10296 Anthony B Andrews",
@@ -15,7 +41,8 @@
       "content_html": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 30",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ]
     },
     {
@@ -692,34 +719,6 @@
       "date_published": "2026-10-05T21:35:32+00:00",
       "_first_seen": "2026-10-06T00:02:29.876892+00:00",
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 15",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98689#2d034a0baade03ee",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98689",
-      "title": "21-10219 Jennifer Lynn Perez Quiles and Wandick Perez Quiles",
-      "content_text": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 88",
-      "date_published": "2026-10-05T16:20:37+00:00",
-      "_first_seen": "2026-10-06T00:02:29.876892+00:00",
-      "content_html": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 88",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100020#cc63e1a5cd35deeb",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100020",
-      "title": "23-20268 Jeremy C Kasten and Kimberly C Kasten",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 42",
-      "date_published": "2026-10-05T15:30:16+00:00",
-      "_first_seen": "2026-10-06T00:02:29.876892+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 42",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",

@@ -25,6 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0fbcec0bfd4ef1ce@fed-ca1-opinions.maine-government-feeds
+DTSTAMP:20261204T075256Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:[Federal Maine-Related] 25-1440 Sundaramurthy v. Abbott Vascular\,
+  Inc.
+DESCRIPTION:[ Published ]\nOriginating Case Number:4:21-cv-40055-MRG\nDist
+ rict Court of MA\, Worcester\n[\nPDF\n] [\nAdditional Case Information\n]\
+ n[ Issued:12/03/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/files/opnfi
+ les/25-1440P-01A.pdf
+URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1440P-01A.pdf
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1e92b464341306be@fed-ca1-opinions.maine-government-feeds
 DTSTAMP:20261203T070410Z
 DTSTART;VALUE=DATE:20261202
@@ -674,20 +688,6 @@ DESCRIPTION:[ Errata ]\nOriginating Case Number:1:21-cr-10343-NMG-2\nDistr
  \n[ Issued:09/25/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/files/opnf
  iles/25-1443E-01A.pdf
 URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1443E-01A.pdf
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3463a7cc39836bf5@fed-ca1-opinions.maine-government-feeds
-DTSTAMP:20260923T212937Z
-DTSTART;VALUE=DATE:20260923
-SUMMARY:[Federal Maine-Related] 25-1749 FOMB v. U.S. Bank National Associa
- tion
-DESCRIPTION:[ Published ]\nOriginating Case Number:3:17-bk-04780-LTS\nDist
- rict Court of Puerto Rico\, San Juan\n[\nPDF\n] [\nAdditional Case Informa
- tion\n]\n[ Issued:09/23/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/fil
- es/opnfiles/25-1745P-01A.pdf
-URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1745P-01A.pdf
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
