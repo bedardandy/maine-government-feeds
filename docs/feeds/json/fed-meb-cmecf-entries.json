@@ -6,16 +6,35 @@
   "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101786#95f4f597f87e5132",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101786",
+      "title": "26-02021 DiBiase et al v. Duchaine",
+      "content_text": "Type: ap Office: 2 Chapter:   [Answer to Complaint] (\n8\n)",
+      "date_published": "2026-12-04T17:25:40+00:00",
+      "_first_seen": "2026-12-04T20:46:03.752295+00:00",
+      "content_html": "Type: ap Office: 2 Chapter:   [Answer to Complaint] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639570?de_seq_num=38&amp;pdf_header=&amp;caseid=101786\">8</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "26-02021"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101878#0b4f4b1a1c0db2ce",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101878",
       "title": "26-10254 Bryan Raymond Kelley",
       "content_text": "Type: bk Office: 1 Chapter: 12 Trustee: Mawhinney, David A. [Objection] (\n20\n)",
       "date_published": "2026-12-04T03:40:04+00:00",
       "_first_seen": "2026-12-04T07:53:12.896255+00:00",
-      "content_html": "Type: bk Office: 1 Chapter: 12 Trustee: Mawhinney, David A. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639346?caseid=101878&amp;pdf_header=&amp;de_seq_num=96\">20</a>)",
+      "content_html": "Type: bk Office: 1 Chapter: 12 Trustee: Mawhinney, David A. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639346?caseid=101878&amp;de_seq_num=96&amp;pdf_header=\">20</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ]
     },
     {
@@ -25,10 +44,11 @@
       "content_text": "Type: bk Office: 2 Chapter: 11  [Response] (\n29\n)",
       "date_published": "2026-12-03T21:51:06+00:00",
       "_first_seen": "2026-12-04T07:53:12.896255+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639334?pdf_header=&amp;de_seq_num=125&amp;caseid=101914\">29</a>)",
+      "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639334?caseid=101914&amp;pdf_header=&amp;de_seq_num=125\">29</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:real-estate-title"
       ]
     },
     {
@@ -705,20 +725,6 @@
       "date_published": "2026-10-05T22:45:37+00:00",
       "_first_seen": "2026-10-06T00:02:29.876892+00:00",
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 23",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101646#b43b20d67b3d9ed5",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101646",
-      "title": "26-20246 Annessa A Moreno",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 15",
-      "date_published": "2026-10-05T21:35:32+00:00",
-      "_first_seen": "2026-10-06T00:02:29.876892+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 15",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",

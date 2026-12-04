@@ -24,6 +24,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1d73e4db75b35686@role-environmental-land-use.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Curated Role Feeds] 2:26-cv-00568 UNITED STATES DEPARTMENT OF AGR
+ ICULTURE v. ROBERTS et al
+DESCRIPTION:[Order Referring Matter for Mediation FDP] (\n6\n)\nhttps://ec
+ f.med.uscourts.gov/cgi-bin/DktRpt.pl?71574
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71574
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a78f34057a2de09@role-environmental-land-use.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Curated Role Feeds] 1:26-cv-00345 UNITED STATES DEPARTMENT OF AGR
+ ICULTURE v. BRITTON
+DESCRIPTION:[Order on Motion to Extend Time]\nhttps://ecf.med.uscourts.gov
+ /cgi-bin/DktRpt.pl?70923
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70923
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e7fcfe6a18f48c72@role-environmental-land-use.maine-government-feeds
 DTSTAMP:20261204T075313Z
 DTSTART;VALUE=DATE:20261204
@@ -1241,36 +1265,6 @@ DESCRIPTION:Hello\, this is Governor Janet Mills\, and thank you for liste
  ucture-and-climate-resiliency-2026-09
 URL:http://www.maine.gov/governor/mills/news/radio_address/protecting-main
  e-through-stronger-infrastructure-and-climate-resiliency-2026-09
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:80670f1221123ac6@role-environmental-land-use.maine-government-feeds
-DTSTAMP:20260918T162329Z
-DTSTART;VALUE=DATE:20260918
-SUMMARY:[Curated Role Feeds] Application: Brown Bear II Hydro\, Inc.\, Rea
- sonable Period of Time for Water Quality Certification
-DESCRIPTION:FR DOC #: 2026-19280\; Publication Date: 2026-09-21\; 79.5 KB\
- ; 1 page\nhttps://www.federalregister.gov/documents/2026/09/21/2026-19280/
- application-brown-bear-ii-hydro-inc-reasonable-period-of-time-for-water-qu
- ality-certification-
-URL:https://www.federalregister.gov/documents/2026/09/21/2026-19280/applic
- ation-brown-bear-ii-hydro-inc-reasonable-period-of-time-for-water-quality-
- certification-
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f79b8c7c243a411e@role-environmental-land-use.maine-government-feeds
-DTSTAMP:20260918T111021Z
-DTSTART;VALUE=DATE:20260918
-SUMMARY:[Curated Role Feeds] Page updated: Board of Environmental Protecti
- on — Meeting Materials (agendas & minutes)
-DESCRIPTION:This page's content changed since the last check. Visit the pa
- ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
- n  + Last Updated: September 1\, 2026 11:40 AM\nRemoved:\n  - Last Updated
- : September 7\, 2026 8:22 PM\nhttps://www.maine.gov/dep/bep/calendar.html
-URL:https://www.maine.gov/dep/bep/calendar.html
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

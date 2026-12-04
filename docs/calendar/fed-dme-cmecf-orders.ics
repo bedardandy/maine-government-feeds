@@ -25,6 +25,100 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3ad6251ba1dc5690@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 2:26-cr-00125-1 USA v. DEL CASAL
+DESCRIPTION:[Writ of Habeas Corpus Issued] (\n7\n)\nhttps://ecf.med.uscour
+ ts.gov/cgi-bin/DktRpt.pl?71607
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71607
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d73e4db75b35686@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 2:26-cv-00568 UNITED STATES DEPARTMENT OF 
+ AGRICULTURE v. ROBERTS et al
+DESCRIPTION:[Order Referring Matter for Mediation FDP] (\n6\n)\nhttps://ec
+ f.med.uscourts.gov/cgi-bin/DktRpt.pl?71574
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71574
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fffe3f39843792e3@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 1:26-mj-00333-3 USA v. FUENTES GONZALEZ et
+  al
+DESCRIPTION:[Order on Motion for Extension of Time to Indict] (\n50\n)\nht
+ tps://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71630
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71630
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb8d6d7a7cbfaac0@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 2:23-cr-00086-1 USA v. BERGERON
+DESCRIPTION:[Order on Financial Affidavit]\nhttps://ecf.med.uscourts.gov/c
+ gi-bin/DktRpt.pl?64337
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?64337
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc7035325e5c5544@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 2:25-cv-00386 SCHNELL v. IDEXX LABORATORIE
+ S INC
+DESCRIPTION:[Order on Motion to Dismiss] (\n14\n)\nhttps://ecf.med.uscourt
+ s.gov/cgi-bin/DktRpt.pl?68552
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68552
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a78f34057a2de09@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 1:26-cv-00345 UNITED STATES DEPARTMENT OF 
+ AGRICULTURE v. BRITTON
+DESCRIPTION:[Order on Motion to Extend Time]\nhttps://ecf.med.uscourts.gov
+ /cgi-bin/DktRpt.pl?70923
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70923
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3d136637bba86c6@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 1:26-cv-00563 UNITED ASSET MANAGEMENT LLC 
+ v. LACHANCE
+DESCRIPTION:[Order on Motion to Amend]\nhttps://ecf.med.uscourts.gov/cgi-b
+ in/DktRpt.pl?71560
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71560
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05288f7ca5d1aa66@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261204T204603Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 1:24-cv-00290 VETERANS GUARDIAN VA CLAIM C
+ ONSULTING LLC et al v. FREY
+DESCRIPTION:[Order on Motion for Summary Judgment] (\n95\n)\nhttps://ecf.m
+ ed.uscourts.gov/cgi-bin/DktRpt.pl?66360
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?66360
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:db5e7d72cf05a972@fed-dme-cmecf-orders.maine-government-feeds
 DTSTAMP:20261204T075312Z
 DTSTART;VALUE=DATE:20261203
@@ -85,8 +179,8 @@ DTSTAMP:20261204T075312Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:[Federal Maine-Related] 2:26-cr-00031-2 USA v. VILLALONA-ARIAS et 
  al
-DESCRIPTION:[Order on Motion for Variant Sentence]\nhttps://ecf.med.uscour
- ts.gov/cgi-bin/DktRpt.pl?70217
+DESCRIPTION:[Judgment] (\n92\n)\nhttps://ecf.med.uscourts.gov/cgi-bin/DktR
+ pt.pl?70217
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70217
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
@@ -500,95 +594,6 @@ SUMMARY:[Federal Maine-Related] 1:21-cr-00175-5 USA v. SIROIS et al
 DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n852\n)\nhttps:
  //ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61253
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61253
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a83da7fe6feb76c0@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261201T015433Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:[Federal Maine-Related] 1:21-cr-00175-6 USA v. SIROIS et al
-DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n852\n)\nhttps:
- //ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61254
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61254
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3c20844349bbe2be@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261201T015433Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:[Federal Maine-Related] 1:21-cr-00175-7 USA v. SIROIS et al
-DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n852\n)\nhttps:
- //ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61255
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61255
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:22da8bb9ff48e591@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261201T015433Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:[Federal Maine-Related] 1:21-cr-00175-8 USA v. SIROIS et al
-DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n852\n)\nhttps:
- //ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61256
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61256
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:442163d2364c9b92@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261201T015433Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:[Federal Maine-Related] 1:21-cr-00175-9 USA v. SIROIS et al
-DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n852\n)\nhttps:
- //ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61257
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61257
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9d2a562e3df918da@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261201T015433Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:[Federal Maine-Related] 1:21-cr-00175-10 USA v. SIROIS et al
-DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n852\n)\nhttps:
- //ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61258
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61258
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4da87e53a8c1b4be@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261201T015433Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:[Federal Maine-Related] 1:21-cr-00175-11 USA v. SIROIS et al
-DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n852\n)\nhttps:
- //ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61259
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61259
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1a13dd6f0cb168b2@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261201T015433Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:[Federal Maine-Related] 2:26-cv-00470 TACO BARR LLC v. TE509 LLC e
- t al
-DESCRIPTION:[Order on Motion for Extension of Time to Answer]\nhttps://ecf
- .med.uscourts.gov/cgi-bin/DktRpt.pl?71344
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71344
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cff223d88f984ee8@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261125T213901Z
-DTSTART;VALUE=DATE:20261125
-SUMMARY:[Federal Maine-Related] 1:22-cr-00138-1 USA v. LYONS
-DESCRIPTION:[Order on Financial Affidavit]\nhttps://ecf.med.uscourts.gov/c
- gi-bin/DktRpt.pl?62832
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?62832
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -25,6 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:334c6981c5fd98b0@fed-register-public-inspection.maine-government-feeds
+DTSTAMP:20261204T204609Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] Agency Information Collection Activities\;
+  Proposals\, Submissions\, and Approvals: Implementation of Vessel Speed R
+ estrictions to Reduce the Threat of Ship Collisions with North Atlantic Ri
+ ght Whales
+DESCRIPTION:FR DOC #: 2026-24683\; Publication Date: 2026-12-07\; 95.8 KB\
+ ; 3 pages\nhttps://www.federalregister.gov/documents/2026/12/07/2026-24683
+ /agency-information-collection-activities-proposals-submissions-and-approv
+ als-implementation-of
+URL:https://www.federalregister.gov/documents/2026/12/07/2026-24683/agency
+ -information-collection-activities-proposals-submissions-and-approvals-imp
+ lementation-of
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b6638d0f87b92d38@fed-register-public-inspection.maine-government-feeds
 DTSTAMP:20261202T021142Z
 DTSTART;VALUE=DATE:20261201
@@ -766,19 +784,6 @@ DESCRIPTION:FR DOC #: 2026-18436\; Publication Date: 2026-09-10\; 118 KB\;
  ers-
 URL:https://www.federalregister.gov/documents/2026/09/10/2026-18436/exempt
  ion-application-qualification-of-drivers-epilepsy-and-seizure-disorders-
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d727dc5652605b79@fed-register-public-inspection.maine-government-feeds
-DTSTAMP:20260909T163720Z
-DTSTART;VALUE=DATE:20260909
-SUMMARY:[Federal Maine-Related] Flood Hazard Determinations
-DESCRIPTION:FR DOC #: 2026-18404\; Publication Date: 2026-09-10\; 123 KB\;
-  16 pages\nhttps://www.federalregister.gov/documents/2026/09/10/2026-18404
- /flood-hazard-determinations--
-URL:https://www.federalregister.gov/documents/2026/09/10/2026-18404/flood-
- hazard-determinations--
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
