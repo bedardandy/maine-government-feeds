@@ -15,7 +15,8 @@
       "content_html": "<div class=\"container\">\n<div class=\"header\" id=\"header_refresh\">\n<div class=\"header_wrapper\">\n<div class=\"logo\">\n<div class=\"hgroup official\">\n<a href=\"/\" title=\"Federal Register Home - The Daily Journal of the United States Government\">\n<svg class=\"masthead\">\n<use xlink:href=\"/assets/fr-mastheads-9d875438.svg#official-masthead\">\n</use>\n</svg>\n</a>\n</div>\n</div>\n</div>\n</div>\n<div id=\"main\">\n<div class=\"main-title-bar\">\n<div class=\"bar left-extender\"></div>\n<div class=\"bar left\"></div>\n<h1 class=\"\">Request Access</h1>\n<div class=\"bar right\"></div>\n</div>\n<div class=\"dialog\">\n<p>\n  Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov,\n  programmatic access to these sites is limited to access to our extensive\n  developer APIs. Please visit\n  <a href=\"https://www.federalregister.gov/developers/documentation/api/v1\">\n    FederalRegister.gov API\n  </a>\n  documentation or\n  <a href=\"https://www.ecfr.gov/developers/documentation/api/v1\">\n    eCFR.gov API\n  </a>\n  documentation to learn more about how to access the API.\n</p>\n<p>\n  Your request has been flagged as potentially automated. If you are human user\n  receiving this message, please complete the CAPTCHA (bot test) below and\n  click \"Request Access\". You may occassionally be asked to complete the\n  CAPTCHA again, this is normal and part of our security measures.\n</p>\n\n<p class=\"small-text\">\n<em>An official website of the United States government.</em>\n</p>\n<p class=\"small-text\">\n  If you experiencing issues with the CAPTCHA or want to request a wider IP range,\n  you can use the \"Site Help\" button found in the lower, right of this page\n  to make a request.\n</p>\n</div>\n</div>\n</div>\n<div data-controller=\"site-feedback\" id=\"site-feedback\">\n<div class=\"modal-backdrop\" data-site-feedback-target=\"backdrop\"></div>\n<div class=\"modal-container\" data-site-feedback-target=\"modal\">\n<div class=\"modal-content\" data-site-feedback-target=\"modalContent\">\n<div id=\"feedback-modal-content\">\n<div class=\"modal-content feedback-modal-content\">\n<div class=\"modal-header\">\n<button aria-label=\"Close\" class=\"modal-close\" data-site-feedback-target=\"closeButton\" type=\"button\">\n<span aria-hidden=\"true\">×</span>\n</button>\n<h3>IP Access Help</h3>\n</div>\n<div class=\"modal-body\">\n<div class=\"form-container\">\n<p class=\"info\">\n          This contact form is only for IP Access help.\n          Please do not provide confidential information or personal data.\n        </p>\n </div>\n<div class=\"loader-container\" data-site-feedback-target=\"loaderContainer\">\n<div class=\"loader-wrapper\">\n<img alt=\"Loading...\" class=\"loader-image\" src=\"/assets/orange-loader-275e1783.svg\"/>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<button aria-label=\"Open site help form\" class=\"btn btn-secondary btn-medium site-feedback-button\" data-action=\"click-&gt;site-feedback#openModal\" type=\"button\">\n<svg class=\"svg-icon svg-icon-chat\"><use xlink:href=\"/assets/ofr-icons-5f5559c5.svg#chat\"></use></svg>\n<span class=\"desktop-only\">Site Help</span>\n</button>\n</div>",
       "tags": [
         "Federal Maine-Related",
-        "Federal Register Maine-related saved search"
+        "Federal Register Maine-related saved search",
+        "role:bankruptcy"
       ]
     },
     {
@@ -27,7 +28,8 @@
       "_first_seen": "2026-12-05T07:39:51.676533+00:00",
       "tags": [
         "Probate Courts",
-        "York County"
+        "York County",
+        "role:estate-probate"
       ],
       "_minor_change": true
     },
@@ -40,7 +42,9 @@
       "_first_seen": "2026-12-05T07:36:56.565016+00:00",
       "tags": [
         "Maine Judicial Branch",
-        "Jury/court closure notices"
+        "Jury/court closure notices",
+        "role:estate-probate",
+        "role:civil-litigation-appellate"
       ]
     },
     {
@@ -53,7 +57,8 @@
       "content_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_25-cv-00259/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_25-cv-00259/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-2_25-cv-00259.zip\">ZIP</a>",
       "tags": [
         "Federal Maine-Related",
-        "District Court opinions"
+        "District Court opinions",
+        "role:securities-financial"
       ]
     },
     {
@@ -203,10 +208,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68552#fc7035325e5c5544",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68552",
       "title": "2:25-cv-00386 SCHNELL v. IDEXX LABORATORIES INC — U.S. District Court, District of Maine — CM/ECF Docket Entries (public RSS)",
-      "content_text": "[Order on Motion to Dismiss] (\n14\n)",
+      "content_text": "[Scheduling Order] (\n15\n)",
       "date_published": "2026-12-04T16:56:10+00:00",
       "_first_seen": "2026-12-04T20:46:03.277357+00:00",
-      "content_html": "[Order on Motion to Dismiss] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113806701?caseid=68552&amp;de_seq_num=77\">14</a>)",
+      "content_html": "[Scheduling Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113807117?caseid=68552&amp;de_seq_num=79\">15</a>)",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -387,6 +392,68 @@
         "role:securities-financial",
         "role:business-corporate"
       ]
+    },
+    {
+      "id": "https://www.courtlistener.com/opinion/11240696/jessica-schnell-v-idexx-laboratories-inc/#69cb8d984e37c1c2",
+      "url": "https://www.courtlistener.com/opinion/11240696/jessica-schnell-v-idexx-laboratories-inc/",
+      "title": "Jessica Schnell v. IDEXX Laboratories, Inc. — U.S. District Court, District of Maine — Opinions",
+      "content_text": "UNITED STATES DISTRICT COURT DISTRICT OF MAINE JESSICA SCHNELL, ) Plaintiff, ) ) v. ) No. 2:25-cv-00386-SDN\nOriginal document",
+      "date_published": "2026-12-04T08:00:00+00:00",
+      "_first_seen": "2026-12-05T20:25:04.137598+00:00",
+      "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE JESSICA SCHNELL, ) Plaintiff, ) ) v. ) No. 2:25-cv-00386-SDN</p><br/>\n<a href=\"/opinion/11240696/jessica-schnell-v-idexx-laboratories-inc/\">Original document</a>",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court opinions"
+      ],
+      "_meta": {
+        "docket": [
+          "2:25-cv-00386-SDN"
+        ]
+      }
+    },
+    {
+      "id": "https://www.courtlistener.com/opinion/11241162/veterans-guardian-va-claim-consulting-llc-david-b-needham-eric-d/#7b60f6d3fb41d6fc",
+      "url": "https://www.courtlistener.com/opinion/11241162/veterans-guardian-va-claim-consulting-llc-david-b-needham-eric-d/",
+      "title": "Veterans Guardian VA Claim Consulting, LLC; David B. Needham; Eric D. Dostie; and Jeremiah J. Wesbrock v. Aaron Frey, in his official capacity as Attorney General of Maine — U.S. District Court, District of Maine — Opinions",
+      "content_text": "UNITED STATES DISTRICT COURT DISTRICT OF MAINE VETERANS GUARDIAN VA CLAIM ) CONSULTING, LLC; DAVID B. ) NEEDHAM; ERIC D. DOSTIE; and ) JEREMIAH J. WESBROCK ) )\nOriginal document",
+      "date_published": "2026-12-04T08:00:00+00:00",
+      "_first_seen": "2026-12-05T20:25:04.137598+00:00",
+      "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE VETERANS GUARDIAN VA CLAIM ) CONSULTING, LLC; DAVID B. ) NEEDHAM; ERIC D. DOSTIE; and ) JEREMIAH J. WESBROCK ) )</p><br/>\n<a href=\"/opinion/11241162/veterans-guardian-va-claim-consulting-llc-david-b-needham-eric-d/\">Original document</a>",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court opinions"
+      ]
+    },
+    {
+      "id": "https://www.courtlistener.com/opinion/11240649/the-american-hospital-association-the-maine-hospital-association-eastern/#2c117b2573f34f7d",
+      "url": "https://www.courtlistener.com/opinion/11240649/the-american-hospital-association-the-maine-hospital-association-eastern/",
+      "title": "The American Hospital Association, The Maine Hospital Association, Eastern Maine Medical Center, Nathan Littauer Hospital & Nursing Home, Unity Medical Center, and Dallas County Medical Center v. Robert F. Kennedy, Jr., Secretary of the U.S. Department of Health and Human Services, Thomas J. Engels, Administrator, The Health Resources and Services Administration, The United States Department of Health and Human Services, and the United States of America — U.S. District Court, District of Maine — Opinions",
+      "content_text": "UNITED STATES DISTRICT COURT DISTRICT OF MAINE THE AMERICAN HOSPITAL ) ASSOCIATION, THE MAINE ) HOSPITAL ASSOCIATION, ) EASTERN MAINE MEDICAL ) CENTER, NATHAN LITTAUER )\nOriginal document",
+      "date_published": "2026-12-04T08:00:00+00:00",
+      "_first_seen": "2026-12-05T20:25:04.137598+00:00",
+      "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE THE AMERICAN HOSPITAL ) ASSOCIATION, THE MAINE ) HOSPITAL ASSOCIATION, ) EASTERN MAINE MEDICAL ) CENTER, NATHAN LITTAUER )</p><br/>\n<a href=\"/opinion/11240649/the-american-hospital-association-the-maine-hospital-association-eastern/\">Original document</a>",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court opinions"
+      ]
+    },
+    {
+      "id": "https://www.courtlistener.com/opinion/11242150/kaija-fellman-lopez-v-maine-department-of-health-and-human-services-et/#b81522724e2d8a36",
+      "url": "https://www.courtlistener.com/opinion/11242150/kaija-fellman-lopez-v-maine-department-of-health-and-human-services-et/",
+      "title": "Kaija Fellman Lopez v. Maine Department of Health and Human Services, et al. — U.S. District Court, District of Maine — Opinions",
+      "content_text": "UNITED STATES DISTRICT COURT DISTRICT OF MAINE KAIJA FELLMAN LOPEZ, ) ) Plaintiff, ) ) v. ) 2:25-cv-00456-SDN\nOriginal document",
+      "date_published": "2026-12-04T08:00:00+00:00",
+      "_first_seen": "2026-12-05T20:25:04.137598+00:00",
+      "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE KAIJA FELLMAN LOPEZ, ) ) Plaintiff, ) ) v. ) 2:25-cv-00456-SDN</p><br/>\n<a href=\"/opinion/11242150/kaija-fellman-lopez-v-maine-department-of-health-and-human-services-et/\">Original document</a>",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court opinions"
+      ],
+      "_meta": {
+        "docket": [
+          "2:25-cv-00456-SDN"
+        ]
+      }
     },
     {
       "id": "https://www.knoxcountymaine.gov/county_departments/registry_of_deeds/index.php#3f3ab738f6f55ed2",
@@ -1822,7 +1889,7 @@
       "content_text": "Type: ap Office: 2 Chapter:  Trustee: Ford, Edmond J. [Reply] (\n19\n)",
       "date_published": "2026-11-30T21:42:41+00:00",
       "_first_seen": "2026-12-01T01:54:34.227853+00:00",
-      "content_html": "Type: ap Office: 2 Chapter:  Trustee: Ford, Edmond J. [Reply] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639736?pdf_header=&amp;de_seq_num=100&amp;caseid=101755\">19</a>)",
+      "content_html": "Type: ap Office: 2 Chapter:  Trustee: Ford, Edmond J. [Reply] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005639736?caseid=101755&amp;de_seq_num=100&amp;pdf_header=\">19</a>)",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",
@@ -3358,61 +3425,6 @@
           "url": "https://www.courts.maine.gov/courts/sjc/lawcourt/2026/26me109.pdf",
           "mime_type": "application/pdf"
         }
-      ]
-    },
-    {
-      "id": "https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00611/context#0d0439a5d825c600",
-      "url": "https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00611/context",
-      "title": "25-611 - FIORE et al v. TOWN OF OXFORD et al — U.S. District Court, District of Maine — Opinions (govinfo)",
-      "content_text": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
-      "date_published": "2026-11-18T21:25:00+00:00",
-      "_first_seen": "2026-11-23T17:26:01.366035+00:00",
-      "content_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_25-cv-00611/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_25-cv-00611/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-2_25-cv-00611.zip\">ZIP</a>",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court opinions"
-      ]
-    },
-    {
-      "id": "https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00207/context#648df1da7033c3be",
-      "url": "https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00207/context",
-      "title": "24-207 - CLUNEY v. BROWNELLS INC et al — U.S. District Court, District of Maine — Opinions (govinfo)",
-      "content_text": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
-      "date_published": "2026-11-18T21:24:00+00:00",
-      "_first_seen": "2026-11-23T17:26:01.366035+00:00",
-      "content_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_24-cv-00207/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_24-cv-00207/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-1_24-cv-00207.zip\">ZIP</a>",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court opinions"
-      ]
-    },
-    {
-      "id": "https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00572/context#880ba6aa22dbbcb9",
-      "url": "https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00572/context",
-      "title": "26-572 - NURICK v. CLARK — U.S. District Court, District of Maine — Opinions (govinfo)",
-      "content_text": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
-      "date_published": "2026-11-18T21:20:44+00:00",
-      "_first_seen": "2026-11-23T17:26:01.366035+00:00",
-      "content_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_26-cv-00572/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_26-cv-00572/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-1_26-cv-00572.zip\">ZIP</a>",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court opinions"
-      ]
-    },
-    {
-      "id": "http://www.dol.gov/newsroom/releases/whd/whd20261118#4b75710f6119c9c4",
-      "url": "http://www.dol.gov/newsroom/releases/whd/whd20261118",
-      "title": "US Department of Labor obtains court order requiring NJ-based  construction contractor to pay $2.2M in back wages, damages, penalties — U.S. Department of Labor — News Releases",
-      "content_text": "ENGLEWOOD CLIFFS, NJ – The U.S. Department of Labor has obtained a consent judgment requiring a construction contractor to pay more than $2 million in back wages and damages to 323 construction workers.     Entered Nov. 16, 2026, in the U.S. District Court for the District of New Jersey, the consent judgment resolves the department’s litigation alleging Premier Concrete Systems LLC and its owners, Peter Tiflinsky and Antonio Escada, violated overtime and recordkeeping provisions of the Fair Labor Standards Act.The litigation was a result of an investigation by the department’s Wage and Hour Division that found the company and its owners paid employees cash at straight-time rates for all hours worked and failed to pay them time and one-half their regular rate of pay for hours over 40 in a workweek as required by the FLSA. “Construction workers play a critical role across the country in ensuring safe and reliable structures. The Wage and Hour Division is committed to ensuring that construction workers are paid in compliance with federal labor laws,” said Wage and Hour Division Regional Administrator James Cain in Philadelphia.The judgment requires Premier Concrete Systems to pay 323 employees back wages totaling $1,040,648 and an equal amount in damages. The judgment also requires the defendants to pay a civil penalty of $118,704 and prohibits defendants from violating the FLSA in the future.“The resolution of this case is a clear reminder for employers in the construction industry to remember their responsibilities under the law,” said Regional Solicitor of Labor Jeffrey S. Rogoff in New York City.Employees and employers can contact the division with questions and requests for compliance assistance at its toll-free helpline, 866-4US-WAGE (487-9243). Employers are encouraged to use the agency’s industry-specific compliance assistance toolkits to learn about their responsibilities under the laws enforced by the division.The agency’s PAID program offers employers an opp",
-      "date_published": "2026-11-18T12:00:00+00:00",
-      "_first_seen": "2026-11-23T17:26:14.440083+00:00",
-      "content_html": "ENGLEWOOD CLIFFS, NJ – The U.S. Department of Labor has obtained a consent judgment requiring a construction contractor to pay more than $2 million in back wages and damages to 323 construction workers.     Entered Nov. 16, 2026, in the U.S. District Court for the District of New Jersey, the consent judgment resolves the department’s litigation alleging Premier Concrete Systems LLC and its owners, Peter Tiflinsky and Antonio Escada, violated overtime and recordkeeping provisions of the Fair Labor Standards Act.The litigation was a result of an investigation by the department’s Wage and Hour Division that found the company and its owners paid employees cash at straight-time rates for all hours worked and failed to pay them time and one-half their regular rate of pay for hours over 40 in a workweek as required by the FLSA. “Construction workers play a critical role across the country in ensuring safe and reliable structures. The Wage and Hour Division is committed to ensuring that construction workers are paid in compliance with federal labor laws,” said Wage and Hour Division Regional Administrator James Cain in Philadelphia.The judgment requires Premier Concrete Systems to pay 323 employees back wages totaling $1,040,648 and an equal amount in damages. The judgment also requires the defendants to pay a civil penalty of $118,704 and prohibits defendants from violating the FLSA in the future.“The resolution of this case is a clear reminder for employers in the construction industry to remember their responsibilities under the law,” said Regional Solicitor of Labor Jeffrey S. Rogoff in New York City.Employees and employers can contact the division with questions and requests for compliance assistance at its toll-free helpline, 866-4US-WAGE (487-9243). Employers are encouraged to use the agency’s industry-specific compliance assistance toolkits to learn about their responsibilities under the laws enforced by the division.The agency’s PAID program offers employers an opportunity to self-report and resolve potential FLSA minimum wage and overtime violations, as well as certain potential violations under the Family and Medical Leave Act.Learn more about the Wage and Hour Division, including a search tool that workers can use if they think they may be owed back wages collected by the division. Download the agency’s free timesheet app for iOS and Android devices to track hours and pay.",
-      "tags": [
-        "Federal Practice Areas",
-        "Labor and employment",
-        "role:employment-labor",
-        "role:civil-litigation-appellate",
-        "role:business-corporate"
       ]
     }
   ]
