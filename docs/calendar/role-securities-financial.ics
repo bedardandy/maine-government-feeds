@@ -25,6 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:06cf701eeca16128@role-securities-financial.maine-government-feeds
+DTSTAMP:20261205T073914Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Curated Role Feeds] 25-259 - YOUSEFZADEH v. METROPOLITAN LIFE INS
+ URANCE COMPANY
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00259/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00259/context
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:273225d3eb0b6be2@role-securities-financial.maine-government-feeds
 DTSTAMP:20261204T204610Z
 DTSTART;VALUE=DATE:20261204
@@ -1144,28 +1157,6 @@ DESCRIPTION:Maine.gov\nAgencies\n|\nOnline Services\n|\nHelp\n|\nSearch Ma
  nsure-requirements-2026-10-05
 URL:https://www.maine.gov/dhhs/oms/providers/provider-bulletins/mainecare-
  telehealth-services-provider-licensure-requirements-2026-10-05
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0e79f6ca526a7657@role-securities-financial.maine-government-feeds
-DTSTAMP:20261002T221252Z
-DTSTART;VALUE=DATE:20261002
-SUMMARY:[Curated Role Feeds] Secretary Sonderling statement on September j
- obs report
-DESCRIPTION:WASHINGTON – Secretary of Labor Keith Sonderling issued the
-  following statement regarding the September 2026 Employment Situation Rep
- ort:“President Trump’s economic agenda continues to deliver for Americ
- an workers and businesses. Construction employment rose 11\,000 in Septemb
- er\, marking seven straight months of growth. Manufacturing employment als
- o continues to expand\, adding 9\,000 jobs in September and 72\,000 for th
- e year.“After years of decline under the previous administration\, Presi
- dent Trump is driving an industrial renaissance that continues to expand. 
- Thanks to trillions of dollars of investment and the historic relief provi
- ded by the Working Families Tax Cuts\, American workers are keeping more o
- f what they earn while businesses have the certainty to invest and hire.
- ”\nhttp://www.dol.gov/newsroom/releases/osec/osec20261002
-URL:http://www.dol.gov/newsroom/releases/osec/osec20261002
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

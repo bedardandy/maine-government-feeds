@@ -6,6 +6,24 @@
   "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them.",
   "items": [
     {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71609#b95703c69e7b2312",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71609",
+      "title": "2:26-cr-00126-1 USA v. BROWN",
+      "content_text": "[Writ of Habeas Corpus Issued] (\n7\n)",
+      "date_published": "2026-12-04T20:40:00+00:00",
+      "_first_seen": "2026-12-05T07:39:20.633639+00:00",
+      "content_html": "[Writ of Habeas Corpus Issued] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113807072?caseid=71609&amp;de_seq_num=35\">7</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cr-00126"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71607#3ad6251ba1dc5690",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71607",
       "title": "2:26-cr-00125-1 USA v. DEL CASAL",
@@ -33,7 +51,9 @@
       "content_html": "[Order Referring Matter for Mediation FDP] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113806932?caseid=71574&amp;de_seq_num=20\">6</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate",
+        "role:environmental-land-use"
       ],
       "_meta": {
         "docket": [
@@ -51,7 +71,8 @@
       "content_html": "[Order on Motion for Extension of Time to Indict] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113806843?caseid=71630&amp;de_seq_num=169\">50</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -69,7 +90,8 @@
       "content_html": "[Order on Financial Affidavit]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -87,7 +109,8 @@
       "content_html": "[Order on Motion to Dismiss] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113806701?caseid=68552&amp;de_seq_num=77\">14</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -105,7 +128,9 @@
       "content_html": "[Order on Motion to Extend Time]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate",
+        "role:environmental-land-use"
       ],
       "_meta": {
         "docket": [
@@ -123,7 +148,9 @@
       "content_html": "[Order on Motion to Amend]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:business-corporate",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -141,7 +168,10 @@
       "content_html": "[Order on Motion for Summary Judgment] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113806573?caseid=66360&amp;de_seq_num=443\">95</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:estate-probate",
+        "role:business-corporate",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -153,10 +183,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70423#db5e7d72cf05a972",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70423",
       "title": "2:26-cr-00049-1 USA v. DRANE",
-      "content_text": "[Order on Financial Affidavit]",
+      "content_text": "[Order of Detention] (\n11\n)",
       "date_published": "2026-12-03T21:45:56+00:00",
       "_first_seen": "2026-12-04T07:53:12.140372+00:00",
-      "content_html": "[Order on Financial Affidavit]",
+      "content_html": "[Order of Detention] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113806641?caseid=70423&amp;de_seq_num=57\">11</a>)",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -172,10 +202,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71615#4d3cbede5e21d0b2",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71615",
       "title": "2:26-cr-00124-2 USA v. PEREZ-HERRERA et al",
-      "content_text": "[Order on Financial Affidavit]",
+      "content_text": "[Order of Temporary Detention] (\n43\n)",
       "date_published": "2026-12-03T21:37:46+00:00",
       "_first_seen": "2026-12-04T07:53:12.140372+00:00",
-      "content_html": "[Order on Financial Affidavit]",
+      "content_html": "[Order of Temporary Detention] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113806838?caseid=71615&amp;de_seq_num=201\">43</a>)",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -925,25 +955,6 @@
       "date_published": "2026-11-30T15:13:11+00:00",
       "_first_seen": "2026-12-01T01:54:33.725715+00:00",
       "content_html": "[Order on Motion for Miscellaneous Relief 1] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113803674?caseid=61252&amp;de_seq_num=4284\">852</a>)",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:21-cr-00175"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61253#fe40e29c4f50b93a",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?61253",
-      "title": "1:21-cr-00175-5 USA v. SIROIS et al",
-      "content_text": "[Order on Motion for Miscellaneous Relief 1] (\n852\n)",
-      "date_published": "2026-11-30T15:13:11+00:00",
-      "_first_seen": "2026-12-01T01:54:33.725715+00:00",
-      "content_html": "[Order on Motion for Miscellaneous Relief 1] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113803674?caseid=61253&amp;de_seq_num=4284\">852</a>)",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",

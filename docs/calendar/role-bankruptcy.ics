@@ -25,6 +25,36 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:15108b901ba63d82@role-bankruptcy.maine-government-feeds
+DTSTAMP:20261205T073812Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:[Curated Role Feeds] Agency Information Collection Activities\; Su
+ bmission to the Office of Management and Budget (OMB) for Review and Appro
+ val\; Comment Request\; Implementation of Vessel Speed Restrictions To Red
+ uce the Threat of Ship Collisions With North Atlantic Right Whales
+DESCRIPTION:Request Access\nDue to aggressive automated scraping of Federa
+ lRegister.gov and eCFR.gov\,\n  programmatic access to these sites is limi
+ ted to access to our extensive\n  developer APIs. Please visit\nFederalReg
+ ister.gov API\ndocumentation or\neCFR.gov API\ndocumentation to learn more
+  about how to access the API.\nYour request has been flagged as potentiall
+ y automated. If you are human user\n  receiving this message\, please comp
+ lete the CAPTCHA (bot test) below and\n  click "Request Access". You may o
+ ccassionally be asked to complete the\n  CAPTCHA again\, this is normal an
+ d part of our security measures.\nAn official website of the United States
+  government.\nIf you experiencing issues with the CAPTCHA or want to reque
+ st a wider IP range\,\n  you can use the "Site Help" button found in the l
+ ower\, right of this page\n  to make a request.\n×\nIP Access Help\nThis 
+ contact form is only for IP Access help.\n          Please do not provide 
+ confidential information or personal data.\nSite Help\nhttps://www.federal
+ register.gov/documents/2026/12/07/2026-24683/agency-information-collection
+ -activities-submission-to-the-office-of-management-and-budget-omb-for
+URL:https://www.federalregister.gov/documents/2026/12/07/2026-24683/agency
+ -information-collection-activities-submission-to-the-office-of-management-
+ and-budget-omb-for
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:65683f8e801cbbd1@role-bankruptcy.maine-government-feeds
 DTSTAMP:20261204T204610Z
 DTSTART;VALUE=DATE:20240612
@@ -289,8 +319,8 @@ UID:74891049509a0aca@role-bankruptcy.maine-government-feeds
 DTSTAMP:20261201T015434Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:[Curated Role Feeds] 26-02020 Ford v. Beliveau et al
-DESCRIPTION:Type: ap Office: 2 Chapter:  Trustee: Ford\, Edmond J. [Object
- ion] (\n18\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755
+DESCRIPTION:Type: ap Office: 2 Chapter:  Trustee: Ford\, Edmond J. [Reply]
+  (\n19\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
@@ -781,17 +811,6 @@ SUMMARY:[Curated Role Feeds] 26-20214 Kathleen A. Bickford
 DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
  nsent] 22\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101576
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101576
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:65702b3113dcf962@role-bankruptcy.maine-government-feeds
-DTSTAMP:20261013T003733Z
-DTSTART;VALUE=DATE:20261013
-SUMMARY:[Curated Role Feeds] 26-20028 Gary J DeCoste
-DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
- nsent] 43\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101252
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101252
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

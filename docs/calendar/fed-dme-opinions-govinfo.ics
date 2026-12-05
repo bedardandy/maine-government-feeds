@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:06cf701eeca16128@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261205T073914Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 25-259 - YOUSEFZADEH v. METROPOLITAN LIFE 
+ INSURANCE COMPANY
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00259/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00259/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aeb70106a4018125@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261205T073914Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Federal Maine-Related] 24-010 - USA v. ASHWOOD et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_24-cr-00010/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_24-cr-00010/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cb1de2b34f3e91f9@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261204T075304Z
 DTSTART;VALUE=DATE:20261203
@@ -615,30 +640,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00086/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00086/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:31dee1417a95da12@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20260819T185200Z
-DTSTART;VALUE=DATE:20261016
-SUMMARY:[Federal Maine-Related] 24-014 - ROSS v. MCCORMACK et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00014/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00014/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7143a44d17b654e1@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20260802T111903Z
-DTSTART;VALUE=DATE:20261016
-SUMMARY:[Federal Maine-Related] 26-360 - JOHN v. PORTLAND HOUSING
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00360/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00360/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
