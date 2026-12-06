@@ -24,6 +24,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:8fc1963d8708868d@role-business-corporate.maine-government-feeds
+DTSTAMP:20261206T072646Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:[Curated Role Feeds] 24-290 - VETERANS GUARDIAN VA CLAIM CONSULTIN
+ G LLC et al v. FREY
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00290/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00290/context
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7b60f6d3fb41d6fc@role-business-corporate.maine-government-feeds
 DTSTAMP:20261205T202504Z
 DTSTART;VALUE=DATE:20261204
@@ -1040,21 +1053,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00257/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00257/context
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c8232b8b4372359f@role-business-corporate.maine-government-feeds
-DTSTAMP:20261024T155507Z
-DTSTART;VALUE=DATE:20261023
-SUMMARY:[Curated Role Feeds] Sullivan Tire of Maine\, LLC\, et al. v. Cent
- ral Tire Co.\, Inc.\, et al.
-DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE SULLIVAN TIRE O
- F MAINE\, LLC\, ) et al.\, ) ) Plaintiffs\, ) )\nOriginal document\nhttps:
- //www.courtlistener.com/opinion/11044792/sullivan-tire-of-maine-llc-et-al-
- v-central-tire-co-inc-et-al/
-URL:https://www.courtlistener.com/opinion/11044792/sullivan-tire-of-maine-
- llc-et-al-v-central-tire-co-inc-et-al/
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
