@@ -25,6 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:8ab376cfcc3ca2e5@role-civil-litigation-appellate.maine-government-feeds
+DTSTAMP:20261207T080008Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:[Curated Role Feeds] Page updated: U.S. Supreme Court — Orders o
+ f the Court (current Term)
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + Search term too short\n  + Invalid text in search term. Try again\n  
+ + 12/05/26\n  + Miscellaneous Order\n  + 12/04/26\n  + Miscellaneous Order
+ \n  + 12/04/26\n  + Miscellaneous Order\n  + 12/03/26\n  + Miscellaneous O
+ rder\n  + 12/01/26\n  + Miscellaneous Order\n  + 12/01/26\n  + Miscellaneo
+ us Order\n  + 12/01/26\n  + Miscellaneous Order\n  + More\nRemoved:\n  - M
+ ore\nhttps://www.supremecourt.gov/orders/ordersofthecourt/26
+URL:https://www.supremecourt.gov/orders/ordersofthecourt/26
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:69cb8d984e37c1c2@role-civil-litigation-appellate.maine-government-feeds
 DTSTAMP:20261205T202504Z
 DTSTART;VALUE=DATE:20261204
@@ -756,17 +774,6 @@ DESCRIPTION:File:\nMEB_Standing_Order_BNC_Outage.pdf\nhttps://www.meb.usco
  -interruption-dated-october-21-2026
 URL:https://www.meb.uscourts.gov/content/general-order-26-01-re-bankruptcy
  -noticing-center-service-interruption-dated-october-21-2026
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fdb7fd8bbdab64f5@role-civil-litigation-appellate.maine-government-feeds
-DTSTAMP:20261202T021136Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:[Curated Role Feeds] 1:19-cr-00171-15 USA v. STROTHER\, et al
-DESCRIPTION:[Order on Motion for Early Termination of Probation/Supervised
-  Release]\nhttps://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?57193
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?57193
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
