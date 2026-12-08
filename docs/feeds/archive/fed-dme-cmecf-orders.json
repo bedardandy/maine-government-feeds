@@ -6,6 +6,24 @@
   "description": "Append-only archive of every item this monitor has observed for U.S. District Court, District of Maine — CM/ECF Docket Entries (public RSS) (newest first, capped at 500). The live feed carries only the most recent items; use this to backfill.",
   "items": [
     {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71688#d2acb7c01aaf5950",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71688",
+      "title": "1:26-cv-00601 CURTIS et al v. SENNETT et al",
+      "content_text": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
+      "date_published": "2026-12-08T16:24:27+00:00",
+      "_first_seen": "2026-12-08T18:14:54.796847+00:00",
+      "content_html": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00601"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68024#2d42d3c52598b075",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68024",
       "title": "1:25-cv-00203 UNITED STATES DEPARTMENT OF AGRICULTURE v. ROY et al",
@@ -15,7 +33,9 @@
       "content_html": "[Order on Motion to Amend Scheduling Order]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate",
+        "role:environmental-land-use"
       ],
       "_meta": {
         "docket": [
@@ -33,7 +53,8 @@
       "content_html": "[Order on Motion to Unseal Document] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113808316?caseid=68795&amp;de_seq_num=83\">16</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -51,7 +72,8 @@
       "content_html": "[Order on Motion for Miscellaneous Relief 1]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -63,13 +85,14 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69457#32d3a1516a36cbcc",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69457",
       "title": "2:25-cv-00599 FEDERAL NATIONAL MORTGAGE ASSOCIATION v. CIMINO",
-      "content_text": "[Order on Motion for Miscellaneous Relief 1] (\n32\n)",
+      "content_text": "[Order on Motion to Dismiss] (\n32\n)",
       "date_published": "2026-12-07T20:39:48+00:00",
       "_first_seen": "2026-12-08T01:59:12.656805+00:00",
-      "content_html": "[Order on Motion for Miscellaneous Relief 1] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113808221?caseid=69457&amp;de_seq_num=145\">32</a>)",
+      "content_html": "[Order on Motion to Dismiss] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113808221?caseid=69457&amp;de_seq_num=145\">32</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -87,7 +110,8 @@
       "content_html": "[Order on Motion to Extend Time]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -123,7 +147,8 @@
       "content_html": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -141,7 +166,8 @@
       "content_html": "[Scheduling Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113807986?caseid=71247&amp;de_seq_num=40\">9</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -159,7 +185,9 @@
       "content_html": "[Order on Motion to Extend Time]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:business-corporate",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -177,7 +205,8 @@
       "content_html": "[Order]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -195,7 +224,8 @@
       "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -9600,25 +9630,6 @@
       "_meta": {
         "docket": [
           "1:26-cr-00006"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69644#613a9d61fbfc6289",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69644",
-      "title": "2:25-cv-00656 REARDON v. EXECUTIVE OFFICE FOR THE UNITED STATES ATTORNEYS et al",
-      "content_text": "[Order on Motion to Stay]",
-      "date_published": "2026-10-05T13:48:06+00:00",
-      "_first_seen": "2026-10-05T14:31:30.061072+00:00",
-      "content_html": "[Order on Motion to Stay]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:25-cv-00656"
         ]
       }
     }

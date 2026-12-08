@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:d2acb7c01aaf5950@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261208T181454Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:[Federal Maine-Related] 1:26-cv-00601 CURTIS et al v. SENNETT et al
+DESCRIPTION:[Order on Motion to Proceed Without Prepayment of Fees and Cos
+ ts]\nhttps://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71688
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71688
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2d42d3c52598b075@fed-dme-cmecf-orders.maine-government-feeds
 DTSTAMP:20261208T015912Z
 DTSTART;VALUE=DATE:20261207
@@ -64,8 +75,8 @@ DTSTAMP:20261208T015912Z
 DTSTART;VALUE=DATE:20261207
 SUMMARY:[Federal Maine-Related] 2:25-cv-00599 FEDERAL NATIONAL MORTGAGE AS
  SOCIATION v. CIMINO
-DESCRIPTION:[Order on Motion for Miscellaneous Relief 1] (\n32\n)\nhttps:/
- /ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69457
+DESCRIPTION:[Order on Motion to Dismiss] (\n32\n)\nhttps://ecf.med.uscourt
+ s.gov/cgi-bin/DktRpt.pl?69457
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69457
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
@@ -585,17 +596,6 @@ SUMMARY:[Federal Maine-Related] 2:26-cr-00102-1 USA v. HULSE
 DESCRIPTION:[Order on Petition on Supervised Release (Unsealed)]\nhttps://
  ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71516
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71516
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:48c16dc40634c04a@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261202T021136Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:[Federal Maine-Related] 1:25-cv-00466 DEAL v. MCCLOUD et al
-DESCRIPTION:[Order on Motion to Dismiss] (\n23\n)\nhttps://ecf.med.uscourt
- s.gov/cgi-bin/DktRpt.pl?68932
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68932
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
