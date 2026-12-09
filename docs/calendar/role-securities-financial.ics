@@ -25,6 +25,45 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:05fa8b3f96c7602d@role-securities-financial.maine-government-feeds
+DTSTAMP:20261209T034519Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:[Curated Role Feeds] US Department of Labor finalizes landmark inv
+ estment selection rule for 401(k) plan fiduciaries
+DESCRIPTION:WASHINGTON – The U.S. Department of Labor’s Employee Benef
+ its Security Administration today issued a historic final regulation incre
+ asing potential retirement investment options for more than 90 million Ame
+ ricans. The final rule\, Fiduciary Duties in Selecting Designated Investm
+ ent Alternatives\, explains the factors that fiduciaries of 401(k) plans s
+ hould consider when selecting investments for their investment lineups. It
+  also establishes a safe harbor for plan fiduciaries to use when making th
+ ese selections. The rulemaking initiative follows President Trump’s Exec
+ utive Order\, “Democratizing Access to Alternative Assets for 401(k) Inv
+ estors.”Litigation risk has largely prevented 401(k) plan fiduciaries fr
+ om offering America’s workers the types of investment options used by pe
+ nsion plans\, such as private markets and other alternative assets. The fi
+ nal rule establishes parity between pension plans and 401(k) plans by maki
+ ng clear that a plan fiduciary who follows an objective\, thorough\, and a
+ nalytical investment selection process is entitled to deference under the 
+ law.“President Trump is delivering on his promise to help Americans buil
+ d wealth by expanding retirement investment opportunities and creating new
+  pathways to grow their retirement savings\,” said U.S. Secretary of Lab
+ or Keith Sonderling. “For the first time\, we’re opening the door for 
+ everyday Americans to access the same private market investment opportunit
+ ies that have traditionally only been available to pension plans and accre
+ dited investors. This rule establishes clear standards that give retiremen
+ t plans the flexibility to consider the full range of investment opportuni
+ ties while protecting workers and empowering them to build a more secure f
+ inancial future.”The final regulation reflects long-standing retirement 
+ law principles. Under the Employee Retirement Income Security Act\, pruden
+ ce is grounded in process\, and courts must give plan fiduciaries deferenc
+ e to the discretionary judgment calls involved \nhttp://www.dol.gov/newsro
+ om/releases/ebsa/ebsa20261208
+URL:http://www.dol.gov/newsroom/releases/ebsa/ebsa20261208
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9abfa1e005bde25b@role-securities-financial.maine-government-feeds
 DTSTAMP:20261208T181513Z
 DTSTART;VALUE=DATE:20261208
@@ -255,18 +294,6 @@ DESCRIPTION:The Securities and Exchange Commission today announced settled
  ap-reporting-violations
 URL:https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morga
  n-stanley-entities-security-based-swap-reporting-violations
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:035c6fab5444dfee@role-securities-financial.maine-government-feeds
-DTSTAMP:20261202T021136Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:[Curated Role Feeds] 2:26-cv-00263 SAWTELLE v. UNUM LIFE INSURANCE
-  COMPANY OF AMERICA
-DESCRIPTION:[Order on Motion to Stay]\nhttps://ecf.med.uscourts.gov/cgi-bi
- n/DktRpt.pl?70541
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70541
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
