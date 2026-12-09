@@ -25,6 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:349f0ab6a70e176c@fed-dme-opinions.maine-government-feeds
+DTSTAMP:20261209T204632Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:[Federal Maine-Related] Jane Hahnel v. City of Bath\, et al.
+DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE JANE HAHNEL\, )
+  ) Plaintiff\, ) ) v. ) 2:26-cv-00569-SDN\nOriginal document\nhttps://www.
+ courtlistener.com/opinion/11423484/jane-hahnel-v-city-of-bath-et-al/
+URL:https://www.courtlistener.com/opinion/11423484/jane-hahnel-v-city-of-b
+ ath-et-al/
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c94f5b7245ba8aae@fed-dme-opinions.maine-government-feeds
 DTSTAMP:20261208T181356Z
 DTSTART;VALUE=DATE:20261207
@@ -742,19 +755,6 @@ DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE JUSTIN R. BOUCH
  y-jail-et-al/
 URL:https://www.courtlistener.com/opinion/11043653/justin-r-boucher-v-kenn
  ebec-county-jail-et-al/
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4d7c51e6902f701f@fed-dme-opinions.maine-government-feeds
-DTSTAMP:20261022T114646Z
-DTSTART;VALUE=DATE:20261021
-SUMMARY:[Federal Maine-Related] Tyrone Trask v. Cas Bryant\, et al.
-DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE TYRONE TRASK\, 
- ) ) Plaintiff ) ) v. ) 1:26-cv-00534-LEW\nOriginal document\nhttps://www.c
- ourtlistener.com/opinion/11042187/tyrone-trask-v-cas-bryant-et-al/
-URL:https://www.courtlistener.com/opinion/11042187/tyrone-trask-v-cas-brya
- nt-et-al/
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

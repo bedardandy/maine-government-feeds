@@ -25,6 +25,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eee65c7f5961f799@fed-register-public-inspection.maine-government-feeds
+DTSTAMP:20261209T204649Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:[Federal Maine-Related] Fisheries of the Caribbean\, Gulf of Ameri
+ ca\, and South Atlantic: Snapper-Grouper Fishery of the South Atlantic Reg
+ ion\; Abbreviated Framework Amendment 5
+DESCRIPTION:FR DOC #: 2026-25040\; Publication Date: 2026-12-10\; 117 KB\;
+  10 pages\nhttps://www.federalregister.gov/documents/2026/12/10/2026-25040
+ /fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-gro
+ uper-fishery-of-the-south
+URL:https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisher
+ ies-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fi
+ shery-of-the-south
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f6173e000a648bc7@fed-register-public-inspection.maine-government-feeds
 DTSTAMP:20261208T015918Z
 DTSTART;VALUE=DATE:20261207
@@ -768,23 +785,6 @@ DESCRIPTION:FR DOC #: 2026-18778\; Publication Date: 2026-09-14\; 459 KB\;
 URL:https://www.federalregister.gov/documents/2026/09/14/2026-18778/review
  -of-the-commissions-assessment-and-collection-of-regulatory-fees-for-fisca
  l-year-2026--
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:08899f015993a869@fed-register-public-inspection.maine-government-feeds
-DTSTAMP:20260910T162344Z
-DTSTART;VALUE=DATE:20260910
-SUMMARY:[Federal Maine-Related] Fisheries of the Northeastern United State
- s: Atlantic Bluefish Fishery\; Quota Transfer from New Jersey to North Car
- olina
-DESCRIPTION:FR DOC #: 2026-18623\; Publication Date: 2026-09-11\; 102 KB\;
-  3 pages\nhttps://www.federalregister.gov/documents/2026/09/11/2026-18623/
- fisheries-of-the-northeastern-united-states-atlantic-bluefish-fishery-quot
- a-transfer-from-new-jersey
-URL:https://www.federalregister.gov/documents/2026/09/11/2026-18623/fisher
- ies-of-the-northeastern-united-states-atlantic-bluefish-fishery-quota-tran
- sfer-from-new-jersey
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
