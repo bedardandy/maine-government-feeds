@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:a305c42cd875559c@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261210T142356Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Federal Maine-Related] 26-569 - HAHNEL v. CITY OF BATH et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00569/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00569/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:40516d681c887312@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261210T142356Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Federal Maine-Related] 26-114 - USA v. COMMUNITY HOME HEALTH CARE
+  LLC et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00114/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00114/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6f09a721aae3582a@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261209T034437Z
 DTSTART;VALUE=DATE:20261208
@@ -616,31 +641,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00534/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00534/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e0009beae36ee3bb@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261022T043915Z
-DTSTART;VALUE=DATE:20261021
-SUMMARY:[Federal Maine-Related] 25-398 - MORIN v. MAINE DEPARTMENT OF HEAL
- TH AND HUMAN SERVICES et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00398/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00398/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1a11e9a0b78d7a5f@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261022T043915Z
-DTSTART;VALUE=DATE:20261021
-SUMMARY:[Federal Maine-Related] 25-366 - NEWREZ LLC v. SWENSON
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00366/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00366/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

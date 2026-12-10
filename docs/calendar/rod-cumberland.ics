@@ -24,6 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:245f9efd3df7f152@rod-cumberland.maine-government-feeds
+DTSTAMP:20261210T142335Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Registries of Deeds] Page updated: Cumberland County Registry of 
+ Deeds
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + The Registry has a new search website\, please visit the "search for 
+ county properties" link below.\nRemoved:\n  - Registry of Deeds\nhttps://w
+ ww.cumberlandcountyme.gov/departments/registry_of_deeds/index.php
+URL:https://www.cumberlandcountyme.gov/departments/registry_of_deeds/index
+ .php
+CATEGORIES:Registries of Deeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a08ab82b905af84b@rod-cumberland.maine-government-feeds
 DTSTAMP:20261209T034411Z
 DTSTART;VALUE=DATE:20261209

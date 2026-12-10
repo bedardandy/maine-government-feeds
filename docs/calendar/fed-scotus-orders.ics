@@ -25,6 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3d01e48fd6bca157@fed-scotus-orders.maine-government-feeds
+DTSTAMP:20261210T142407Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Federal Maine-Related] Page updated: U.S. Supreme Court — Order
+ s of the Court (current Term)
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + 12/07/26\n  + Order List\n  + More\nRemoved:\n  - More\nhttps://www.s
+ upremecourt.gov/orders/ordersofthecourt/26
+URL:https://www.supremecourt.gov/orders/ordersofthecourt/26
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8ab376cfcc3ca2e5@fed-scotus-orders.maine-government-feeds
 DTSTAMP:20261207T080008Z
 DTSTART;VALUE=DATE:20261207
@@ -749,22 +763,6 @@ DESCRIPTION:This page's content changed since the last check. Visit the pa
  ge directly to review the update.\n\nWhat changed (text excerpt):\nRemoved
  :\n  - Search term too short\n  - Invalid text in search term. Try again\n
  https://www.supremecourt.gov/orders/ordersofthecourt/25
-URL:https://www.supremecourt.gov/orders/ordersofthecourt/25
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a3722f9f9dce9c0f@fed-scotus-orders.maine-government-feeds
-DTSTAMP:20260706T201258Z
-DTSTART;VALUE=DATE:20260706
-SUMMARY:[Federal Maine-Related] Page updated: U.S. Supreme Court — Order
- s of the Court (current Term)
-DESCRIPTION:This page's content changed since the last check. Visit the pa
- ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
- n  + Search term too short\n  + Invalid text in search term. Try again\n  
- + 07/06/26\n  + Miscellaneous Order\n  + 07/06/26\n  + Miscellaneous Order
- \n  + More\nRemoved:\n  - More\nhttps://www.supremecourt.gov/orders/orders
- ofthecourt/25
 URL:https://www.supremecourt.gov/orders/ordersofthecourt/25
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT

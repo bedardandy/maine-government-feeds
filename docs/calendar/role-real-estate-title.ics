@@ -24,6 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:245f9efd3df7f152@role-real-estate-title.maine-government-feeds
+DTSTAMP:20261210T142335Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Curated Role Feeds] Page updated: Cumberland County Registry of D
+ eeds
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + The Registry has a new search website\, please visit the "search for 
+ county properties" link below.\nRemoved:\n  - Registry of Deeds\nhttps://w
+ ww.cumberlandcountyme.gov/departments/registry_of_deeds/index.php
+URL:https://www.cumberlandcountyme.gov/departments/registry_of_deeds/index
+ .php
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:232ffc947c017e89@role-real-estate-title.maine-government-feeds
 DTSTAMP:20261209T034542Z
 DTSTART;VALUE=DATE:20261209
@@ -1200,20 +1216,6 @@ DESCRIPTION:Skip First Level Navigation\nSkip All Navigation\nMaine.gov\nA
   $7.55 to\n$7.85 p\nhttp://www.maine.gov/labor/news_events/article.shtml?i
  d=13362373
 URL:http://www.maine.gov/labor/news_events/article.shtml?id=13362373
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7d48eb9391662029@role-real-estate-title.maine-government-feeds
-DTSTAMP:20260918T044107Z
-DTSTART;VALUE=DATE:20260918
-SUMMARY:[Curated Role Feeds] Page updated: Knox County Probate Court
-DESCRIPTION:This page's content changed since the last check. Visit the pa
- ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
- n  + Registry of Probate\nRemoved:\n  - No Passport Processing after 2:00 
- PM and the office will close at 3:00 PM on September 15\, 2026.\nhttps://k
- noxcountymaine.gov/county_departments/probate/index.php
-URL:https://knoxcountymaine.gov/county_departments/probate/index.php
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

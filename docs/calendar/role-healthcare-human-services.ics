@@ -25,6 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:40516d681c887312@role-healthcare-human-services.maine-government-feeds
+DTSTAMP:20261210T142356Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Curated Role Feeds] 26-114 - USA v. COMMUNITY HOME HEALTH CARE LL
+ C et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00114/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00114/context
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2c117b2573f34f7d@role-healthcare-human-services.maine-government-feeds
 DTSTAMP:20261205T202504Z
 DTSTART;VALUE=DATE:20261204
@@ -563,19 +576,6 @@ DESCRIPTION:HRSA is publishing this notice of petitions received under the
  of-petitions-received
 URL:https://www.federalregister.gov/documents/2026/10/23/2026-21672/nation
  al-vaccine-injury-compensation-program-list-of-petitions-received
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e0009beae36ee3bb@role-healthcare-human-services.maine-government-feeds
-DTSTAMP:20261022T043915Z
-DTSTART;VALUE=DATE:20261021
-SUMMARY:[Curated Role Feeds] 25-398 - MORIN v. MAINE DEPARTMENT OF HEALTH 
- AND HUMAN SERVICES et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00398/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00398/context
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
