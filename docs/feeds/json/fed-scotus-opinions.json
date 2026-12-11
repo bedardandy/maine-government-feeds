@@ -6,6 +6,24 @@
   "description": "Table columns: running #, Date, Docket, Name (linked PDF), Justice, Citation. The {scotus_ot_term} placeholder is resolved automatically at build time (scripts/common.py: scotus_ot_term()) using the rule that October Term N runs from the first Monday in October of year 2000+N through the following October — no manual update needed.",
   "items": [
     {
+      "id": "https://www.supremecourt.gov/opinions/26pdf/25-459_new_o7jp.pdf#ac46168b51f4a008",
+      "url": "https://www.supremecourt.gov/opinions/26pdf/25-459_new_o7jp.pdf",
+      "title": "Salazar v. Paramount Global",
+      "content_text": "1 (Slip Opinion) OCTOBER TERM, 2026 \nSyllabus \nNOTE: Where it is feasible, a syllabus (headnote) will be released, as is \nbeing done in connection with this case, at the time the opinion is issued. \nThe syllabus constitutes no part of the opinion of the Court but has been \nprepared by the Reporter of Decisions for the convenience of the reader. \nSee United States v. Detroit Timber & Lumber Co., 200 U. S. 321, 337. \nSUPREME COURT OF THE UNITED STATES \nSyllabus \nSALAZAR v. PARAMOUNT GLOBAL, DBA 247SPORTS \nCERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR \nTHE SIXTH CIRCUIT \nNo. 25–459. Argued October 14, 2026—Decided December 9, 2026 \nThis case involves a dispute over the meaning of the term “consumer” in \nthe Video Privacy Protection Act of 1988 (VPPA), which generally pro-\nhibits “video tape service provider[s]” from “knowingly disclos[ing] . . . \npersonally identifiable information concerning any consumer of such \nprovider” without the consumer’s consent.  18 U. S. C. §2710(b).  Par -\namount operates 247Sports, a websit e focused on college sports that \nincludes various content, including vi deo clips, and allows visitors to\nsubscribe to an email newsletter.  Wh ile most of the site’s content is \navailable for free, Paramount allegedly embeds a “Meta pixel” in its\nfree videos to target advertising to the specific user; if a user has logged \ninto Facebook and then opens a video on 247Sports using the same\nbrowser, the Meta pixel enables Facebook to identify the user and what \nhe is watching, allowing Facebook and Paramount to better target ads \nand increase their revenues.  Michael Salazar—who accessed \n247Sports and subscribed to its newsletter—filed suit alleging that \nParamount violated his rights under the VPPA by knowingly disclos -\ning his “personally identifiable information” without his consent. The \nlitigation below turned on whether Mr. Salazar was a “consumer’’ en -\ntitled to the VPPA’s protections; the Act defines “consumer” as “any\nrenter, purchaser,",
+      "date_published": "2026-12-09T00:00:00+00:00",
+      "_first_seen": "2026-12-11T09:11:45.686933+00:00",
+      "tags": [
+        "Federal Maine-Related",
+        "U.S. Supreme Court opinions/orders"
+      ],
+      "attachments": [
+        {
+          "url": "https://www.supremecourt.gov/opinions/26pdf/25-459_new_o7jp.pdf",
+          "mime_type": "application/pdf"
+        }
+      ]
+    },
+    {
       "id": "https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf#41166829f332507e",
       "url": "https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf",
       "title": "Salazar v. Paramount Global",
@@ -944,24 +962,6 @@
       "attachments": [
         {
           "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
-          "mime_type": "application/pdf"
-        }
-      ]
-    },
-    {
-      "id": "https://www.supremecourt.gov/opinions/25pdf/24-1063new_l5gm.pdf#12bca6ee0ca0c41f",
-      "url": "https://www.supremecourt.gov/opinions/25pdf/24-1063new_l5gm.pdf",
-      "title": "Hunter v. United States",
-      "content_text": "Hunter v. United States",
-      "date_published": "2026-06-18T00:00:00+00:00",
-      "_first_seen": "2026-07-01T20:23:05.832780+00:00",
-      "tags": [
-        "Federal Maine-Related",
-        "U.S. Supreme Court opinions/orders"
-      ],
-      "attachments": [
-        {
-          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1063new_l5gm.pdf",
           "mime_type": "application/pdf"
         }
       ]
