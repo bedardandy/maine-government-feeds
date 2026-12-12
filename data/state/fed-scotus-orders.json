@@ -1,9 +1,21 @@
 {
-  "content_hash": "9cbf228602b3a71c0bcd2a767dff62063f47974edccb69e50b7c571d30dfb736",
+  "content_hash": "c14299ebaa050e664810fb8967a58449cff033d3f368365c172ddae862dcb077",
   "etag": null,
   "first_monitored": "2026-07-05T18:01:10.982256+00:00",
   "id": "fed-scotus-orders",
   "items": [
+    {
+      "first_seen": "2026-12-12T22:01:40.263222+00:00",
+      "id": "21c77a22f2700183",
+      "link": "https://www.supremecourt.gov/orders/ordersofthecourt/26",
+      "published": "2026-12-12T22:01:40.263222+00:00",
+      "roles": [
+        "civil-litigation-appellate"
+      ],
+      "roles_v": 1,
+      "summary": "This page's content changed since the last check. Visit the page directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\n  + 12/11/26\n  + Miscellaneous Order\n  + 12/11/26\n  + Miscellaneous Order\n  + 12/10/26\n  + Miscellaneous Order\n  + More\nRemoved:\n  - Search term too short\n  - Invalid text in search term. Try again\n  - More",
+      "title": "Page updated: U.S. Supreme Court — Orders of the Court (current Term)"
+    },
     {
       "_minor_change": true,
       "first_seen": "2026-12-10T14:24:07.554343+00:00",
@@ -593,25 +605,11 @@
       "roles_v": 1,
       "summary": "This page's content changed since the last check. Visit the page directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\n  + Search term too short\n  + Invalid text in search term. Try again",
       "title": "Page updated: U.S. Supreme Court — Orders of the Court (current Term)"
-    },
-    {
-      "first_seen": "2026-07-12T03:54:06.226776+00:00",
-      "id": "82c0a0b4ffa13146",
-      "link": "https://www.supremecourt.gov/orders/ordersofthecourt/25",
-      "published": "2026-07-12T03:54:06.226776+00:00",
-      "roles": [
-        "civil-litigation-appellate"
-      ],
-      "roles_v": 1,
-      "summary": "This page's content changed since the last check. Visit the page directly to review the update.\n\nWhat changed (text excerpt):\nRemoved:\n  - Search term too short\n  - Invalid text in search term. Try again",
-      "title": "Page updated: U.S. Supreme Court — Orders of the Court (current Term)"
     }
   ],
-  "last_modified": "Fri, 11 Dec 2026 21:17:55 GMT",
+  "last_modified": "Sat, 12 Dec 2026 18:43:23 GMT",
   "page_lines": [
     "SEARCH TIPS",
-    "Search term too short",
-    "Invalid text in search term. Try again",
     "ADVANCED SEARCH",
     "DOCKET SEARCH",
     "Search",
@@ -700,6 +698,12 @@
     "2011",
     "2010",
     "Term Year: 2026",
+    "12/11/26",
+    "Miscellaneous Order",
+    "12/11/26",
+    "Miscellaneous Order",
+    "12/10/26",
+    "Miscellaneous Order",
     "12/07/26",
     "Order List",
     "12/05/26",
@@ -734,13 +738,13 @@
     "Miscellaneous Order",
     "11/05/26",
     "Miscellaneous Order",
+    "More",
     "11/05/26",
     "Miscellaneous Order",
     "11/02/26",
     "Miscellaneous Order",
     "10/27/26",
     "Miscellaneous Order",
-    "More",
     "10/21/26",
     "Miscellaneous Order",
     "10/20/26",
@@ -832,6 +836,5 @@
     "SUPREME COURT OF THE UNITED STATES",
     "1 First Street, NE",
     "Washington, DC 20543"
-  ],
-  "pending_hash": "c14299ebaa050e664810fb8967a58449cff033d3f368365c172ddae862dcb077"
+  ]
 }

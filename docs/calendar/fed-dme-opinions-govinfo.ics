@@ -25,6 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:a64e99d82a397395@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261212T220131Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:[Federal Maine-Related] 14-018 - USA v. COLLINS
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_14-cr-00018/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_14-cr-00018/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b24c5448bf6f0357@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261212T220131Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:[Federal Maine-Related] 25-307 - YANCY v. LIBBY et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00307/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00307/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a305c42cd875559c@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261210T142356Z
 DTSTART;VALUE=DATE:20261210
@@ -617,30 +641,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00184/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00184/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1afec7b9b921bb24@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261024T043216Z
-DTSTART;VALUE=DATE:20261023
-SUMMARY:[Federal Maine-Related] 24-106 - USA v. STENDEBACH
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_24-cr-00106/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_24-cr-00106/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fc5f52cf51117c56@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261023T044509Z
-DTSTART;VALUE=DATE:20261022
-SUMMARY:[Federal Maine-Related] 26-534 - TRASK v. BRYANT et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00534/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00534/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
