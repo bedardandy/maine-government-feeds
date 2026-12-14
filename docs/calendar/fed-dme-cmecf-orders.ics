@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:98b52db4292ac876@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261214T074941Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:[Federal Maine-Related] 1:26-cv-00344 COTTLE v. MACDOUGAL et al
+DESCRIPTION:[Order on Motion to Amend Scheduling Order]\nhttps://ecf.med.u
+ scourts.gov/cgi-bin/DktRpt.pl?70916
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70916
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:455563c52527a9bb@fed-dme-cmecf-orders.maine-government-feeds
 DTSTAMP:20261212T055007Z
 DTSTART;VALUE=DATE:20261211
@@ -584,17 +595,6 @@ DTSTART;VALUE=DATE:20261207
 SUMMARY:[Federal Maine-Related] 1:14-cr-00147-1 USA v. HAMEL\, et al
 DESCRIPTION:[Order]\nhttps://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?47454
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?47454
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:74faffd53aee5f5d@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261208T015912Z
-DTSTART;VALUE=DATE:20261207
-SUMMARY:[Federal Maine-Related] 2:20-cr-00083-2 USA v. PAXSON et al
-DESCRIPTION:[Order on Petition on Supervised Release (Unsealed)]\nhttps://
- ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?59340
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?59340
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -6,6 +6,24 @@
   "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them.",
   "items": [
     {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70916#98b52db4292ac876",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70916",
+      "title": "1:26-cv-00344 COTTLE v. MACDOUGAL et al",
+      "content_text": "[Order on Motion to Amend Scheduling Order]",
+      "date_published": "2026-12-13T16:56:58+00:00",
+      "_first_seen": "2026-12-14T07:49:41.099357+00:00",
+      "content_html": "[Order on Motion to Amend Scheduling Order]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00344"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67728#455563c52527a9bb",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67728",
       "title": "2:25-cv-00108 LANTOS v. SOCIAL SECURITY ADMINISTRATION COMMISSIONER",
@@ -944,25 +962,6 @@
       "_meta": {
         "docket": [
           "1:14-cr-00147"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?59340#74faffd53aee5f5d",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?59340",
-      "title": "2:20-cr-00083-2 USA v. PAXSON et al",
-      "content_text": "[Order on Petition on Supervised Release (Unsealed)]",
-      "date_published": "2026-12-07T16:39:26+00:00",
-      "_first_seen": "2026-12-08T01:59:12.656805+00:00",
-      "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:20-cr-00083"
         ]
       }
     }
