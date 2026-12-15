@@ -24,4 +24,21 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:5844be7da9d26d19@leg-hearings-schedule.maine-government-feeds
+DTSTAMP:20261215T100026Z
+DTSTART;TZID=America/New_York:20261221T093000
+DTEND;TZID=America/New_York:20261221T103000
+SUMMARY:[Maine Legislature] Public Hearing: LD 1 (SP0008) — Appropriatio
+ ns and Financial Affairs — Mon Dec 21\, 2026 9:30 AM
+DESCRIPTION:An Act to Provide Emergency Heating Relief\nLocation: State Ho
+ use\, Room 228\nCommittee: Appropriations and Financial Affairs\nSponsor: 
+ President Matthea Daughtry of Cumberland\nhttps://legislature.maine.gov/bi
+ lls/display_ps.asp?paper=SP0008&snum=133
+URL:https://legislature.maine.gov/bills/display_ps.asp?paper=SP0008&snum=1
+ 33
+CATEGORIES:Maine Legislature
+LOCATION:State House\, Room 228
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

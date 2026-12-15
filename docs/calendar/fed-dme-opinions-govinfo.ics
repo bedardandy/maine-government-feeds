@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:9742f20ffc00e487@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261215T100147Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:[Federal Maine-Related] 24-130 - USA v. MCBREAIRTY
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_24-cr-00130/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cr-00130/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a64e99d82a397395@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261212T220131Z
 DTSTART;VALUE=DATE:20261212
@@ -629,18 +641,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00640/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00640/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c00136f718f14a42@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261024T043216Z
-DTSTART;VALUE=DATE:20261023
-SUMMARY:[Federal Maine-Related] 25-184 - BOUCHER v. PUZZUTO\, et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00184/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00184/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

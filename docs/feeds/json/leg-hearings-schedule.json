@@ -4,5 +4,21 @@
   "home_page_url": "https://legislature.maine.gov/bills/phwkSched.html",
   "feed_url": "https://bedardandy.github.io/maine-government-feeds/feeds/json/leg-hearings-schedule.json",
   "description": "Structured hearing/work-session data POSTed from the Legislature's own schedule endpoint (legislature.maine.gov/bills/getPHWSForDate.asp, the same call the phwkSched.html page makes client-side), covering a window from 7 days back to 38 days ahead. Each item is one scheduled Public Hearing or Work Session with bill, committee, time, and room; the ICS calendar for this source carries real event times and locations. Zero items outside legislative sessions is normal, not a failure.",
-  "items": []
+  "items": [
+    {
+      "id": "https://legislature.maine.gov/bills/display_ps.asp?paper=SP0008&snum=133#5844be7da9d26d19",
+      "url": "https://legislature.maine.gov/bills/display_ps.asp?paper=SP0008&snum=133",
+      "title": "Public Hearing: LD 1 (SP0008) — Appropriations and Financial Affairs — Mon Dec 21, 2026 9:30 AM",
+      "content_text": "An Act to Provide Emergency Heating Relief\nLocation: State House, Room 228\nCommittee: Appropriations and Financial Affairs\nSponsor: President Matthea Daughtry of Cumberland",
+      "date_published": "2026-12-21T09:30:00+00:00",
+      "_first_seen": "2026-12-15T10:00:26.573476+00:00",
+      "tags": [
+        "Maine Legislature",
+        "Committee notices"
+      ],
+      "_meta": {
+        "ld": 1
+      }
+    }
+  ]
 }
