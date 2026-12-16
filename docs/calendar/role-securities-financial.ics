@@ -25,6 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2186fe5406efb241@role-securities-financial.maine-government-feeds
+DTSTAMP:20261216T055550Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:[Curated Role Feeds] SEC Hosts Examinations Summit With CFTC\, FIN
+ RA and NFA
+DESCRIPTION:As part of ongoing harmonization efforts\, today senior offici
+ als from the Securities and Exchange Commission (SEC) and the Commodity Fu
+ tures Trading Commission (CFTC) participated in a summit with officials fr
+ om the Financial Industry Regulatory…\nhttps://www.sec.gov/newsroom/pres
+ s-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa
+URL:https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examina
+ tions-summit-cftc-finra-nfa
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7e4f4e80068b74bd@role-securities-financial.maine-government-feeds
 DTSTAMP:20261215T100202Z
 DTSTART;VALUE=DATE:20261214
@@ -1066,22 +1082,6 @@ DESCRIPTION:The Securities and Exchange Commission announced today that it
  a-age-super-intelligence
 URL:https://www.sec.gov/newsroom/press-releases/2026-106-sec-announces-rou
  ndtable-machine-understandable-data-age-super-intelligence
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c185f0211e402d58@role-securities-financial.maine-government-feeds
-DTSTAMP:20261015T212108Z
-DTSTART;VALUE=DATE:20261015
-SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
-DESCRIPTION:In the week ending October 10\, the advance figure for seasona
- lly adjusted initial claims was 199\,000\, an increase of 1\,000 from the 
- previous week's revised level. The previous week's level was revised up by
-  1\,000 from 197\,000 to 198\,000. The 4-week moving average was 198\,500\
- , an increase of 250 from the previous week's revised average. The previou
- s week's average was revised up by 250 from 198\,000 to 198\,250.\nhttp://
- www.dol.gov/node/186182
-URL:http://www.dol.gov/node/186182
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

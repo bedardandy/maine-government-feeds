@@ -24,18 +24,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:8c5172ba9e6d6678@fed-ca1-local-rules.maine-government-feeds
-DTSTAMP:20260705T184001Z
-DTSTART;VALUE=DATE:20260705
-SUMMARY:[Federal Maine-Related] Monitoring started: U.S. Court of Appeals 
- for the First Circuit — Local Rules
-DESCRIPTION:This source is being monitored for changes. No update has been
-  detected yet\; a new item will appear here the next time the page changes
- . This placeholder confirms the feed is live.\nhttps://www.ca1.uscourts.go
- v/local-rules
-URL:https://www.ca1.uscourts.gov/local-rules
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

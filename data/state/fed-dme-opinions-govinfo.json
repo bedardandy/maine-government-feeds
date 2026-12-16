@@ -3,11 +3,21 @@
   "id": "fed-dme-opinions-govinfo",
   "items": [
     {
+      "first_seen": "2026-12-16T05:55:38.621582+00:00",
+      "id": "9ec4bab20158ff47",
+      "link": "https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cr-00082/context",
+      "published": "2026-12-15T21:36:22+00:00",
+      "roles": [],
+      "roles_v": 1,
+      "summary": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
+      "summary_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_26-cr-00082/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_26-cr-00082/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-2_26-cr-00082.zip\">ZIP</a>",
+      "title": "26-082 - USA v. MAVUNGO-RAYMOND"
+    },
+    {
       "first_seen": "2026-12-15T10:01:47.667829+00:00",
       "id": "9742f20ffc00e487",
       "link": "https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cr-00130/context",
       "published": "2026-12-14T21:19:00+00:00",
-      "roles": [],
       "roles_v": 1,
       "summary": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
       "summary_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_24-cr-00130/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_24-cr-00130/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-1_24-cr-00130.zip\">ZIP</a>",
@@ -542,19 +552,9 @@
       "summary": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
       "summary_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_26-cv-00257/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_26-cv-00257/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-2_26-cv-00257.zip\">ZIP</a>",
       "title": "26-257 - SULLIVAN TIRE OF MAINE LLC et al v. CENTRAL TIRE CO INC et al"
-    },
-    {
-      "first_seen": "2026-10-25T04:37:08.797081+00:00",
-      "id": "23da2fbc0af2ac92",
-      "link": "https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00640/context",
-      "published": "2026-10-24T21:43:02+00:00",
-      "roles_v": 1,
-      "summary": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
-      "summary_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_25-cv-00640/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_25-cv-00640/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-1_25-cv-00640.zip\">ZIP</a>",
-      "title": "25-640 - BURTON v. THAYER"
     }
   ],
-  "last_modified": "Mon, 14 Dec 2026 21:19:00 GMT",
+  "last_modified": "Tue, 15 Dec 2026 21:36:22 GMT",
   "seen": {
     "0027ae78dd08c4db": {
       "first_seen": "2026-08-13T02:44:26.686723+00:00",
@@ -1135,6 +1135,10 @@
     "9e3a6c594042de97": {
       "first_seen": "2026-10-18T04:29:06.085952+00:00",
       "published": "2026-10-17T23:17:16+00:00"
+    },
+    "9ec4bab20158ff47": {
+      "first_seen": "2026-12-16T05:55:38.621582+00:00",
+      "published": "2026-12-15T21:36:22+00:00"
     },
     "9f18c485753513f9": {
       "first_seen": "2026-08-02T11:19:03.809694+00:00",

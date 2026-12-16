@@ -6,6 +6,19 @@
   "description": "Official GPO govinfo USCOURTS feed of new/updated D. Maine opinions with authenticated GPO PDFs. Feed URL taken from GPO's own published feed directory (github.com/usgpo/rss). Complements fed-dme-opinions (CourtListener) with an official redundant path; some overlap between the two is expected. GPO notes feed notifications may pause during bulk reprocessing.",
   "items": [
     {
+      "id": "https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cr-00082/context#9ec4bab20158ff47",
+      "url": "https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cr-00082/context",
+      "title": "26-082 - USA v. MAVUNGO-RAYMOND",
+      "content_text": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
+      "date_published": "2026-12-15T21:36:22+00:00",
+      "_first_seen": "2026-12-16T05:55:38.621582+00:00",
+      "content_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_26-cr-00082/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-2_26-cr-00082/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-2_26-cr-00082.zip\">ZIP</a>",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court opinions"
+      ]
+    },
+    {
       "id": "https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cr-00130/context#9742f20ffc00e487",
       "url": "https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cr-00130/context",
       "title": "24-130 - USA v. MCBREAIRTY",
@@ -658,19 +671,6 @@
         "Federal Maine-Related",
         "District Court opinions",
         "role:business-corporate"
-      ]
-    },
-    {
-      "id": "https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00640/context#23da2fbc0af2ac92",
-      "url": "https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00640/context",
-      "title": "25-640 - BURTON v. THAYER",
-      "content_text": "Metadata download\nDescriptive Metadata (MODS)\nPreservation Metadata (PREMIS)\nAll Content and Metadata files, including granules\nZIP",
-      "date_published": "2026-10-24T21:43:02+00:00",
-      "_first_seen": "2026-10-25T04:37:08.797081+00:00",
-      "content_html": "<h2>Metadata download</h2>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_25-cv-00640/mods.xml\">Descriptive Metadata (MODS)</a><br/>\n<a href=\"https://www.govinfo.gov/metadata/pkg/USCOURTS-med-1_25-cv-00640/premis.xml\">Preservation Metadata (PREMIS)</a><br/>\n<h2>All Content and Metadata files, including granules</h2> <a href=\"https://www.govinfo.gov/content/pkg/USCOURTS-med-1_25-cv-00640.zip\">ZIP</a>",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court opinions"
       ]
     }
   ]
