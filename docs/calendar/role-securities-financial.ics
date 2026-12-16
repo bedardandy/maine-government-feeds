@@ -25,6 +25,25 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0dc1d39ef7d6d2c8@role-securities-financial.maine-government-feeds
+DTSTAMP:20261216T170813Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[Curated Role Feeds] SEC Charges Investment Adviser RTW with Repea
+ t Beneficial Ownership Reporting Violations During Contested Director Elec
+ tion
+DESCRIPTION:The Securities and Exchange Commission today announced settled
+  charges against RTW Investments LP\, a registered investment adviser\, fo
+ r failing to disclose significant beneficial ownership positions in Masimo
+  Corporation that it acquired for the purpose…\nhttps://www.sec.gov/news
+ room/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-ben
+ eficial-ownership-reporting-violations-during-contested
+URL:https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-inves
+ tment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-
+ contested
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2186fe5406efb241@role-securities-financial.maine-government-feeds
 DTSTAMP:20261216T055550Z
 DTSTART;VALUE=DATE:20261215
@@ -1065,23 +1084,6 @@ DESCRIPTION:WASHINGTON – The U.S. Department of Labor’s Wage and Hour
  Wage and Hour Division\, including the agen\nhttp://www.dol.gov/newsroom/
  releases/whd/whd20261019-0
 URL:http://www.dol.gov/newsroom/releases/whd/whd20261019-0
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d7f686849bf1e48c@role-securities-financial.maine-government-feeds
-DTSTAMP:20261019T222103Z
-DTSTART;VALUE=DATE:20261019
-SUMMARY:[Curated Role Feeds] SEC Announces Roundtable on Machine-Understan
- dable Data in the Age of Super Intelligence
-DESCRIPTION:The Securities and Exchange Commission announced today that it
-  will host a roundtable on November 9\, 2026\, to discuss the use of machi
- ne-understandable data and Super Intelligence (SI) and related risks and c
- osts.“In the age of SI\, high-quality…\nhttps://www.sec.gov/newsroom/p
- ress-releases/2026-106-sec-announces-roundtable-machine-understandable-dat
- a-age-super-intelligence
-URL:https://www.sec.gov/newsroom/press-releases/2026-106-sec-announces-rou
- ndtable-machine-understandable-data-age-super-intelligence
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

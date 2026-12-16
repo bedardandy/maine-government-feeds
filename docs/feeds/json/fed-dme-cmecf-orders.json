@@ -3,8 +3,98 @@
   "title": "U.S. District Court, District of Maine — CM/ECF Docket Entries (public RSS)",
   "home_page_url": "https://ecf.med.uscourts.gov/cgi-bin/CourtInfo.pl",
   "feed_url": "https://bedardandy.github.io/maine-government-feeds/feeds/json/fed-dme-cmecf-orders.json",
-  "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them. [STALE: source last verified 2026-12-15T10:01:56.364512+00:00; 1 consecutive fetch failure since — items below may be out of date.]",
+  "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them.",
   "items": [
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71581#406fcf3c6fad7177",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71581",
+      "title": "2:26-cv-00574 LEBLANC et al v. TOWN OF OGUNQUIT MAINE",
+      "content_text": "[Order]",
+      "date_published": "2026-12-16T16:12:14+00:00",
+      "_first_seen": "2026-12-16T17:08:01.722315+00:00",
+      "content_html": "[Order]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cv-00574"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70152#8dcb1e0ea8272309",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70152",
+      "title": "2:26-cv-00149 GARCIA v. CELLCO PARTNERSHIP",
+      "content_text": "[Order on Motion to Compel] (\n20\n)",
+      "date_published": "2026-12-15T21:41:47+00:00",
+      "_first_seen": "2026-12-16T17:08:01.722315+00:00",
+      "content_html": "[Order on Motion to Compel] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113813127?caseid=70152&amp;de_seq_num=99\">20</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cv-00149"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?52811#303b60c3ab1c8f6a",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?52811",
+      "title": "1:17-cr-00128-1 USA v. RICHARD",
+      "content_text": "[Order on Motion for Early Termination of Probation/Supervised Release]",
+      "date_published": "2026-12-15T19:59:52+00:00",
+      "_first_seen": "2026-12-16T17:08:01.722315+00:00",
+      "content_html": "[Order on Motion for Early Termination of Probation/Supervised Release]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:17-cr-00128"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71438#882cb96060a7ecee",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71438",
+      "title": "2:26-cv-00525 FEDERAL NATIONAL MORTGAGE ASSOCIATION v. GUAY et al",
+      "content_text": "[Order on Motion to Extend Time]",
+      "date_published": "2026-12-15T19:35:32+00:00",
+      "_first_seen": "2026-12-16T17:08:01.722315+00:00",
+      "content_html": "[Order on Motion to Extend Time]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cv-00525"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71467#ddd9cd06e7a35c69",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71467",
+      "title": "1:26-cv-00537 MORRISON et al v. BEAM et al",
+      "content_text": "[Scheduling Order] (\n13\n)",
+      "date_published": "2026-12-15T17:46:45+00:00",
+      "_first_seen": "2026-12-16T17:08:01.722315+00:00",
+      "content_html": "[Scheduling Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113812817?caseid=71467&amp;de_seq_num=55\">13</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00537"
+        ]
+      }
+    },
     {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71713#4b59662c6b7ee71d",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71713",
@@ -412,10 +502,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68483#f2ddaddbb1643b89",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68483",
       "title": "2:25-cr-00101-1 USA v. CARIDINE",
-      "content_text": "[Order on Motion to Amend]",
+      "content_text": "[Amended Judgment] (\n81\n)",
       "date_published": "2026-12-10T15:37:03+00:00",
       "_first_seen": "2026-12-11T09:11:53.227500+00:00",
-      "content_html": "[Order on Motion to Amend]",
+      "content_html": "[Amended Judgment] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113813037?caseid=68483&amp;de_seq_num=390\">81</a>)",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -431,10 +521,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?66933#e8ec9d5e4eca14fb",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?66933",
       "title": "2:24-cr-00138-1 USA v. STANCIOFF",
-      "content_text": "[Order on Motion to Amend]",
+      "content_text": "[Amended Judgment] (\n33\n)",
       "date_published": "2026-12-10T15:36:06+00:00",
       "_first_seen": "2026-12-11T09:11:53.227500+00:00",
-      "content_html": "[Order on Motion to Amend]",
+      "content_html": "[Amended Judgment] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113813014?caseid=66933&amp;de_seq_num=232\">33</a>)",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -867,102 +957,6 @@
       "_meta": {
         "docket": [
           "2:26-cr-00127"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71688#d2acb7c01aaf5950",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71688",
-      "title": "1:26-cv-00601 CURTIS et al v. SENNETT et al",
-      "content_text": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "date_published": "2026-12-08T16:24:27+00:00",
-      "_first_seen": "2026-12-08T18:14:54.796847+00:00",
-      "content_html": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:26-cv-00601"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68024#2d42d3c52598b075",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68024",
-      "title": "1:25-cv-00203 UNITED STATES DEPARTMENT OF AGRICULTURE v. ROY et al",
-      "content_text": "[Order on Motion to Amend Scheduling Order]",
-      "date_published": "2026-12-07T21:34:37+00:00",
-      "_first_seen": "2026-12-08T01:59:12.656805+00:00",
-      "content_html": "[Order on Motion to Amend Scheduling Order]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate",
-        "role:environmental-land-use"
-      ],
-      "_meta": {
-        "docket": [
-          "1:25-cv-00203"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68795#5c0e6c9dc42ee1a9",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68795",
-      "title": "2:25-cv-00430 LAZAREV v. KENNIFF",
-      "content_text": "[Order on Motion to Unseal Document] (\n16\n)",
-      "date_published": "2026-12-07T21:30:01+00:00",
-      "_first_seen": "2026-12-08T01:59:12.656805+00:00",
-      "content_html": "[Order on Motion to Unseal Document] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113808316?caseid=68795&amp;de_seq_num=83\">16</a>)",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:25-cv-00430"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?66823#04c18e5004c14ae0",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?66823",
-      "title": "1:24-cv-00384 BECKWITH et al v. FREY",
-      "content_text": "[Order on Motion for Miscellaneous Relief 1]",
-      "date_published": "2026-12-07T20:49:44+00:00",
-      "_first_seen": "2026-12-08T01:59:12.656805+00:00",
-      "content_html": "[Order on Motion for Miscellaneous Relief 1]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:24-cv-00384"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69457#32d3a1516a36cbcc",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69457",
-      "title": "2:25-cv-00599 FEDERAL NATIONAL MORTGAGE ASSOCIATION v. CIMINO",
-      "content_text": "[Order on Motion to Dismiss] (\n32\n)",
-      "date_published": "2026-12-07T20:39:48+00:00",
-      "_first_seen": "2026-12-08T01:59:12.656805+00:00",
-      "content_html": "[Order on Motion to Dismiss] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113808221?caseid=69457&amp;de_seq_num=145\">32</a>)",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:25-cv-00599"
         ]
       }
     }

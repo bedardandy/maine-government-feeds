@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:71703a7ab64dbb3d@bob-discipline-decisions.maine-government-feeds
+DTSTAMP:20261216T170823Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:[Maine Attorney Regulation] Board of Overseers of the Bar v. Georg
+ e Royle\, V.
+DESCRIPTION:https://www.maine.gov/tools/whatsnew/attach.php?id=13370152&an
+ =1
+URL:https://www.maine.gov/tools/whatsnew/attach.php?id=13370152&an=1
+CATEGORIES:Maine Attorney Regulation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3634f4d5b797af62@bob-discipline-decisions.maine-government-feeds
 DTSTAMP:20261027T221058Z
 DTSTART;VALUE=DATE:20261019
@@ -577,17 +589,6 @@ SUMMARY:[Maine Attorney Regulation] In Re: Stephen Sucy\, Esq.\, GAL
 DESCRIPTION:https://www.maine.gov/tools/whatsnew/attach.php?id=13305685&an
  =1
 URL:https://www.maine.gov/tools/whatsnew/attach.php?id=13305685&an=1
-CATEGORIES:Maine Attorney Regulation
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d1e9252b8eacae6c@bob-discipline-decisions.maine-government-feeds
-DTSTAMP:20260701T202317Z
-DTSTART;VALUE=DATE:20250810
-SUMMARY:[Maine Attorney Regulation] Stephen Sucy\, Esq.\, Guardian ad Litem
-DESCRIPTION:https://www.maine.gov/tools/whatsnew/attach.php?id=13305686&an
- =1
-URL:https://www.maine.gov/tools/whatsnew/attach.php?id=13305686&an=1
 CATEGORIES:Maine Attorney Regulation
 TRANSP:TRANSPARENT
 END:VEVENT

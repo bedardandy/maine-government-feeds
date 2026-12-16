@@ -3,8 +3,60 @@
   "title": "U.S. Bankruptcy Court, District of Maine — CM/ECF Docket Entries (public RSS)",
   "home_page_url": "https://ecf.meb.uscourts.gov/cgi-bin/CourtInfo.pl?location=main",
   "feed_url": "https://bedardandy.github.io/maine-government-feeds/feeds/json/fed-meb-cmecf-entries.json",
-  "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure. [STALE: source last verified 2026-12-15T10:01:57.168985+00:00; 1 consecutive fetch failure since — items below may be out of date.]",
+  "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
+    {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101369#83db0abca5e83060",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101369",
+      "title": "26-20094 Jessica M. Lewis",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 36",
+      "date_published": "2026-12-16T14:58:10+00:00",
+      "_first_seen": "2026-12-16T17:08:02.623391+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 36",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98853#0d883b6bf37ac360",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98853",
+      "title": "21-20239 Jeremy B. LaRose",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 37",
+      "date_published": "2026-12-16T13:27:09+00:00",
+      "_first_seen": "2026-12-16T17:08:02.623391+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 37",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101707#68ec044eae9b529e",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101707",
+      "title": "26-20284 Blue Ox Malthouse, LLC",
+      "content_text": "Type: bk Office: 2 Chapter: 11  [Response] (\n78\n)",
+      "date_published": "2026-12-15T19:31:06+00:00",
+      "_first_seen": "2026-12-16T17:08:02.623391+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005643029?caseid=101707&amp;pdf_header=&amp;de_seq_num=336\">78</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101456#01fef756226d2d6b",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101456",
+      "title": "26-20139 Katherine Gagnon and Roger Gagnon, Jr",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 62",
+      "date_published": "2026-12-15T18:33:36+00:00",
+      "_first_seen": "2026-12-16T17:08:02.623391+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 62",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
     {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101502#6469476a4da8e809",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101502",
@@ -500,10 +552,10 @@
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101708#75e2a3f517869bca",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101708",
       "title": "26-20285 Blue Ox Realty, LLC",
-      "content_text": "Type: bk Office: 2 Chapter: 11  [Objection] (\n33\n)",
+      "content_text": "Type: bk Office: 2 Chapter: 11  [Response] (\n45\n)",
       "date_published": "2026-10-23T14:19:34+00:00",
       "_first_seen": "2026-10-23T17:05:00.887987+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 11  [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005623667?de_seq_num=148&amp;caseid=101708&amp;pdf_header=\">33</a>)",
+      "content_html": "Type: bk Office: 2 Chapter: 11  [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005643032?caseid=101708&amp;pdf_header=&amp;de_seq_num=205\">45</a>)",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",
@@ -679,62 +731,6 @@
       "date_published": "2026-10-13T12:00:16+00:00",
       "_first_seen": "2026-10-13T14:08:07.783358+00:00",
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 75",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101576#4a0afb5dee3ef7b5",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101576",
-      "title": "26-20214 Kathleen A. Bickford",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 22",
-      "date_published": "2026-10-13T01:00:29+00:00",
-      "_first_seen": "2026-10-13T14:08:07.783358+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 22",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101560#c35371838ef41ef9",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101560",
-      "title": "26-20205 Petrina N. Muller",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 23",
-      "date_published": "2026-10-12T23:44:35+00:00",
-      "_first_seen": "2026-10-13T00:37:33.782341+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 23",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101537#51eb74c76ef37210",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101537",
-      "title": "26-20190 Donald J. Baker and Jeannine D. Baker",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 32",
-      "date_published": "2026-10-12T23:39:49+00:00",
-      "_first_seen": "2026-10-13T00:37:33.782341+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 32",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?96741#84b40c96b7ed6b84",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?96741",
-      "title": "19-10407 Cheri L White",
-      "content_text": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 108",
-      "date_published": "2026-10-09T20:55:20+00:00",
-      "_first_seen": "2026-10-09T22:37:18.878042+00:00",
-      "content_html": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 108",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",
