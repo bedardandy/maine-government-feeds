@@ -25,6 +25,57 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:5dc2f358ccd455e9@role-bankruptcy.maine-government-feeds
+DTSTAMP:20261217T220305Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:[Curated Role Feeds] 23-10157 Marissa E Kelley-Martunas
+DESCRIPTION:Type: bk Office: 1 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
+ nsent] 36\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?99818
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?99818
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05ec0daf40bded28@role-bankruptcy.maine-government-feeds
+DTSTAMP:20261217T215922Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:[Curated Role Feeds] Federal National Mortgage Association v. Jaso
+ n D. Smith et al.
+DESCRIPTION:MAINE SUPREME JUDICIAL COURT Reporter of Decisions \nDecision:
+   2026 ME 118 \nDocket: Pen-25-389 \nArgued: June 3\, 2026 \nDecided:  Dec
+ ember 17\, 2026 \n \nPanel:  STANFILL\, C.J.\, and MEAD\, DOUGLAS\, LIPEZ\
+ , and TAUB\, JJ.  \n \n \nFEDERAL NATIONAL MORTGAGE ASSOCIATION \n \nv. \n
+  \nJASON D. SMITH et al. \n \nDOUGLAS\, J. \n[¶1]  After a nonjury trial 
+ \, the Superior Court  (Penobscot County\, \nA. Murray\, J .) entered judg
+ ment in favor of  Federal National Mortgage \nAssociation (FNMA) on its co
+ mplaint for foreclosure with respect to property \nlocated on Station Road
+  in  Stacyville\, Maine.  KeyBank National Association\, a \nparty in inte
+ rest with a subordinate mortgage in the  Station Road property\, \nnow app
+ eals from the judgment\, contending that the court erred in determining \n
+ that KeyBank had failed to “preserve its interest in the property.”  B
+ ecause the \njudgment does not fully adjudicate the rights of all parties 
+  in interest\, we  \ndismiss the appeal as interlocutory.  \n[¶2]  In Apr
+ il 2024\, FNMA filed a foreclosure complaint against Jason D. \nSmith alle
+ ging that Smith was in default of the mortgage and requesting that \n 2 \n
+ the court determine the amount due on the note\, foreclose on the mortgage
+ \, and \n“[d]etermine the order of priority of such other parties as any
+  appear\, together \nwith the amounts due [to] such parties.”  The compl
+ aint named three parties in \ninterest:  KeyBank\, holder of a 2011 mortga
+ ge in the same property and alleged \nto be second in priority behind FNMA
+ ’s mortgage\; Synchrony Bank\, holder of a \nlien against the property p
+ ursuant to a 2021 writ of execution\; and Laura Smith\, \n“a [p]arty in 
+ [i]nterest pursuant to a [q]uitclaim [d]eed [in the Station Road \npropert
+ y] dated September 13\, 2016.”1   \n[¶3]  Jason Smith filed a timely an
+ swer and counterclaim.  KeyBank also \nsubsequently filed an answer to the
+  complaint as well as an affidavit of debt in \nsupport of its second-in-p
+ riority claim behind FNMA.  When Synchrony Bank \nand Laura Smith  “fail
+ ed to  appear\, plead or o\nhttps://www.courts.maine.gov/courts/sjc/lawcou
+ rt/2026/26me118.pdf
+URL:https://www.courts.maine.gov/courts/sjc/lawcourt/2026/26me118.pdf
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1f6f55ba1ccf0dfc@role-bankruptcy.maine-government-feeds
 DTSTAMP:20261217T000101Z
 DTSTART;VALUE=DATE:20261216
@@ -833,28 +884,6 @@ DESCRIPTION:Wednesday\, October 28\, 2026\nA general order has been issued
  l-order-regarding-bankruptcy-noticing-center-service-disruption-0
 URL:https://www.meb.uscourts.gov/news/general-order-regarding-bankruptcy-n
  oticing-center-service-disruption-0
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:94ecbe317a56843d@role-bankruptcy.maine-government-feeds
-DTSTAMP:20261028T053546Z
-DTSTART;VALUE=DATE:20261028
-SUMMARY:[Curated Role Feeds] 26-20245 Patrick A. Foster
-DESCRIPTION:Type: bk Office: 2 Chapter: 7 Trustee: Manhart\, Anthony J. [O
- bjection] (\n15\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101642
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101642
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9c50622d67cbe0da@role-bankruptcy.maine-government-feeds
-DTSTAMP:20261028T053546Z
-DTSTART;VALUE=DATE:20261028
-SUMMARY:[Curated Role Feeds] 26-20137 Joshua Ames
-DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Ob
- jection] (\n49\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101453
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101453
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

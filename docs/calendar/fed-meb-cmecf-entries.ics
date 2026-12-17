@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:5dc2f358ccd455e9@fed-meb-cmecf-entries.maine-government-feeds
+DTSTAMP:20261217T220305Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:[Federal Maine-Related] 23-10157 Marissa E Kelley-Martunas
+DESCRIPTION:Type: bk Office: 1 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
+ nsent] 36\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?99818
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?99818
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:83db0abca5e83060@fed-meb-cmecf-entries.maine-government-feeds
 DTSTAMP:20261216T170802Z
 DTSTART;VALUE=DATE:20261216
@@ -569,17 +580,6 @@ SUMMARY:[Federal Maine-Related] 26-20028 Gary J DeCoste
 DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
  nsent] 43\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101252
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101252
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e3032b72824c024f@fed-meb-cmecf-entries.maine-government-feeds
-DTSTAMP:20261013T140807Z
-DTSTART;VALUE=DATE:20261013
-SUMMARY:[Federal Maine-Related] 25-20117 Molly E Ritzo
-DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
- nsent] 75\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100821
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100821
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

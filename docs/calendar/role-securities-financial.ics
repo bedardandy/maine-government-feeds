@@ -25,6 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:4080f617f5cafa71@role-securities-financial.maine-government-feeds
+DTSTAMP:20261217T220314Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
+DESCRIPTION:In the week ending December 12\, the advance figure for season
+ ally adjusted initial claims was 181\,000\, a decrease of 14\,000 from the
+  previous week's revised level. The previous week's level was revised up b
+ y 2\,000 from 193\,000 to 195\,000. The 4-week moving average was 187\,000
+ \, a decrease of 5\,250 from the previous week's revised average. The prev
+ ious week's average was revised up by 500 from 191\,750 to 192\,250.\nhttp
+ ://www.dol.gov/newsroom/releases/eta/eta20261217
+URL:http://www.dol.gov/newsroom/releases/eta/eta20261217
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0dc1d39ef7d6d2c8@role-securities-financial.maine-government-feeds
 DTSTAMP:20261216T170813Z
 DTSTART;VALUE=DATE:20261216
@@ -203,20 +219,6 @@ CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a799f633a1efa0a7@role-securities-financial.maine-government-feeds
-DTSTAMP:20261211T091202Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
-DESCRIPTION:In the week ending December 5\, the advance figure for seasona
- lly adjusted initial claims was 193\,000\, an increase of 12\,000 from the
-  previous week's unrevised level of 181\,000. The 4-week moving average wa
- s 191\,750\, a decrease of 2\,250 from the previous week's unrevised avera
- ge of 194\,000.\nhttp://www.dol.gov/newsroom/releases/eta/eta20261210
-URL:http://www.dol.gov/newsroom/releases/eta/eta20261210
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:69c6aa1446848f6a@role-securities-financial.maine-government-feeds
 DTSTAMP:20261211T091202Z
 DTSTART;VALUE=DATE:20261210
@@ -252,6 +254,20 @@ DESCRIPTION:WASHINGTON – The U.S. Department of Labor recently finalize
  vestment opportunities and help more Americans build a se\nhttp://www.dol.
  gov/newsroom/releases/ebsa/ebsa20261210
 URL:http://www.dol.gov/newsroom/releases/ebsa/ebsa20261210
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a799f633a1efa0a7@role-securities-financial.maine-government-feeds
+DTSTAMP:20261211T091202Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
+DESCRIPTION:In the week ending December 5\, the advance figure for seasona
+ lly adjusted initial claims was 193\,000\, an increase of 12\,000 from the
+  previous week's unrevised level of 181\,000. The 4-week moving average wa
+ s 191\,750\, a decrease of 2\,250 from the previous week's unrevised avera
+ ge of 194\,000.\nhttp://www.dol.gov/newsroom/releases/eta/eta20261210
+URL:http://www.dol.gov/newsroom/releases/eta/eta20261210
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1045,45 +1061,6 @@ DESCRIPTION:The U.S. Securities and Exchange Commission (SEC) and the Fina
  ogue
 URL:https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autu
  mn-financial-regulatory-dialogue
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:72a48630a55cffee@role-securities-financial.maine-government-feeds
-DTSTAMP:20261019T222103Z
-DTSTART;VALUE=DATE:20261019
-SUMMARY:[Curated Role Feeds] US Department of Labor announces field assist
- ance bulletin withdrawing 3 opinion letters on tipped employees
-DESCRIPTION:WASHINGTON – The U.S. Department of Labor’s Wage and Hour
-  Division today announced the issuance of a new field assistance bulletin 
- addressing the treatment of related duties performed by tipped employees u
- nder the Fair Labor Standards Act. Field Assistance Bulletin No. 2026-1 
- brings the division’s guidance on tipped employees with dual jobs into a
- lignment with current regulations.The bulletin withdraws the division’s 
- 1979\, 1980\, and 1985 opinion letters concerning the application of dual 
- jobs regulations to tipped employees. The withdrawal of the three opinion 
- letters is necessary because they no longer reflect the division’s polic
- y or interpretation of the FLSA. The bulletin also clarifies that the curr
- ent dual jobs regulation focuses on whether an employee performs duties re
- lated to the employee’s tipped occupation\, rather than imposing a speci
- fic percentage-based limit on the time an employee may spend performing re
- lated\, non-tipped duties within that occupation.The publication of the ne
- w bulletin follows a 2024 federal court decision that vacated the departme
- nt’s 2021 dual jobs final rule. After that decision\, the department rem
- oved the regulatory text adopted under the 2021 rule and reinstated the or
- iginal dual jobs regulations.The new field assistance bulletin clarifies t
- hat no current Wage and Hour Division guidance relies on the former percen
- tage-based limit on the time a tipped employee may spend performing relate
- d\, non-tipped duties\, commonly known as the 80/20 rule. The division rem
- oved its 80/20 rule guidance from its Field Operations Handbook in Januar
- y 2025\, and the handbook is now consistent with the reinstated 1967 dual 
- jobs regulations.As noted in the most recent regulatory agenda\, the depa
- rtment is developing a notice of proposed rulemaking to amend various regu
- lations for tipped employees under the FLSA. The department welcomes publi
- c comments on the proposed rule once it is published.Learn more about the 
- Wage and Hour Division\, including the agen\nhttp://www.dol.gov/newsroom/
- releases/whd/whd20261019-0
-URL:http://www.dol.gov/newsroom/releases/whd/whd20261019-0
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

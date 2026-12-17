@@ -24,28 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d3120950c8bb31e@role-tax.maine-government-feeds
-DTSTAMP:20261212T055017Z
-DTSTART;VALUE=DATE:20261211
-SUMMARY:[Curated Role Feeds] US Department of Labor takes action following
-  antisemitic event at Job Corps Center
-DESCRIPTION:WASHINGTON – Following revelations of antisemitic acts by s
- tudents from the Quentin N. Burdick Job Corps Center in Minot\, North Dako
- ta\, the Department of Labor released the following statement:“Every stu
- dent who took part in these heinous actions has been expelled from the cen
- ter. At my direction\, the department has opened a federal investigation i
- nto the center\, and anyone found to have perpetrated or facilitated these
-  acts will be held accountable\,” said U.S. Secretary of Labor Keith Son
- derling. “I have also directed the department to examine Job Corps cente
- rs nationwide to ensure that not a single taxpayer dollar supports an envi
- ronment where any form of hate is tolerated. Under President Trump’s lea
- dership\, this administration has zero tolerance for such conduct.”\nhtt
- p://www.dol.gov/newsroom/releases/osec/osec20261211
-URL:http://www.dol.gov/newsroom/releases/osec/osec20261211
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e4b545a438ecfea9@role-tax.maine-government-feeds
 DTSTAMP:20261212T055017Z
 DTSTART;VALUE=DATE:20261211
@@ -74,6 +52,28 @@ DESCRIPTION:WASHINGTON – The U.S. Department of Labor and its Office of
  ector General’s Hotline.\nhttp://www.dol.gov/newsroom/releases/osec/osec
  20261211-0
 URL:http://www.dol.gov/newsroom/releases/osec/osec20261211-0
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d3120950c8bb31e@role-tax.maine-government-feeds
+DTSTAMP:20261212T055017Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:[Curated Role Feeds] US Department of Labor takes action following
+  antisemitic event at Job Corps Center
+DESCRIPTION:WASHINGTON – Following revelations of antisemitic acts by s
+ tudents from the Quentin N. Burdick Job Corps Center in Minot\, North Dako
+ ta\, the Department of Labor released the following statement:“Every stu
+ dent who took part in these heinous actions has been expelled from the cen
+ ter. At my direction\, the department has opened a federal investigation i
+ nto the center\, and anyone found to have perpetrated or facilitated these
+  acts will be held accountable\,” said U.S. Secretary of Labor Keith Son
+ derling. “I have also directed the department to examine Job Corps cente
+ rs nationwide to ensure that not a single taxpayer dollar supports an envi
+ ronment where any form of hate is tolerated. Under President Trump’s lea
+ dership\, this administration has zero tolerance for such conduct.”\nhtt
+ p://www.dol.gov/newsroom/releases/osec/osec20261211
+URL:http://www.dol.gov/newsroom/releases/osec/osec20261211
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -466,28 +466,6 @@ DESCRIPTION:Maine.gov\nAgencies\n|\nOnline Services\n|\nHelp\n|\nSearch Ma
 URL:https://www.maine.gov/dhhs/oms/providers/provider-bulletins/temporary-
  changes-referral-and-authorization-processes-ending-november-30-2026-2026-
  10-06
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0e79f6ca526a7657@role-tax.maine-government-feeds
-DTSTAMP:20261002T221252Z
-DTSTART;VALUE=DATE:20261002
-SUMMARY:[Curated Role Feeds] Secretary Sonderling statement on September j
- obs report
-DESCRIPTION:WASHINGTON – Secretary of Labor Keith Sonderling issued the
-  following statement regarding the September 2026 Employment Situation Rep
- ort:“President Trump’s economic agenda continues to deliver for Americ
- an workers and businesses. Construction employment rose 11\,000 in Septemb
- er\, marking seven straight months of growth. Manufacturing employment als
- o continues to expand\, adding 9\,000 jobs in September and 72\,000 for th
- e year.“After years of decline under the previous administration\, Presi
- dent Trump is driving an industrial renaissance that continues to expand. 
- Thanks to trillions of dollars of investment and the historic relief provi
- ded by the Working Families Tax Cuts\, American workers are keeping more o
- f what they earn while businesses have the certainty to invest and hire.
- ”\nhttp://www.dol.gov/newsroom/releases/osec/osec20261002
-URL:http://www.dol.gov/newsroom/releases/osec/osec20261002
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1468,6 +1446,22 @@ DESCRIPTION:This page's content changed since the last check. Visit the pa
  \nhttps://www.franklincountymaine.gov/county-operations/registry-of-deeds/
 URL:https://www.franklincountymaine.gov/county-operations/registry-of-deed
  s/
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec9c5f7796d01f31@role-tax.maine-government-feeds
+DTSTAMP:20260730T194858Z
+DTSTART;VALUE=DATE:20260730
+SUMMARY:[Curated Role Feeds] Page updated: Maine Revenue Services Tax Retu
+ rn Forms
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + Composite Filing of Maine Income Tax for Nonresident Owners\n  + (104
+ 0C-ME)\n  + Partnership Audit Return (PAR)\nRemoved:\n  - Composite Filing
+  of Maine Income Tax for Nonresident Owners and Partnership Audit Return (
+ 1040C-ME)\nhttps://www.maine.gov/revenue/tax-return-forms
+URL:https://www.maine.gov/revenue/tax-return-forms
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
