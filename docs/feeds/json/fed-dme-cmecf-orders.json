@@ -6,6 +6,42 @@
   "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them.",
   "items": [
     {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70393#c879cf2d10436823",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70393",
+      "title": "1:26-cr-00046-1 USA v. MURPHY",
+      "content_text": "[Revocation Judgment] (\n18\n)",
+      "date_published": "2026-12-16T20:18:40+00:00",
+      "_first_seen": "2026-12-17T00:00:53.199161+00:00",
+      "content_html": "[Revocation Judgment] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113813659?caseid=70393&amp;de_seq_num=80\">18</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cr-00046"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71533#8115a79cfe3110e2",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71533",
+      "title": "1:26-cv-00551 OUELLETTE v. MAINE DEPARTMENT OF CORRECTIONS",
+      "content_text": "[Order on Motion for Leave to File]",
+      "date_published": "2026-12-16T19:24:18+00:00",
+      "_first_seen": "2026-12-17T00:00:53.199161+00:00",
+      "content_html": "[Order on Motion for Leave to File]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00551"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71581#406fcf3c6fad7177",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71581",
       "title": "2:26-cv-00574 LEBLANC et al v. TOWN OF OGUNQUIT MAINE",
@@ -15,7 +51,8 @@
       "content_html": "[Order]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -33,7 +70,8 @@
       "content_html": "[Order on Motion to Compel] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113813127?caseid=70152&amp;de_seq_num=99\">20</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -51,7 +89,8 @@
       "content_html": "[Order on Motion for Early Termination of Probation/Supervised Release]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -69,7 +108,8 @@
       "content_html": "[Order on Motion to Extend Time]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -87,7 +127,8 @@
       "content_html": "[Scheduling Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113812817?caseid=71467&amp;de_seq_num=55\">13</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -920,43 +961,6 @@
       "_meta": {
         "docket": [
           "1:26-cv-00511"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70337#c7bd855620391ccf",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70337",
-      "title": "2:26-cv-00194 UNITED STATES OF AMERICA v. AVERILL",
-      "content_text": "[Order on Motion for Entry of Default]",
-      "date_published": "2026-12-08T18:27:28+00:00",
-      "_first_seen": "2026-12-09T03:44:45.135372+00:00",
-      "content_html": "[Order on Motion for Entry of Default]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:26-cv-00194"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71619#ea5e93c377518d06",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71619",
-      "title": "2:26-cr-00127-1 USA v. CHITTENDEN",
-      "content_text": "[Order on Financial Affidavit]",
-      "date_published": "2026-12-08T18:19:41+00:00",
-      "_first_seen": "2026-12-09T03:44:45.135372+00:00",
-      "content_html": "[Order on Financial Affidavit]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity"
-      ],
-      "_meta": {
-        "docket": [
-          "2:26-cr-00127"
         ]
       }
     }

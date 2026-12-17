@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3601ac3d88f7443e@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261217T000048Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[Federal Maine-Related] 26-149 - GARCIA v. CELLCO PARTNERSHIP
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00149/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00149/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10dbe1fb25bd571d@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261217T000048Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[Federal Maine-Related] 25-412 - HENDERSON v. MAINE STATE PRISON e
+ t al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00412/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00412/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9ec4bab20158ff47@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261216T055538Z
 DTSTART;VALUE=DATE:20261215
@@ -616,31 +641,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00368/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00368/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:86b11bb8419fec14@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261025T043708Z
-DTSTART;VALUE=DATE:20261024
-SUMMARY:[Federal Maine-Related] 26-303 - BRUNSON v. WELLPATH LLC et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00303/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00303/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a26bf8a768037efa@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261025T043708Z
-DTSTART;VALUE=DATE:20261024
-SUMMARY:[Federal Maine-Related] 26-257 - SULLIVAN TIRE OF MAINE LLC et al 
- v. CENTRAL TIRE CO INC et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00257/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00257/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

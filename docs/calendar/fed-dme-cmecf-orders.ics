@@ -25,6 +25,29 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:c879cf2d10436823@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261217T000053Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[Federal Maine-Related] 1:26-cr-00046-1 USA v. MURPHY
+DESCRIPTION:[Revocation Judgment] (\n18\n)\nhttps://ecf.med.uscourts.gov/c
+ gi-bin/DktRpt.pl?70393
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70393
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8115a79cfe3110e2@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261217T000053Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[Federal Maine-Related] 1:26-cv-00551 OUELLETTE v. MAINE DEPARTMEN
+ T OF CORRECTIONS
+DESCRIPTION:[Order on Motion for Leave to File]\nhttps://ecf.med.uscourts.
+ gov/cgi-bin/DktRpt.pl?71533
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71533
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:406fcf3c6fad7177@fed-dme-cmecf-orders.maine-government-feeds
 DTSTAMP:20261216T170801Z
 DTSTART;VALUE=DATE:20261216
@@ -571,29 +594,6 @@ SUMMARY:[Federal Maine-Related] 1:26-cv-00511 MCCANN v. GRACE BAILEY NAVIG
 DESCRIPTION:[Order on Motion for Extension of Time to Answer]\nhttps://ecf
  .med.uscourts.gov/cgi-bin/DktRpt.pl?71403
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71403
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c7bd855620391ccf@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261209T034445Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:[Federal Maine-Related] 2:26-cv-00194 UNITED STATES OF AMERICA v. 
- AVERILL
-DESCRIPTION:[Order on Motion for Entry of Default]\nhttps://ecf.med.uscour
- ts.gov/cgi-bin/DktRpt.pl?70337
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70337
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ea5e93c377518d06@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261209T034445Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:[Federal Maine-Related] 2:26-cr-00127-1 USA v. CHITTENDEN
-DESCRIPTION:[Order on Financial Affidavit]\nhttps://ecf.med.uscourts.gov/c
- gi-bin/DktRpt.pl?71619
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71619
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
