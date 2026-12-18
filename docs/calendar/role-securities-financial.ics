@@ -25,6 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:e475ac4549b5d938@role-securities-financial.maine-government-feeds
+DTSTAMP:20261218T215605Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:[Curated Role Feeds] SEC Publishes Updated Market Statistics\, Hig
+ hlighting Increases in Proceeds Raised From IPO and Follow-On Offerings
+DESCRIPTION:The Securities and Exchange Commission’s Division of Economi
+ c and Risk Analysis (DERA) published updated statistics and data visualiza
+ tions covering key segments of the U.S. capital markets\, including a nota
+ ble increase in the proceeds raised through…\nhttps://www.sec.gov/newsro
+ om/press-releases/2026-135-sec-publishes-updated-market-statistics-highlig
+ hting-increases-proceeds-raised-ipo-follow-offerings
+URL:https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-upd
+ ated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-o
+ fferings
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:215f9824a6d1f705@role-securities-financial.maine-government-feeds
 DTSTAMP:20261218T051310Z
 DTSTART;VALUE=DATE:20261217
@@ -233,6 +251,20 @@ CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a799f633a1efa0a7@role-securities-financial.maine-government-feeds
+DTSTAMP:20261211T091202Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
+DESCRIPTION:In the week ending December 5\, the advance figure for seasona
+ lly adjusted initial claims was 193\,000\, an increase of 12\,000 from the
+  previous week's unrevised level of 181\,000. The 4-week moving average wa
+ s 191\,750\, a decrease of 2\,250 from the previous week's unrevised avera
+ ge of 194\,000.\nhttp://www.dol.gov/newsroom/releases/eta/eta20261210
+URL:http://www.dol.gov/newsroom/releases/eta/eta20261210
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:69c6aa1446848f6a@role-securities-financial.maine-government-feeds
 DTSTAMP:20261211T091202Z
 DTSTART;VALUE=DATE:20261210
@@ -268,20 +300,6 @@ DESCRIPTION:WASHINGTON – The U.S. Department of Labor recently finalize
  vestment opportunities and help more Americans build a se\nhttp://www.dol.
  gov/newsroom/releases/ebsa/ebsa20261210
 URL:http://www.dol.gov/newsroom/releases/ebsa/ebsa20261210
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a799f633a1efa0a7@role-securities-financial.maine-government-feeds
-DTSTAMP:20261211T091202Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
-DESCRIPTION:In the week ending December 5\, the advance figure for seasona
- lly adjusted initial claims was 193\,000\, an increase of 12\,000 from the
-  previous week's unrevised level of 181\,000. The 4-week moving average wa
- s 191\,750\, a decrease of 2\,250 from the previous week's unrevised avera
- ge of 194\,000.\nhttp://www.dol.gov/newsroom/releases/eta/eta20261210
-URL:http://www.dol.gov/newsroom/releases/eta/eta20261210
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1041,23 +1059,6 @@ DESCRIPTION:WASHINGTON – The departments of Labor and Health and Human
  rocess for their Medicare Advantage\, Medicaid Managed Care\,\nhttp://www.
  dol.gov/newsroom/releases/ebsa/ebsa20261021
 URL:http://www.dol.gov/newsroom/releases/ebsa/ebsa20261021
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:afa105e2fe3a2687@role-securities-financial.maine-government-feeds
-DTSTAMP:20261020T170133Z
-DTSTART;VALUE=DATE:20261020
-SUMMARY:[Curated Role Feeds] SEC and AMF Announce Supervisory MOU To Enhan
- ce Cooperation for Investment Advisers and Investment Service Providers
-DESCRIPTION:The U.S. Securities and Exchange Commission (SEC) and the Fren
- ch Autorité des Marchés Financiers (AMF) announced that they have entere
- d into a Memorandum of Understanding (MOU) designed to facilitate consulta
- tion and information-sharing in the…\nhttps://www.sec.gov/newsroom/press
- -releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-in
- vestment-advisers-investment-service
-URL:https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-
- supervisory-mou-enhance-cooperation-investment-advisers-investment-service
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
