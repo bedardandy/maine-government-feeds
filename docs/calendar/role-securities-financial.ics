@@ -25,6 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:215f9824a6d1f705@role-securities-financial.maine-government-feeds
+DTSTAMP:20261218T051310Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:[Curated Role Feeds] 25-1441 DeSilva v. Guardian Life Insurance Co
+ . of America
+DESCRIPTION:[ Published ]\nOriginating Case Number:4:23-cv-12625-MRG\nDist
+ rict Court of MA\, Worcester\n[\nPDF\n] [\nAdditional Case Information\n]\
+ n[ Issued:12/17/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/files/opnfi
+ les/25-1441P-01A.pdf
+URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1441P-01A.pdf
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4080f617f5cafa71@role-securities-financial.maine-government-feeds
 DTSTAMP:20261217T220314Z
 DTSTART;VALUE=DATE:20261217
@@ -1044,23 +1058,6 @@ DESCRIPTION:The U.S. Securities and Exchange Commission (SEC) and the Fren
  vestment-advisers-investment-service
 URL:https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-
  supervisory-mou-enhance-cooperation-investment-advisers-investment-service
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7597dc9b8934d676@role-securities-financial.maine-government-feeds
-DTSTAMP:20261020T170133Z
-DTSTART;VALUE=DATE:20261020
-SUMMARY:[Curated Role Feeds] SEC\, FSA Hold Autumn Financial Regulatory Di
- alogue
-DESCRIPTION:The U.S. Securities and Exchange Commission (SEC) and the Fina
- ncial Services Agency of Japan (FSA) convened the Autumn SEC-FSA Financial
-  Regulatory Dialogue in Tokyo on Oct. 19\, 2026.The SEC–FSA Dialogue bui
- lds upon longstanding efforts between the two…\nhttps://www.sec.gov/news
- room/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dial
- ogue
-URL:https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autu
- mn-financial-regulatory-dialogue
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

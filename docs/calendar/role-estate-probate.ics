@@ -24,6 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:215f9824a6d1f705@role-estate-probate.maine-government-feeds
+DTSTAMP:20261218T051310Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:[Curated Role Feeds] 25-1441 DeSilva v. Guardian Life Insurance Co
+ . of America
+DESCRIPTION:[ Published ]\nOriginating Case Number:4:23-cv-12625-MRG\nDist
+ rict Court of MA\, Worcester\n[\nPDF\n] [\nAdditional Case Information\n]\
+ n[ Issued:12/17/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/files/opnfi
+ les/25-1441P-01A.pdf
+URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1441P-01A.pdf
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:49f2027ee36fdfdc@role-estate-probate.maine-government-feeds
 DTSTAMP:20261217T215945Z
 DTSTART;VALUE=DATE:20261217
@@ -646,18 +660,6 @@ DESCRIPTION:NMFS is implementing management measures described in Abbrevia
 URL:https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisher
  ies-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fi
  shery-of-the-south
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:72b6a1422dcd2377@role-estate-probate.maine-government-feeds
-DTSTAMP:20261209T204643Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:[Curated Role Feeds] 1:25-cv-00344 US BANK TRUST NATIONAL ASSOCIAT
- ION v. KHOURY
-DESCRIPTION:[Final Pretrial Conference & Order] (\n35\n)\nhttps://ecf.med.
- uscourts.gov/cgi-bin/DktRpt.pl?68443
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68443
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

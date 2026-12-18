@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:37cb217c23d659db@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261218T051338Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:[Federal Maine-Related] 2:26-cv-00618 PARADIS v. CITY OF PORTLAND\
+ , MAINE et al
+DESCRIPTION:[Order on Motion for Extension of Time to Answer]\nhttps://ecf
+ .med.uscourts.gov/cgi-bin/DktRpt.pl?71720
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71720
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d48124e89ffcbbdf@fed-dme-cmecf-orders.maine-government-feeds
 DTSTAMP:20261217T220304Z
 DTSTART;VALUE=DATE:20261217
@@ -312,8 +324,8 @@ DTSTAMP:20261212T055007Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:[Federal Maine-Related] 2:26-cv-00597 MSC INDUSTRIAL SUPPLY CO et 
  al v. BROWN et al
-DESCRIPTION:[Order on Motion for TRO] (\n26\n)\nhttps://ecf.med.uscourts.g
- ov/cgi-bin/DktRpt.pl?71683
+DESCRIPTION:[Order on Motion for Preliminary Injunction] (\n26\n)\nhttps:/
+ /ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71683
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71683
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
@@ -579,18 +591,6 @@ SUMMARY:[Federal Maine-Related] 2:25-cr-00050-6 USA v. LYDON et al
 DESCRIPTION:[Order on Motion to Extend Time]\nhttps://ecf.med.uscourts.gov
  /cgi-bin/DktRpt.pl?68575
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68575
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:72b6a1422dcd2377@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261209T204643Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:[Federal Maine-Related] 1:25-cv-00344 US BANK TRUST NATIONAL ASSOC
- IATION v. KHOURY
-DESCRIPTION:[Final Pretrial Conference & Order] (\n35\n)\nhttps://ecf.med.
- uscourts.gov/cgi-bin/DktRpt.pl?68443
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68443
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
