@@ -24,6 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:c3e9ebaa43fb2228@probate-kennebec.maine-government-feeds
+DTSTAMP:20261219T050305Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:[Probate Courts] Page updated: Kennebec County Probate Court
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + DISTRICT 1 CAUCUS SCHEDULED ON 12/21/2026 IS CANCELED. RESCHEDULE DAT
+ E WILL BE ANNOUNCED ON MONDAY.\nRemoved:\n  - County offices will be close
+ d Friday\, December 25\n  - th\n  - for Christmas\nhttps://kennebec.gov/pr
+ obate/
+URL:https://kennebec.gov/probate/
+CATEGORIES:Probate Courts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fea83d7521b36b01@probate-kennebec.maine-government-feeds
 DTSTAMP:20261203T070453Z
 DTSTART;VALUE=DATE:20261203

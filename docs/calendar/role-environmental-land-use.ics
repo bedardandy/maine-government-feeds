@@ -24,6 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1e60cab1cee03186@role-environmental-land-use.maine-government-feeds
+DTSTAMP:20261219T050218Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:[Curated Role Feeds] 25-1318 Figueroa-Rodriguez v. Puerto Rico Dep
+ 't of Education
+DESCRIPTION:[ Published ]\nOriginating Case Number:3:24-cv-01122-PAD\nDist
+ rict Court of Puerto Rico\, San Juan\n[\nPDF\n] [\nAdditional Case Informa
+ tion\n]\n[ Issued:12/18/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/fil
+ es/opnfiles/25-1318P-01A.pdf
+URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1318P-01A.pdf
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dd55b1ed82fef28e@role-environmental-land-use.maine-government-feeds
 DTSTAMP:20261218T215605Z
 DTSTART;VALUE=DATE:20261217
@@ -552,19 +566,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00279/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00279/context
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:46aa8271388ab9bb@role-environmental-land-use.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261113
-SUMMARY:[Curated Role Feeds] 25-196 - UNITED STATES DEPARTMENT OF AGRICULT
- URE v. LAMONDA
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00196/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00196/context
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

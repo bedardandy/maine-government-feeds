@@ -6,6 +6,19 @@
   "description": "Append-only archive of every item this monitor has observed for U.S. Bankruptcy Court, District of Maine — CM/ECF Docket Entries (public RSS) (newest first, capped at 500). The live feed carries only the most recent items; use this to backfill.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179#fc3e16e529175fed",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179",
+      "title": "24-20072 ROBERT L DAVIS",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Objection] (\n30\n)",
+      "date_published": "2026-12-18T22:47:04+00:00",
+      "_first_seen": "2026-12-19T05:02:30.467988+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005644852?caseid=100179&amp;de_seq_num=138&amp;pdf_header=\">30</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101798#6787ff66a88dc6df",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101798",
       "title": "26-20326 Corey B. Ward",
@@ -15,7 +28,8 @@
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005644816?caseid=101798&amp;pdf_header=&amp;de_seq_num=145\">37</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ]
     },
     {

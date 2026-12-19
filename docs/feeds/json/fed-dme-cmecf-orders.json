@@ -6,6 +6,24 @@
   "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them.",
   "items": [
     {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67318#24bfef1c371f2db8",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67318",
+      "title": "2:25-cv-00040 HERRICK v. SOCIAL SECURITY ADMINISTRATION COMMISSIONER",
+      "content_text": "[Order on Motion for Attorney Fees] (\n26\n)",
+      "date_published": "2026-12-18T21:28:14+00:00",
+      "_first_seen": "2026-12-19T05:02:29.664067+00:00",
+      "content_html": "[Order on Motion for Attorney Fees] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113815244?caseid=67318&amp;de_seq_num=102\">26</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:25-cv-00040"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?53420#64bbf5d1049beb63",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?53420",
       "title": "2:18-cr-00014-1 USA v. CORMIER et al",
@@ -15,7 +33,8 @@
       "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -33,7 +52,8 @@
       "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -51,7 +71,9 @@
       "content_html": "[Order on Motion to Reopen Case]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate",
+        "role:environmental-land-use"
       ],
       "_meta": {
         "docket": [
@@ -69,7 +91,8 @@
       "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -87,7 +110,8 @@
       "content_html": "[Order on Financial Affidavit]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -105,7 +129,8 @@
       "content_html": "[Order on Motion to Dismiss for Failure to State a Claim] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113814826?caseid=69511&amp;de_seq_num=175\">29</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -123,7 +148,8 @@
       "content_html": "[Order on Request for PACER Exemption] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113814659?caseid=71732&amp;de_seq_num=5\">2</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -141,7 +167,8 @@
       "content_html": "[Order on Request for PACER Exemption] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113814649?caseid=71733&amp;de_seq_num=5\">2</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -159,7 +186,8 @@
       "content_html": "[Order on Request for PACER Exemption] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113814637?caseid=71734&amp;de_seq_num=5\">2</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -177,7 +205,8 @@
       "content_html": "[Order on Request for PACER Exemption] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113814626?caseid=71735&amp;de_seq_num=5\">2</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -195,7 +224,9 @@
       "content_html": "[Scheduling Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113814613?caseid=71639&amp;de_seq_num=31\">7</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:business-corporate",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -213,7 +244,8 @@
       "content_html": "[Order on Motion for Extension of Time to Answer]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -924,25 +956,6 @@
       "_meta": {
         "docket": [
           "2:26-cr-00060"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67068#4103a549acd772ec",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67068",
-      "title": "2:24-cr-00148-3 USA v. DIAZ et al",
-      "content_text": "[Order on Motion to Extend Time]",
-      "date_published": "2026-12-10T16:41:33+00:00",
-      "_first_seen": "2026-12-11T09:11:53.227500+00:00",
-      "content_html": "[Order on Motion to Extend Time]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:24-cr-00148"
         ]
       }
     }

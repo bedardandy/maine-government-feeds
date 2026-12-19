@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:fc3e16e529175fed@role-bankruptcy.maine-government-feeds
+DTSTAMP:20261219T050230Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:[Curated Role Feeds] 24-20072 ROBERT L DAVIS
+DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Ob
+ jection] (\n30\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6787ff66a88dc6df@role-bankruptcy.maine-government-feeds
 DTSTAMP:20261218T215557Z
 DTSTART;VALUE=DATE:20261218
@@ -866,20 +877,6 @@ DESCRIPTION:File:\n20261028_ME_GO_26-02_BNC_Outage-1.pdf\nhttps://www.meb.
  rvice-disruption-26-02-dated-2026-10-28
 URL:https://www.meb.uscourts.gov/content/general-order-regarding-bankruptc
  y-noticing-center-service-disruption-26-02-dated-2026-10-28
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:10e8425bc53f1a71@role-bankruptcy.maine-government-feeds
-DTSTAMP:20261028T223315Z
-DTSTART;VALUE=DATE:20261021
-SUMMARY:[Curated Role Feeds] General Order In re: Bankruptcy Noticing Cent
- er Service Interruption 26-01 dated 2026-10-21
-DESCRIPTION:File:\nMEB_Standing_Order_BNC_Outage.pdf\nhttps://www.meb.usco
- urts.gov/content/general-order-re-bankruptcy-noticing-center-service-inter
- ruption-26-01-dated-2026-10-21
-URL:https://www.meb.uscourts.gov/content/general-order-re-bankruptcy-notic
- ing-center-service-interruption-26-01-dated-2026-10-21
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:fc3e16e529175fed@fed-meb-cmecf-entries.maine-government-feeds
+DTSTAMP:20261219T050230Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:[Federal Maine-Related] 24-20072 ROBERT L DAVIS
+DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Ob
+ jection] (\n30\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6787ff66a88dc6df@fed-meb-cmecf-entries.maine-government-feeds
 DTSTAMP:20261218T215557Z
 DTSTART;VALUE=DATE:20261218
@@ -568,18 +579,6 @@ SUMMARY:[Federal Maine-Related] 26-20162 Keith W Weber
 DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
  nsent] 32\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101499
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101499
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:731fcb38d5d21fe9@fed-meb-cmecf-entries.maine-government-feeds
-DTSTAMP:20261013T140807Z
-DTSTART;VALUE=DATE:20261013
-SUMMARY:[Federal Maine-Related] 26-20218 Nicholas J. Parker and Kimberly S
- . Parker
-DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
- nsent] 22\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101582
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101582
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

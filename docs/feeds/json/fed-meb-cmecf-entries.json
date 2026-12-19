@@ -6,6 +6,19 @@
   "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179#fc3e16e529175fed",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179",
+      "title": "24-20072 ROBERT L DAVIS",
+      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Objection] (\n30\n)",
+      "date_published": "2026-12-18T22:47:04+00:00",
+      "_first_seen": "2026-12-19T05:02:30.467988+00:00",
+      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005644852?caseid=100179&amp;de_seq_num=138&amp;pdf_header=\">30</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ]
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101798#6787ff66a88dc6df",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101798",
       "title": "26-20326 Corey B. Ward",
@@ -15,7 +28,8 @@
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Response] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005644816?caseid=101798&amp;pdf_header=&amp;de_seq_num=145\">37</a>)",
       "tags": [
         "Federal Maine-Related",
-        "Bankruptcy Court docket activity"
+        "Bankruptcy Court docket activity",
+        "role:bankruptcy"
       ]
     },
     {
@@ -720,20 +734,6 @@
       "date_published": "2026-10-14T01:46:51+00:00",
       "_first_seen": "2026-10-14T04:49:42.273305+00:00",
       "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 32",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101582#731fcb38d5d21fe9",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101582",
-      "title": "26-20218 Nicholas J. Parker and Kimberly S. Parker",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 22",
-      "date_published": "2026-10-13T13:18:26+00:00",
-      "_first_seen": "2026-10-13T14:08:07.783358+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 22",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",

@@ -25,6 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:bb491ffa4220d49b@fed-sec-press.maine-government-feeds
+DTSTAMP:20261219T050239Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:[Federal Practice Areas] SEC Rescinds Regulation NMS Rules 611 and
+  610(e)
+DESCRIPTION:The Securities and Exchange Commission today adopted amendment
+ s to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation
+  NMS restricted trade-throughs for all national market system stocks. Rule
+  610(e) contains restrictions on locking and…\nhttps://www.sec.gov/newsr
+ oom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
+URL:https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regu
+ lation-nms-rules-611-610e
+CATEGORIES:Federal Practice Areas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e475ac4549b5d938@fed-sec-press.maine-government-feeds
 DTSTAMP:20261218T215605Z
 DTSTART;VALUE=DATE:20261218
@@ -877,23 +893,6 @@ DESCRIPTION:Senior officials from the Securities and Exchange Commission\,
  rities-regarding-central-counterparty-resolution
 URL:https://www.sec.gov/newsroom/press-releases/2026-87-joint-readout-prin
  cipals-meeting-us-uk-authorities-regarding-central-counterparty-resolution
-CATEGORIES:Federal Practice Areas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1ae49e5518f949fc@fed-sec-press.maine-government-feeds
-DTSTAMP:20260910T205112Z
-DTSTART;VALUE=DATE:20260910
-SUMMARY:[Federal Practice Areas] SEC Charges Founder and His Two New Jerse
- y-Based Companies in Alleged $16 Million Ponzi Scheme
-DESCRIPTION:The Securities and Exchange Commission today charged Ernest Os
- sei Boateng and two New Jersey-based companies he controls\, Intercontinen
- tal Wealth Network LLC and I Wealth Network LP\, for allegedly raising app
- roximately $16 million from more than 200…\nhttps://www.sec.gov/newsroom
- /press-releases/2026-86-sec-charges-founder-his-two-new-jersey-based-compa
- nies-alleged-16-million-ponzi-scheme
-URL:https://www.sec.gov/newsroom/press-releases/2026-86-sec-charges-founde
- r-his-two-new-jersey-based-companies-alleged-16-million-ponzi-scheme
 CATEGORIES:Federal Practice Areas
 TRANSP:TRANSPARENT
 END:VEVENT

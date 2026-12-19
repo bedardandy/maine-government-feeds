@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:24bfef1c371f2db8@fed-dme-cmecf-orders.maine-government-feeds
+DTSTAMP:20261219T050229Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:[Federal Maine-Related] 2:25-cv-00040 HERRICK v. SOCIAL SECURITY A
+ DMINISTRATION COMMISSIONER
+DESCRIPTION:[Order on Motion for Attorney Fees] (\n26\n)\nhttps://ecf.med.
+ uscourts.gov/cgi-bin/DktRpt.pl?67318
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67318
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:64bbf5d1049beb63@fed-dme-cmecf-orders.maine-government-feeds
 DTSTAMP:20261218T215556Z
 DTSTART;VALUE=DATE:20261218
@@ -579,17 +591,6 @@ SUMMARY:[Federal Maine-Related] 2:26-cr-00060-2 USA v. MATEO-RUIZ et al
 DESCRIPTION:[Order on Motion to Continue] (\n85\n)\nhttps://ecf.med.uscour
  ts.gov/cgi-bin/DktRpt.pl?70558
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70558
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4103a549acd772ec@fed-dme-cmecf-orders.maine-government-feeds
-DTSTAMP:20261211T091153Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:[Federal Maine-Related] 2:24-cr-00148-3 USA v. DIAZ et al
-DESCRIPTION:[Order on Motion to Extend Time]\nhttps://ecf.med.uscourts.gov
- /cgi-bin/DktRpt.pl?67068
-URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67068
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
