@@ -24,6 +24,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:5b64b014e3e76f1f@role-environmental-land-use.maine-government-feeds
+DTSTAMP:20261220T045346Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:[Curated Role Feeds] 25-194 - UNITED STATES DEPARTMENT OF AGRICULT
+ URE v. CAMERON
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00194/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00194/context
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1e60cab1cee03186@role-environmental-land-use.maine-government-feeds
 DTSTAMP:20261219T050218Z
 DTSTART;VALUE=DATE:20261218
@@ -553,19 +566,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00205/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00205/context
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ed54ddfa99334be6@role-environmental-land-use.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261113
-SUMMARY:[Curated Role Feeds] 25-279 - UNITED STATES DEPARTMENT OF AGRICULT
- URE v. SCHOOLER
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00279/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00279/context
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
