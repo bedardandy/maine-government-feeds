@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:6566f740ba65462b@bob-discipline-decisions.maine-government-feeds
+DTSTAMP:20261222T002924Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[Maine Attorney Regulation] In re: Eugene McLaughlin\, Jr. Esq.
+DESCRIPTION:https://www.maine.gov/tools/whatsnew/attach.php?id=13370224&an
+ =1
+URL:https://www.maine.gov/tools/whatsnew/attach.php?id=13370224&an=1
+CATEGORIES:Maine Attorney Regulation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:71703a7ab64dbb3d@bob-discipline-decisions.maine-government-feeds
 DTSTAMP:20261216T170823Z
 DTSTART;VALUE=DATE:20261215
@@ -578,17 +589,6 @@ SUMMARY:[Maine Attorney Regulation] Order Appointing Receiver Pursuant to
 DESCRIPTION:https://www.maine.gov/tools/whatsnew/attach.php?id=13263310&an
  =1
 URL:https://www.maine.gov/tools/whatsnew/attach.php?id=13263310&an=1
-CATEGORIES:Maine Attorney Regulation
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:faccc7034deaa937@bob-discipline-decisions.maine-government-feeds
-DTSTAMP:20260701T202317Z
-DTSTART;VALUE=DATE:20250902
-SUMMARY:[Maine Attorney Regulation] In Re: Stephen Sucy\, Esq.\, GAL
-DESCRIPTION:https://www.maine.gov/tools/whatsnew/attach.php?id=13305685&an
- =1
-URL:https://www.maine.gov/tools/whatsnew/attach.php?id=13305685&an=1
 CATEGORIES:Maine Attorney Regulation
 TRANSP:TRANSPARENT
 END:VEVENT
