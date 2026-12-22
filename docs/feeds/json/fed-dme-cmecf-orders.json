@@ -6,6 +6,114 @@
   "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them.",
   "items": [
     {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?49207#4fbe40755cf1ed6d",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?49207",
+      "title": "1:15-cr-00166-1 USA v. PARENT",
+      "content_text": "[Order on Petition on Supervised Release (Unsealed)]",
+      "date_published": "2026-12-22T18:13:57+00:00",
+      "_first_seen": "2026-12-22T23:02:50.646559+00:00",
+      "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:15-cr-00166"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71475#3e963e1c42533cd3",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71475",
+      "title": "1:26-cv-00542 TITAN MECHANICAL INC v. FRANKENMUTH INSURANCE COMPANY",
+      "content_text": "[Order on Motion to Extend Time]",
+      "date_published": "2026-12-22T17:26:51+00:00",
+      "_first_seen": "2026-12-22T23:02:50.646559+00:00",
+      "content_html": "[Order on Motion to Extend Time]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00542"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70195#8e0cd0cf9eaa0844",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70195",
+      "title": "1:26-cv-00161 KELLY et al v. ALLAGASH TIMBERLANDS LP et al",
+      "content_text": "[Order on Motion for Entry of Default]",
+      "date_published": "2026-12-22T17:20:17+00:00",
+      "_first_seen": "2026-12-22T23:02:50.646559+00:00",
+      "content_html": "[Order on Motion for Entry of Default]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00161"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71408#7b1fe22f61c645ff",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71408",
+      "title": "2:26-cv-00514 EVANS v. ENVISAGE CONSULTING LLC et al",
+      "content_text": "[Order on Motion to Extend Time]",
+      "date_published": "2026-12-22T16:52:13+00:00",
+      "_first_seen": "2026-12-22T23:02:50.646559+00:00",
+      "content_html": "[Order on Motion to Extend Time]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cv-00514"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69649#de5b643d8acfb600",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?69649",
+      "title": "1:26-cv-00001 JOHN DEERE FINANCIAL FSB v. NADEAU",
+      "content_text": "[Order on Motion to Extend Time]",
+      "date_published": "2026-12-22T15:55:24+00:00",
+      "_first_seen": "2026-12-22T23:02:50.646559+00:00",
+      "content_html": "[Order on Motion to Extend Time]",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00001"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71770#8242cea74cc768bf",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71770",
+      "title": "2:26-cv-00630 MONTRESOR LLC et al v. AMERICAN EXPRESS NATIONAL BANK",
+      "content_text": "[Procedural Order Re: Removal of Case] (\n4\n)",
+      "date_published": "2026-12-22T14:47:02+00:00",
+      "_first_seen": "2026-12-22T23:02:50.646559+00:00",
+      "content_html": "[Procedural Order Re: Removal of Case] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113816535?caseid=71770&amp;de_seq_num=18\">4</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cv-00630"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71752#a490d95775f7a44c",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71752",
       "title": "1:26-mj-00353-1 USA v. NI",
@@ -15,7 +123,8 @@
       "content_html": "[Order on Financial Affidavit]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -840,120 +949,6 @@
       "_meta": {
         "docket": [
           "1:26-cv-00615"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71710#037e1c74b822046c",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71710",
-      "title": "2:26-cv-00614 ADAMS v. MAINE MEDICAL HOSPITAL et al",
-      "content_text": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "date_published": "2026-12-14T19:51:43+00:00",
-      "_first_seen": "2026-12-15T10:01:56.364512+00:00",
-      "content_html": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:26-cv-00614"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71695#a5f512c1438c0032",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71695",
-      "title": "1:26-cv-00604 ADAMS v. STATE OF MAINE et al",
-      "content_text": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "date_published": "2026-12-14T19:50:41+00:00",
-      "_first_seen": "2026-12-15T10:01:56.364512+00:00",
-      "content_html": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:26-cv-00604"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68697#dd15e29d9bc91297",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68697",
-      "title": "1:25-cv-00412 HENDERSON v. MAINE STATE PRISON et al",
-      "content_text": "[Order on Motion to Continue]",
-      "date_published": "2026-12-14T19:49:22+00:00",
-      "_first_seen": "2026-12-15T10:01:56.364512+00:00",
-      "content_html": "[Order on Motion to Continue]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:25-cv-00412"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68093#d1b75478a571ec9e",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68093",
-      "title": "2:25-cr-00069-1 USA v. LEI et al",
-      "content_text": "[Order on Motion to Continue]",
-      "date_published": "2026-12-14T18:24:55+00:00",
-      "_first_seen": "2026-12-15T10:01:56.364512+00:00",
-      "content_html": "[Order on Motion to Continue]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:25-cr-00069"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71706#ca632fa7858c832a",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71706",
-      "title": "1:26-cv-00610 NORRIS v. SOCIAL SECURITY ADMINISTRATION COMMISSIONER",
-      "content_text": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "date_published": "2026-12-14T14:52:45+00:00",
-      "_first_seen": "2026-12-15T10:01:56.364512+00:00",
-      "content_html": "[Order on Motion to Proceed Without Prepayment of Fees and Costs]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:26-cv-00610"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70916#98b52db4292ac876",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70916",
-      "title": "1:26-cv-00344 COTTLE v. MACDOUGAL et al",
-      "content_text": "[Order on Motion to Amend Scheduling Order]",
-      "date_published": "2026-12-13T16:56:58+00:00",
-      "_first_seen": "2026-12-14T07:49:41.099357+00:00",
-      "content_html": "[Order on Motion to Amend Scheduling Order]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:26-cv-00344"
         ]
       }
     }

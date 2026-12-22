@@ -25,6 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:f801fc2a9e43defc@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261222T230149Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:[Federal Maine-Related] 26-020 - USA v. WENTWORTH
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00020/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cr-00020/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:49d32369f5005d36@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261222T230149Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:[Federal Maine-Related] 24-045 - USA v. BROWN
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_24-cr-00045/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cr-00045/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5b64b014e3e76f1f@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261220T045346Z
 DTSTART;VALUE=DATE:20261219
@@ -620,31 +644,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00171/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_25-cv-00171/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dc1869009df19538@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261114
-SUMMARY:[Federal Maine-Related] 26-205 - UNITED STATES DEPARTMENT OF AGRIC
- ULTURE v. LIZOTTE
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00205/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00205/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3f6ca6b4a11a7248@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261114
-SUMMARY:[Federal Maine-Related] 26-311 - LUNT v. STATE OF MAINE\, et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00311/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00311/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

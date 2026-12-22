@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3e963e1c42533cd3@role-securities-financial.maine-government-feeds
+DTSTAMP:20261222T230250Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:[Curated Role Feeds] 1:26-cv-00542 TITAN MECHANICAL INC v. FRANKEN
+ MUTH INSURANCE COMPANY
+DESCRIPTION:[Order on Motion to Extend Time]\nhttps://ecf.med.uscourts.gov
+ /cgi-bin/DktRpt.pl?71475
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71475
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aba53d6c313a02af@role-securities-financial.maine-government-feeds
 DTSTAMP:20261222T002918Z
 DTSTART;VALUE=DATE:20261221
@@ -1022,23 +1034,6 @@ DESCRIPTION:WASHINGTON – The United States today announced the successf
   telephone line for workers to anonymously re\nhttp://www.dol.gov/newsroom
  /releases/ilab/ilab20261023
 URL:http://www.dol.gov/newsroom/releases/ilab/ilab20261023
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:416a8963c165d6f3@role-securities-financial.maine-government-feeds
-DTSTAMP:20261023T170507Z
-DTSTART;VALUE=DATE:20261023
-SUMMARY:[Curated Role Feeds] SEC Announces Fiscal Year 2027 Examination Pr
- iorities
-DESCRIPTION:The Securities and Exchange Commission today announced the Div
- ision of Examinations’ Fiscal Year 2027 examination priorities. The annu
- al report identifies key areas of focus as the Division carries out its mi
- ssion to promote compliance\, prevent fraud\,…\nhttps://www.sec.gov/news
- room/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-pr
- iorities
-URL:https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fis
- cal-year-2027-examination-priorities
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
