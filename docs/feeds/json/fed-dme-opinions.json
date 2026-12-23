@@ -6,6 +6,24 @@
   "description": "Full-text D. Maine opinions via CourtListener (Free Law Project), a free Atom feed of the court's published opinions with citation metadata. Replaces the former page_monitor gateway to med.uscourts.gov/district-court-opinions, which was a static \"find opinions on govinfo.gov\" page that listed no opinions of its own.",
   "items": [
     {
+      "id": "https://www.courtlistener.com/opinion/11454568/williams-v-portland-housing-authority/#773c942b5ee3ec55",
+      "url": "https://www.courtlistener.com/opinion/11454568/williams-v-portland-housing-authority/",
+      "title": "Williams v. Portland Housing Authority",
+      "content_text": "UNITED STATES DISTRICT COURT DISTRICT OF MAINE MICHAIL WILLIAMS, ) ) Plaintiff, ) ) v. ) 2:26-cv-00622-SDN\nOriginal document",
+      "date_published": "2026-12-22T08:00:00+00:00",
+      "_first_seen": "2026-12-23T22:54:03.189919+00:00",
+      "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE MICHAIL WILLIAMS, ) ) Plaintiff, ) ) v. ) 2:26-cv-00622-SDN</p><br/>\n<a href=\"/opinion/11454568/williams-v-portland-housing-authority/\">Original document</a>",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court opinions"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cv-00622-SDN"
+        ]
+      }
+    },
+    {
       "id": "https://www.courtlistener.com/opinion/11453872/eppich-v-fedex-ground-package-system-inc/#e3b4231f56d5a497",
       "url": "https://www.courtlistener.com/opinion/11453872/eppich-v-fedex-ground-package-system-inc/",
       "title": "Eppich v. FedEx Ground Package System Inc.",
@@ -15,7 +33,8 @@
       "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE FREDERICK EPPICH, ) ) Plaintiff, ) ) v. ) 2:25-cv-00522-SDN</p><br/>\n<a href=\"/opinion/11453872/eppich-v-fedex-ground-package-system-inc/\">Original document</a>",
       "tags": [
         "Federal Maine-Related",
-        "District Court opinions"
+        "District Court opinions",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -890,25 +909,6 @@
         "District Court opinions",
         "role:civil-litigation-appellate"
       ]
-    },
-    {
-      "id": "https://www.courtlistener.com/opinion/11061799/lunt-v-state-of-maine/#b0c9f59f882aee58",
-      "url": "https://www.courtlistener.com/opinion/11061799/lunt-v-state-of-maine/",
-      "title": "LUNT v. STATE OF MAINE",
-      "content_text": "UNITED STATES DISTRICT COURT DISTRICT OF MAINE TODD E. LUNT, ) ) Petitioner ) ) v. ) 1:26-cv-00311-JAW\nOriginal document",
-      "date_published": "2026-11-13T08:00:00+00:00",
-      "_first_seen": "2026-11-23T17:25:55.904832+00:00",
-      "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE TODD E. LUNT, ) ) Petitioner ) ) v. ) 1:26-cv-00311-JAW</p><br/>\n<a href=\"/opinion/11061799/lunt-v-state-of-maine/\">Original document</a>",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court opinions",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:26-cv-00311-JAW"
-        ]
-      }
     }
   ]
 }

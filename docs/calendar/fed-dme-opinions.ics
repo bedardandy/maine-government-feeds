@@ -25,6 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:773c942b5ee3ec55@fed-dme-opinions.maine-government-feeds
+DTSTAMP:20261223T225403Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:[Federal Maine-Related] Williams v. Portland Housing Authority
+DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE MICHAIL WILLIAM
+ S\, ) ) Plaintiff\, ) ) v. ) 2:26-cv-00622-SDN\nOriginal document\nhttps:/
+ /www.courtlistener.com/opinion/11454568/williams-v-portland-housing-author
+ ity/
+URL:https://www.courtlistener.com/opinion/11454568/williams-v-portland-hou
+ sing-authority/
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e3b4231f56d5a497@fed-dme-opinions.maine-government-feeds
 DTSTAMP:20261223T133953Z
 DTSTART;VALUE=DATE:20261222
@@ -734,18 +748,6 @@ DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE THE PINES CHURC
  school-department/
 URL:https://www.courtlistener.com/opinion/11061798/the-pines-church-and-ma
  tt-gioia-v-hermon-school-department/
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b0c9f59f882aee58@fed-dme-opinions.maine-government-feeds
-DTSTAMP:20261123T172555Z
-DTSTART;VALUE=DATE:20261113
-SUMMARY:[Federal Maine-Related] LUNT v. STATE OF MAINE
-DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE TODD E. LUNT\, 
- ) ) Petitioner ) ) v. ) 1:26-cv-00311-JAW\nOriginal document\nhttps://www.
- courtlistener.com/opinion/11061799/lunt-v-state-of-maine/
-URL:https://www.courtlistener.com/opinion/11061799/lunt-v-state-of-maine/
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
