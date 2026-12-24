@@ -25,6 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:de19133155fe069d@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261224T224925Z
+DTSTART;VALUE=DATE:20261224
+SUMMARY:[Federal Maine-Related] 26-442 - MUMME v. TORRESEN
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00442/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_26-cv-00442/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3072baaec7f095a@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261224T224925Z
+DTSTART;VALUE=DATE:20261224
+SUMMARY:[Federal Maine-Related] 26-519 - ERBES v. TOWN OF SULLIVAN et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00519/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00519/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c682cade683061a9@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261223T225406Z
 DTSTART;VALUE=DATE:20261223
@@ -622,30 +646,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00611/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00611/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:648df1da7033c3be@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261118
-SUMMARY:[Federal Maine-Related] 24-207 - CLUNEY v. BROWNELLS INC et al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00207/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_24-cv-00207/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:880ba6aa22dbbcb9@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261118
-SUMMARY:[Federal Maine-Related] 26-572 - NURICK v. CLARK
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00572/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00572/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

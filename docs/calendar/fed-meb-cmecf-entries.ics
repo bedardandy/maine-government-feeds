@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:22d398104de52e95@fed-meb-cmecf-entries.maine-government-feeds
+DTSTAMP:20261224T224929Z
+DTSTART;VALUE=DATE:20261224
+SUMMARY:[Federal Maine-Related] 26-01011 Soileau et al v. Coffin et al
+DESCRIPTION:Type: ap Office: 1 Chapter:   [Answer to Amended Complaint] (\
+ n20\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101782
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101782
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fc3e16e529175fed@fed-meb-cmecf-entries.maine-government-feeds
 DTSTAMP:20261219T050230Z
 DTSTART;VALUE=DATE:20261218
@@ -568,17 +579,6 @@ SUMMARY:[Federal Maine-Related] 19-10476 Stacey Bouchard
 DESCRIPTION:Type: bk Office: 1 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
  nsent] 160\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?96864
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?96864
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9ea6bd1f53f7e5ba@fed-meb-cmecf-entries.maine-government-feeds
-DTSTAMP:20261014T044942Z
-DTSTART;VALUE=DATE:20261014
-SUMMARY:[Federal Maine-Related] 26-20162 Keith W Weber
-DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
- nsent] 32\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101499
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101499
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

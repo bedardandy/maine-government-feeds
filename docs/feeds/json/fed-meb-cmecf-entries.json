@@ -6,6 +6,24 @@
   "description": "The bankruptcy court's public CM/ECF RSS feed (verified live on its CourtInfo page; configured for 'answer' entries from the last 24 hours, free without a PACER login). Often empty between filings — an empty item list here is normal, not a failure.",
   "items": [
     {
+      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101782#22d398104de52e95",
+      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101782",
+      "title": "26-01011 Soileau et al v. Coffin et al",
+      "content_text": "Type: ap Office: 1 Chapter:   [Answer to Amended Complaint] (\n20\n)",
+      "date_published": "2026-12-24T14:49:12+00:00",
+      "_first_seen": "2026-12-24T22:49:29.836925+00:00",
+      "content_html": "Type: ap Office: 1 Chapter:   [Answer to Amended Complaint] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005646489?pdf_header=&amp;caseid=101782&amp;de_seq_num=97\">20</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "Bankruptcy Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "26-01011"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179#fc3e16e529175fed",
       "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?100179",
       "title": "24-20072 ROBERT L DAVIS",
@@ -721,20 +739,6 @@
       "date_published": "2026-10-14T12:49:24+00:00",
       "_first_seen": "2026-08-24T18:59:31.140324+00:00",
       "content_html": "Type: bk Office: 1 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 160",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101499#9ea6bd1f53f7e5ba",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101499",
-      "title": "26-20162 Keith W Weber",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 32",
-      "date_published": "2026-10-14T01:46:51+00:00",
-      "_first_seen": "2026-10-14T04:49:42.273305+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 32",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",

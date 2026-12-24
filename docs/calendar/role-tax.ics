@@ -24,6 +24,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:9190c2718eded07c@role-tax.maine-government-feeds
+DTSTAMP:20261224T224933Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:[Curated Role Feeds] Magnuson-Stevens Act Provisions\; Fisheries o
+ f the Northeastern United States\; 2027-2031 Atlantic Herring Fishery Spec
+ ifications
+DESCRIPTION:NMFS approves and implements the 2027 Atlantic herring specifi
+ cations and approves and projects the 2028-2031 specifications\, including
+  river herring and shad catch caps\, as recommended by the New England Fis
+ hery Management Council. This action is necessary to respond to updated sc
+ ientific information from the 2026 management track stock assessment and t
+ o achieve the goals and objectives of the Atlantic Herring Fishery Managem
+ ent Plan\, including preventing overfishing\, helping rebuild an overfishe
+ d stock\, and achieving optimum yield on a continuing basis\, consistent w
+ ith the best scientific information available.\nhttps://www.federalregiste
+ r.gov/documents/2026/12/28/2026-26297/magnuson-stevens-act-provisions-fish
+ eries-of-the-northeastern-united-states-2027-2031-atlantic
+URL:https://www.federalregister.gov/documents/2026/12/28/2026-26297/magnus
+ on-stevens-act-provisions-fisheries-of-the-northeastern-united-states-2027
+ -2031-atlantic
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2d3120950c8bb31e@role-tax.maine-government-feeds
 DTSTAMP:20261212T055017Z
 DTSTART;VALUE=DATE:20261211
@@ -1447,19 +1471,6 @@ DESCRIPTION:This page's content changed since the last check. Visit the pa
   of Maine Income Tax for Nonresident Owners and Partnership Audit Return (
  1040C-ME)\nhttps://www.maine.gov/revenue/tax-return-forms
 URL:https://www.maine.gov/revenue/tax-return-forms
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:30a8a4f6f539c32c@role-tax.maine-government-feeds
-DTSTAMP:20260720T195510Z
-DTSTART;VALUE=DATE:20260814
-SUMMARY:[Curated Role Feeds] 825 Tribal Member Income from Sources on Trib
- al Land (PDF)
-DESCRIPTION:https://www.maine.gov/revenue/sites/maine.gov.revenue/files/in
- line-files/Proposed_Rule_825_July_2026.pdf
-URL:https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-fil
- es/Proposed_Rule_825_July_2026.pdf
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
