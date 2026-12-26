@@ -86,6 +86,10 @@ freshness audit; do not enable strict mode in the publishing workflow.
 
 ## Repository norms
 
+- Open work, pending decisions and what has and has not been verified are
+  recorded in `HANDOFF-2026-11.md`; audit findings are in `AUDIT-2026-11.md`.
+  Read the handoff before starting on sources, the firm cache or the Worker.
+
 - Branch, commit with a descriptive message, open a PR against the default
   branch. Keep code/config PRs free of generated `docs/`/`data/` churn.
 - Secrets: none are required. Role classification uses `ANTHROPIC_API_KEY`

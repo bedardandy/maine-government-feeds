@@ -60,6 +60,10 @@ Done already:
 
 - KV namespace `maine-feeds-mail` exists and is bound in `wrangler.jsonc`.
 
+`bitwarden-template.json` is an import file for Bitwarden (Tools > Import
+data > "Bitwarden (json)") listing every value below that you have to create.
+It contains placeholders only; fill them in inside Bitwarden.
+
 Still needed, in order:
 
 1. **A domain on Cloudflare with Email Routing enabled.** A subdomain works;

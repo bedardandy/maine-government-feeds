@@ -1,0 +1,245 @@
+{
+  "encrypted": false,
+  "folders": [
+    {
+      "id": "5d3b7f0e-8a41-4c2e-9b6d-2f1a7c9e4b10",
+      "name": "Maine Feeds - Mail Worker"
+    }
+  ],
+  "items": [
+    {
+      "type": 1,
+      "name": "Cloudflare API token - maine-feeds-mail deploy",
+      "notes": "Create at dash.cloudflare.com > My Profile > API Tokens > Create Token. Shown once. Used only by GitHub Actions (repo secret CLOUDFLARE_API_TOKEN) to deploy the Worker. Do not paste it into chat or commit it.",
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://dash.cloudflare.com/profile/api-tokens"
+          }
+        ],
+        "username": "CLOUDFLARE_API_TOKEN",
+        "password": "REPLACE-WITH-TOKEN",
+        "totp": null
+      },
+      "fields": [
+        {
+          "name": "Scope",
+          "value": "This account only; this zone (the mail domain) only",
+          "type": 0
+        },
+        {
+          "name": "Permissions (confirm exact names on the token page)",
+          "value": "Account: Workers Scripts Edit; Account: Workers KV Storage Edit; Zone: Email Routing Rules Edit",
+          "type": 0
+        },
+        {
+          "name": "Expiry",
+          "value": "REPLACE-WITH-DATE (set one; 12 months suggested)",
+          "type": 0
+        },
+        {
+          "name": "Stored as",
+          "value": "GitHub repo secret CLOUDFLARE_API_TOKEN on bedardandy/maine-government-feeds",
+          "type": 0
+        }
+      ],
+      "folderId": "5d3b7f0e-8a41-4c2e-9b6d-2f1a7c9e4b10",
+      "favorite": false,
+      "reprompt": 0
+    },
+    {
+      "type": 2,
+      "name": "Cloudflare account identifiers",
+      "notes": "Account ID is on the right side of any Workers & Pages overview page. Not a password, but keep it out of the public repo.",
+      "secureNote": {
+        "type": 0
+      },
+      "fields": [
+        {
+          "name": "Account ID",
+          "value": "REPLACE-WITH-32-HEX-ACCOUNT-ID",
+          "type": 1
+        },
+        {
+          "name": "Stored as",
+          "value": "GitHub repo secret CLOUDFLARE_ACCOUNT_ID",
+          "type": 0
+        },
+        {
+          "name": "workers.dev subdomain",
+          "value": "REPLACE (chosen on first deploy)",
+          "type": 0
+        }
+      ],
+      "folderId": "5d3b7f0e-8a41-4c2e-9b6d-2f1a7c9e4b10",
+      "favorite": false,
+      "reprompt": 0
+    },
+    {
+      "type": 2,
+      "name": "Mail domain",
+      "notes": "A domain used only for receiving list mail. Must use Cloudflare DNS. Keep it separate from the firm's real email domain. Receiving addresses on it are public (they are in the repo); that is fine.",
+      "secureNote": {
+        "type": 0
+      },
+      "fields": [
+        {
+          "name": "Domain",
+          "value": "REPLACE-WITH-DOMAIN",
+          "type": 0
+        },
+        {
+          "name": "Registrar",
+          "value": "REPLACE (Cloudflare Registrar suggested)",
+          "type": 0
+        },
+        {
+          "name": "Renewal date",
+          "value": "REPLACE-WITH-DATE",
+          "type": 0
+        },
+        {
+          "name": "Auto-renew on",
+          "value": "false",
+          "type": 2
+        },
+        {
+          "name": "Email Routing onboarded",
+          "value": "false",
+          "type": 2
+        }
+      ],
+      "folderId": "5d3b7f0e-8a41-4c2e-9b6d-2f1a7c9e4b10",
+      "favorite": false,
+      "reprompt": 0
+    },
+    {
+      "type": 1,
+      "name": "Forwarding address (Worker secret FORWARD_TO)",
+      "notes": "Where subscription confirmations and unrecognised mail are sent. Add it under Email Routing > Destination addresses and click the verification email. Set it with: npx wrangler secret put FORWARD_TO. Never commit it.",
+      "login": {
+        "uris": [],
+        "username": "REPLACE-WITH-PRIVATE-EMAIL-ADDRESS",
+        "password": "",
+        "totp": null
+      },
+      "fields": [
+        {
+          "name": "Verified in Email Routing",
+          "value": "false",
+          "type": 2
+        },
+        {
+          "name": "Set as Worker secret FORWARD_TO",
+          "value": "false",
+          "type": 2
+        }
+      ],
+      "folderId": "5d3b7f0e-8a41-4c2e-9b6d-2f1a7c9e4b10",
+      "favorite": false,
+      "reprompt": 0
+    },
+    {
+      "type": 2,
+      "name": "Worker and storage (reference, nothing secret)",
+      "notes": "Already created or defined in the repo under mail/.",
+      "secureNote": {
+        "type": 0
+      },
+      "fields": [
+        {
+          "name": "Worker name",
+          "value": "maine-feeds-mail",
+          "type": 0
+        },
+        {
+          "name": "KV namespace",
+          "value": "maine-feeds-mail",
+          "type": 0
+        },
+        {
+          "name": "KV namespace ID",
+          "value": "6c1904753b474d889ebc927ed3f923ea",
+          "type": 0
+        },
+        {
+          "name": "KV binding",
+          "value": "MAIL",
+          "type": 0
+        },
+        {
+          "name": "Feeds URL",
+          "value": "https://maine-feeds-mail.REPLACE-SUBDOMAIN.workers.dev/feeds/<list>.xml",
+          "type": 0
+        },
+        {
+          "name": "Health URL",
+          "value": "https://maine-feeds-mail.REPLACE-SUBDOMAIN.workers.dev/health",
+          "type": 0
+        },
+        {
+          "name": "ONBOARDING var",
+          "value": "true (set to false once every list's sender is confirmed)",
+          "type": 0
+        }
+      ],
+      "folderId": "5d3b7f0e-8a41-4c2e-9b6d-2f1a7c9e4b10",
+      "favorite": false,
+      "reprompt": 0
+    },
+    {
+      "type": 2,
+      "name": "List subscription - TEMPLATE (duplicate per list)",
+      "notes": "One copy per mailing list. The sender domain comes from the Worker log when the first real bulletin arrives; add it to that list's senders in mail/src/lists.json.",
+      "secureNote": {
+        "type": 0
+      },
+      "fields": [
+        {
+          "name": "List id",
+          "value": "REPLACE (e.g. dep-news)",
+          "type": 0
+        },
+        {
+          "name": "Receiving address",
+          "value": "REPLACE (e.g. dep-news@your-domain)",
+          "type": 0
+        },
+        {
+          "name": "Sign-up page",
+          "value": "REPLACE-WITH-URL",
+          "type": 0
+        },
+        {
+          "name": "Date subscribed",
+          "value": "REPLACE-WITH-DATE",
+          "type": 0
+        },
+        {
+          "name": "Confirmation clicked",
+          "value": "false",
+          "type": 2
+        },
+        {
+          "name": "Sender domain observed",
+          "value": "REPLACE (from Worker log)",
+          "type": 0
+        },
+        {
+          "name": "Added to senders allowlist",
+          "value": "false",
+          "type": 2
+        },
+        {
+          "name": "Feed added to sources.yml",
+          "value": "false",
+          "type": 2
+        }
+      ],
+      "folderId": "5d3b7f0e-8a41-4c2e-9b6d-2f1a7c9e4b10",
+      "favorite": false,
+      "reprompt": 0
+    }
+  ]
+}
