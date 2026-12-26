@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T12:56:08.936174+00:00",
-  "build_commit": "c95892ef8003e80d4984058b04d4b77c95a0a73f",
+  "generated_at": "2026-12-26T21:46:18.044768+00:00",
+  "build_commit": "7832dc07d920ddc9cbbcb9581394d2dff95fa1db",
   "files": [
     {
       "path": "LLM_SETUP.md",
@@ -84,8 +84,8 @@
     },
     {
       "path": "calendar/all-feeds.ics",
-      "sha256": "ea1b02d16aa3161197d5d17f6ba6fd678db70219a5932abb8f542daa9075a395",
-      "bytes": 2493621
+      "sha256": "52420de838008753e8cbeedfdae0389c9a0407ca31208644e08e2cb39d380ec4",
+      "bytes": 2493642
     },
     {
       "path": "calendar/bob-bar-rule-amendments.ics",
@@ -179,8 +179,8 @@
     },
     {
       "path": "calendar/fed-meb-cmecf-entries.ics",
-      "sha256": "6ab4bb823830a3514fc3c58af9054defd5ca6863e2e68d51c826292c9c4b8b0a",
-      "bytes": 24002
+      "sha256": "599186a7b9bf59b6f5bb024a6c5df2886c1059637cd4c1611288069a9b532d7e",
+      "bytes": 24023
     },
     {
       "path": "calendar/fed-meb-local-rules.ics",
@@ -539,8 +539,8 @@
     },
     {
       "path": "calendar/role-bankruptcy.ics",
-      "sha256": "58001b3c2703e83bd22ffb5e4611717992cc8e122bac0243a2189b12ecda2f17",
-      "bytes": 45207
+      "sha256": "a41cb1f1307d087df0e55e5d838755687bef05e6854d817bccd5e06ff0453d31",
+      "bytes": 45228
     },
     {
       "path": "calendar/role-business-corporate.ics",
@@ -824,8 +824,8 @@
     },
     {
       "path": "feeds/archive/fed-meb-cmecf-entries.json",
-      "sha256": "0cd66aa8703b7a9ef971356536cd99d0f790361aec2f65da9370be71fa7ddd8c",
-      "bytes": 86330
+      "sha256": "d5dc8c5880752338361fab7b6ce4cf8e87e2e5490f38877062df312ec2ff6ba1",
+      "bytes": 86473
     },
     {
       "path": "feeds/archive/fed-meb-local-rules.json",
@@ -1194,8 +1194,8 @@
     },
     {
       "path": "feeds/archive/rod-york.json",
-      "sha256": "3bc38006e25674fba00685a9eca1a6a574dc1eaed3cc358dd04a2e3d1d586bf4",
-      "bytes": 11235
+      "sha256": "bd9b16188aecc54b18a42dcf9e479acd7d76d88505d267a393f46fe401695294",
+      "bytes": 11269
     },
     {
       "path": "feeds/archive/sos-annual-report.json",
@@ -1244,83 +1244,83 @@
     },
     {
       "path": "feeds/atom/ag-consumer-protection.xml",
-      "sha256": "8e5f440979b8d8c84d2acd7e9e3bb91b1e285c5acad4e54c55266064d340a762",
+      "sha256": "c50ce25e3d894b4c45724b9a5b3f336dcd3ef4993c7956f21f14387070d3429e",
       "bytes": 2500
     },
     {
       "path": "feeds/atom/ag-opinions.xml",
-      "sha256": "b46bc4368d6da7905dacbdb39bdb5cf880645a5765a0ea2e877124a20e62e9e6",
+      "sha256": "9d4b636142e9d6f070c93400aa1b19aeaf0a2812ebae6330c79c7a93d5878272",
       "bytes": 1635
     },
     {
       "path": "feeds/atom/ag-press-releases.xml",
-      "sha256": "318165b0bd89ab6683aa65d8911767895f980df805ebfc43172798d8601e9701",
+      "sha256": "4ad0aa30809d019dcb18cfd97a8db2ee9426f9196d4989df240788c22e5c7ad3",
       "bytes": 75032
     },
     {
       "path": "feeds/atom/agency-bep-meetings.xml",
-      "sha256": "1a6d617b6ab1b4a71ed587ddf21a67524443df8e80653f6d017bb453201e0504",
+      "sha256": "c0ebd30711565e1ecc82a7fdd7271778979af807ddd49585106a256a69baf455",
       "bytes": 9281
     },
     {
       "path": "feeds/atom/agency-bfi-news-notices.xml",
-      "sha256": "b99b0edcba03498d6e5047756909a4e2a21e077cb3ebc45da266888af1a77798",
+      "sha256": "c6ec8b894b83b9a045670a6192c6e6721d9bccd4fbc26d9b4497f19bf2edb5df",
       "bytes": 37472
     },
     {
       "path": "feeds/atom/agency-bureau-insurance-bulletins.xml",
-      "sha256": "28a567e96c5e55dbec90bbff5fede0ea5f90873dcef9276f44fb4e3ea14a1bfa",
+      "sha256": "2de89e772619a1b295841832700f138de68c4a38da904f8718ea6885f9d175de",
       "bytes": 54303
     },
     {
       "path": "feeds/atom/agency-dacf-newsroom.xml",
-      "sha256": "2ca3280c3f88c3e3503ed9959960aa27ce187b865c0223cce40613caac9b04f3",
+      "sha256": "32fd807034ab9352681e01cd4123e24b254308fcb3f6596849e84aca101cb4b2",
       "bytes": 64507
     },
     {
       "path": "feeds/atom/agency-dep-news.xml",
-      "sha256": "dffb281bdbb150ff0e6f075b03e2b4cb65fcb8288a24c53b90a4ba2df1dc453f",
+      "sha256": "a55713721f33b5c33e9e3f7d259c8aa0d507a122115a554344a1088c27233a72",
       "bytes": 73893
     },
     {
       "path": "feeds/atom/agency-dhhs-news.xml",
-      "sha256": "2e353bb1511ff125a4cc8a44b0cbeb7439ca1407605e38d2f18db9014996536c",
+      "sha256": "95ef0642b6fd2e43ce1aaad497556541321d9b3d02191d8754278c34d0adaf3c",
       "bytes": 37809
     },
     {
       "path": "feeds/atom/agency-ethics-commission.xml",
-      "sha256": "a24c597b253955915c5640eb98654ce944e22398f4e6f2650e42c1584f9cb2f1",
+      "sha256": "f5e4d4ca27571c94d984bad9a5fdb09c985cc74780833f4a9f6fa085758c6328",
       "bytes": 17027
     },
     {
       "path": "feeds/atom/agency-labor-news.xml",
-      "sha256": "6f6fbd3fbd8dde707c4bf638eadc8ed1b6745f70ef7454e70bd81fd1f6e4f869",
+      "sha256": "438b3e7ee41cfe445a8195752d114c3ad23a8b922a8fc6f990001e04f2603105",
       "bytes": 172378
     },
     {
       "path": "feeds/atom/agency-mainecare-bulletins.xml",
-      "sha256": "aef7d1bc2785beab50086a8027e3a4ae1d6115378d2c03e35609ad83a4383d9f",
+      "sha256": "4b9e1b4d855991894b08cd20a9a665f61f483070725742e64b093d705204867f",
       "bytes": 288575
     },
     {
       "path": "feeds/atom/agency-pfr-press-releases.xml",
-      "sha256": "688aaaad8449d2773c71363aa360bf43d6a28de421fbf1d1102392eb79e44d70",
+      "sha256": "69f792a07dc2d4899c695d6f7a01745323ba78e9e14aaf0f8ae52390a2a18537",
       "bytes": 31652
     },
     {
       "path": "feeds/atom/agency-puc-news.xml",
-      "sha256": "839f9a78cfb9ee3aee9a3ea728ca8d519bbfb18a61328dcad8156f0fb6ee5d86",
+      "sha256": "df473e9b557926c2d77921c4decc6fc88515f22610423662d5e83ecfc1294aa6",
       "bytes": 5217
     },
     {
       "path": "feeds/atom/agency-real-estate-commission.xml",
-      "sha256": "1f667ebe04843fdf5d66604275607c4e5755ebc67ad74b1cc2d2b3514c31e6ba",
+      "sha256": "4b6014151dd6a4b17a2e932c5e705a3811928ce2debb58ff4d286c022ab75d57",
       "bytes": 21737
     },
     {
       "path": "feeds/atom/all.xml",
-      "sha256": "8c70dad5a29c669b79446d06e1018bebda2382b2eea5d4ac5a4bdddec2cad11e",
-      "bytes": 223960
+      "sha256": "5ff8fac62bbdf4d12271d7a89949b751503149764a3ad612d4b091a2c7fda432",
+      "bytes": 224001
     },
     {
       "path": "feeds/atom/bob-bar-rule-amendments.xml",
@@ -1344,7 +1344,7 @@
     },
     {
       "path": "feeds/atom/category-federal-maine-related.xml",
-      "sha256": "6212577f1f46a81cde675b0546ce5d4ab4ba96fb5958ff274b34658e4f43784a",
+      "sha256": "7d45e8d703a9c07b3862144ae42483f1638d2c3d119b04f8b72b156604c02b26",
       "bytes": 89752
     },
     {
@@ -1389,7 +1389,7 @@
     },
     {
       "path": "feeds/atom/category-maine-legislature.xml",
-      "sha256": "8151a33b313530da9844f013fa4f438ccbde31f7ba3a2865b9eb281c3d245750",
+      "sha256": "30f3b40519bc78d80af49d723d71fd87225422d9c050f0002c38e90b8b8faa5f",
       "bytes": 8278
     },
     {
@@ -1414,8 +1414,8 @@
     },
     {
       "path": "feeds/atom/category-registries-of-deeds.xml",
-      "sha256": "f91c166ad016df1a8e4ab0bddffd03f85f3c0361309b07a06251e59da5d2a6aa",
-      "bytes": 55265
+      "sha256": "53836e3d4aab4fab51a36b9d1a1cd8297c61a88de85e7380b4ec7ac10ddbd6a7",
+      "bytes": 55306
     },
     {
       "path": "feeds/atom/daily-digest.xml",
@@ -1494,8 +1494,8 @@
     },
     {
       "path": "feeds/atom/fed-meb-cmecf-entries.xml",
-      "sha256": "b34ecab21ab2f8573af5d36174dee6d070f70a08086e28bdec54de68cf07cd77",
-      "bytes": 30371
+      "sha256": "d8033536fae3ac3c543e95d2d0890424179866b8665569e53d755a28cf1905e8",
+      "bytes": 30494
     },
     {
       "path": "feeds/atom/fed-meb-local-rules.xml",
@@ -1534,17 +1534,17 @@
     },
     {
       "path": "feeds/atom/fed-register-maine-proposed.xml",
-      "sha256": "ca741b1d7c5d4491953f20d6e681dcb5159825fd2d5bc66c7560ee35228db2df",
+      "sha256": "0a5e0dc14f88e22793b101792b47aac8607395ebf2d7874a25224b678c7d97fd",
       "bytes": 33436
     },
     {
       "path": "feeds/atom/fed-register-maine-rules.xml",
-      "sha256": "105fbf30f585620c8653ac93d15a0bec24d40333fbd255767feed669faadede5",
+      "sha256": "dc6dbb44cbdfe69a61c2c27b5e534f36e8172256fcce077bb6cf70a8c5c1ed6c",
       "bytes": 45470
     },
     {
       "path": "feeds/atom/fed-register-maine.xml",
-      "sha256": "036f6e3bb291ba558c51b5b7efc339f6c388b464ab6d1c0c618d345f44560cd3",
+      "sha256": "f4676ab9bf4026c6b766e6afc193e8f5db7d262b5048763140aa39b6c8247307",
       "bytes": 86383
     },
     {
@@ -1574,17 +1574,17 @@
     },
     {
       "path": "feeds/atom/gov-boards-commissions.xml",
-      "sha256": "2ce4f9c55ed6dafec4abb0196196c466e52ce24f8c6efdeba684ccad6ad19100",
+      "sha256": "7b15db7da690c792e3da5f2950a0249f0d41647378ee15c284e566d9b5f7a2be",
       "bytes": 31346
     },
     {
       "path": "feeds/atom/gov-executive-orders.xml",
-      "sha256": "06b084a9b25b9bd25ea0ddb75ac906c6aacdbc9276d9d20ec48c0c03e6844e50",
+      "sha256": "96f275574b432c421440dde96056b59221d6c671d0f9cda7375c69b5aea44541",
       "bytes": 119546
     },
     {
       "path": "feeds/atom/gov-press-releases.xml",
-      "sha256": "09ed337e4563e030afda2e713bb3b4708e6fbe2e4e5f1628d75ee63a72e96e3c",
+      "sha256": "b0afc70e225779b5bc1b476be544444291d1a12e31eacd21330c2eb4fa37ccb0",
       "bytes": 77883
     },
     {
@@ -1654,7 +1654,7 @@
     },
     {
       "path": "feeds/atom/leg-hearings-schedule.xml",
-      "sha256": "40e2a956ec967b4e2568d5c7efcddcc3ab55cd809d044197a41bc8fa4259d925",
+      "sha256": "4f2fe35aad27f59b0696580a943df96753746aefdd4093709852af43fa4080c2",
       "bytes": 2528
     },
     {
@@ -1674,37 +1674,37 @@
     },
     {
       "path": "feeds/atom/mbe-announcements.xml",
-      "sha256": "93bc2823a819ac323153a767c493ea0ab30f95d8fa3eae7dd82a9daa69f3fa00",
+      "sha256": "ab0c297ef1e0e449be4d1cb5f133a3b06df29944a7d63ae0039413a5605a56d9",
       "bytes": 14259
     },
     {
       "path": "feeds/atom/mhrc-decisions.xml",
-      "sha256": "9bbdf4691bc0646f356e2bbcd63e3d15721d19b1c38a00fd947804ed0b070d2c",
+      "sha256": "90f9b5ed3c4479d23c7a4d0f731553b0f2e71d46161ab1683a5c620d3bdc2d73",
       "bytes": 36481
     },
     {
       "path": "feeds/atom/mhrc-latest-news.xml",
-      "sha256": "c32145bcf59b6dbdd7eec8b59fc4ad1af33e80bcd34d3360fe369d7d96edb5e3",
+      "sha256": "485097123d179d78396b4cbe4abeea611b8baff6d4e477f59f9ce73c9b3f62b3",
       "bytes": 59598
     },
     {
       "path": "feeds/atom/mhrc-rulemaking.xml",
-      "sha256": "73b332aa4292c0296a51733860c0fdce20ceceba929f4e6b4ec5617bcd01f198",
+      "sha256": "5d638ba73794a77f34c0d67a6fb9cba34cbd5e58c53c44c5450c7e6b94e01f46",
       "bytes": 4920
     },
     {
       "path": "feeds/atom/mrs-rules-bulletins.xml",
-      "sha256": "f5c767a35a54e914dbdafebf91d8738f646ed4b0b172f7665d33b8f03ceb0bb6",
+      "sha256": "7fa09bc19bdb6deaa6ff06fdcc3bd6230b8d974b7187d8f988a40a158a0de9a0",
       "bytes": 41321
     },
     {
       "path": "feeds/atom/mrs-tax-alerts.xml",
-      "sha256": "6874c2bf4ff4dab9475dfe27fda6bff136b004bb7365cc6eebdae385164fb9d4",
+      "sha256": "7065792c04bcd80a4de9828ff57c1797eb87e2a4fc8f140a357bab4bcc3a5ac0",
       "bytes": 5459
     },
     {
       "path": "feeds/atom/mrs-tax-forms.xml",
-      "sha256": "df435da943cc5eaf0a1970e0baeb0a8548bf4c0414a5ebef30785331959bb9c0",
+      "sha256": "20b9089ff86817555e3eb5837013a7ef92e51e9a3b5b6b28d0f8adebc11b108e",
       "bytes": 2701
     },
     {
@@ -1714,8 +1714,8 @@
     },
     {
       "path": "feeds/atom/probate-aroostook.xml",
-      "sha256": "918fae0626ab181fec6c3a2314acdb3494a1a8f332d4333887a0092a05cfe665",
-      "bytes": 2019
+      "sha256": "349a1aa112d71f7803e27b6843782f9f83a22d9d50b42b0f672b7083f6289963",
+      "bytes": 2153
     },
     {
       "path": "feeds/atom/probate-cumberland.xml",
@@ -1724,8 +1724,8 @@
     },
     {
       "path": "feeds/atom/probate-franklin.xml",
-      "sha256": "672cf1ecd26e7e758cd5c701e22072bbbd3080cf00202567f0450606aa4e4af7",
-      "bytes": 14354
+      "sha256": "c9848e810d977d3872a71f95eed300cc80145ac1e487840f4621abc5f3c6ef15",
+      "bytes": 14220
     },
     {
       "path": "feeds/atom/probate-hancock.xml",
@@ -1774,7 +1774,7 @@
     },
     {
       "path": "feeds/atom/probate-washington.xml",
-      "sha256": "01591451cd49f93227972d8c4d9ea050d914b2dfed88d778343833c7cc620b35",
+      "sha256": "ba7c2ecac6d29f32bd212bd5a357d2bfb43dd82d10d4ed50f9c956efbc4c9b8e",
       "bytes": 1952
     },
     {
@@ -1789,8 +1789,8 @@
     },
     {
       "path": "feeds/atom/rod-aroostook.xml",
-      "sha256": "b67d9a25705bca1410a7bc7f4ddbd8a60cf9c10cdd40f980e9724f0c3f6e6c4f",
-      "bytes": 2009
+      "sha256": "bef99415079a3c0be58b4cf7f5fce578751d0872e9d5101254074e15fd97061b",
+      "bytes": 2143
     },
     {
       "path": "feeds/atom/rod-cumberland.xml",
@@ -1799,8 +1799,8 @@
     },
     {
       "path": "feeds/atom/rod-franklin.xml",
-      "sha256": "42a8b200fb75f330af056e559f4ab20a5e890d63fcfe19d4ea096733ea00bb36",
-      "bytes": 16544
+      "sha256": "86f0fb4b0dd3681f3daa638445b6588834ca00626483fa402fcbc21014b51b38",
+      "bytes": 16410
     },
     {
       "path": "feeds/atom/rod-hancock.xml",
@@ -1844,18 +1844,18 @@
     },
     {
       "path": "feeds/atom/rod-washington.xml",
-      "sha256": "d785bcedbf478f71ad8884e41882a8ecb3acf19c7e48476c3412cc425db1e533",
+      "sha256": "ece304af3658e28586b4ccadd721fd1817425638d47930527c617bf566745958",
       "bytes": 1829
     },
     {
       "path": "feeds/atom/rod-york.xml",
-      "sha256": "6feaa8ec98b66978212e80c30f0f4e2d901c8de23db1e4604164b5fad3416858",
-      "bytes": 10840
+      "sha256": "7ddaae16e9c40cbbf13441bcb267cb83036af0c5aef5ee2de7a600f553f74e2b",
+      "bytes": 10881
     },
     {
       "path": "feeds/atom/role-bankruptcy.xml",
-      "sha256": "8ced7d5bd7e6b434afe277787b22c596d36e74ea6586c3c2d3429bbcf08131eb",
-      "bytes": 55850
+      "sha256": "f1a537a6b513d441fa14b135fb80867a9b77e68fb081cf76166d81a7169f09c9",
+      "bytes": 55973
     },
     {
       "path": "feeds/atom/role-business-corporate.xml",
@@ -1879,7 +1879,7 @@
     },
     {
       "path": "feeds/atom/role-employment-labor.xml",
-      "sha256": "8358b0e3a02e2a180e05202e3e7030a7b240be37960e954be84041b3301364f3",
+      "sha256": "99e1d9936f04ca79ee9eec9800f923367fa79b4093dd0751190a6b2c1716f169",
       "bytes": 140089
     },
     {
@@ -1889,7 +1889,7 @@
     },
     {
       "path": "feeds/atom/role-estate-probate.xml",
-      "sha256": "4b8852d9f14051751c205ddb5f1cfa6842825f28bb64ccf32930e9ca14d5dbc7",
+      "sha256": "67a4c86a69a8a3a183a91d67bdc74d0fb08ccd337262722188aef6c19ee269c7",
       "bytes": 99383
     },
     {
@@ -1919,133 +1919,133 @@
     },
     {
       "path": "feeds/atom/role-tax.xml",
-      "sha256": "ad561db037090850485d6f280b092c303544b62fd479864031eb3dbc35106072",
+      "sha256": "f25153829bc291d189560c39659f8b27860e126cad300c3b34d07f17a95bffde",
       "bytes": 143335
     },
     {
       "path": "feeds/atom/sos-annual-report.xml",
-      "sha256": "df2ca837a5bf8c88f72f3c56225a3e5e725ec365e193d342e4ffec686bc921fb",
+      "sha256": "79be4e4c7e978f1ea0c182b5fa64b1a56d3586dd622a7ab81e7e5ff104aa01cd",
       "bytes": 4374
     },
     {
       "path": "feeds/atom/sos-corporations.xml",
-      "sha256": "a35ba1e007ba5d5ec0cde894d906951c4a7ee1346416b2f02b4cab91144cd3f6",
+      "sha256": "9d5a1885b2a9925e01958c34e875a271c4a884c52fbbf28d96ab49c450b2d69d",
       "bytes": 131254
     },
     {
       "path": "feeds/atom/sos-elections.xml",
-      "sha256": "e07a2faaef5316f7d4439ddfe00f221c542785b7345824ecc8f536d12f8f9bec",
+      "sha256": "d6da9089a0a8ac5bf48e3371bfb30875940fca1317d684b554968ee49ca21885",
       "bytes": 85586
     },
     {
       "path": "feeds/atom/sos-notary-apostille.xml",
-      "sha256": "5e5a06f1e94a8cce44d026d2b440a0037b19b65510316a77e1e290d3a8deb886",
+      "sha256": "56ce304fab858aec217437d5638fb8a439519d425a6f27972d46ea8b1e511974",
       "bytes": 6122
     },
     {
       "path": "feeds/atom/sos-rulemaking.xml",
-      "sha256": "b66050244c82dbe702ca8d2d6ccfd8a514bc2e4e30b821c7e32c5eae95ab6ca6",
+      "sha256": "1639fbbde9174a9f850c21b87fa09b02f9efb94cf0595ff2b3dfd0f38920815e",
       "bytes": 23049
     },
     {
       "path": "feeds/atom/sos-ucc.xml",
-      "sha256": "d717c11034faa1fb9b74a1f27d8a199c4a9c6e095946f7de3d91123d0c4c3cc0",
+      "sha256": "148f980bbe7a850087538e6835d83baecf935089cde8db6f7d2715635f192340",
       "bytes": 6277
     },
     {
       "path": "feeds/atom/wcb-announcements.xml",
-      "sha256": "ef796fd8fde02fcbb4b72471ec0747888d931b322c72b933c785c4c66099248f",
+      "sha256": "fe02a32108ceb439562cbd08e1b9a56843fc127f656eeacb43e8d2fe16079ec3",
       "bytes": 5402
     },
     {
       "path": "feeds/atom/wcb-appellate-decisions.xml",
-      "sha256": "a50ee9703783b60aa8164effc19f59d725d4f91235dacba907c9821b43eff1fc",
+      "sha256": "2db6a225583cec30c890c4ac17fe695bed8e89454d39f3f85feaa2afcd7f23a2",
       "bytes": 17763
     },
     {
       "path": "feeds/atom/wcb-rules-current.xml",
-      "sha256": "80344bed7222c66ac80dc02e38339e1b08e013a5cc313c9e415cd961ad3bccac",
+      "sha256": "2998583db614e0da7fd8e09311cd5b93c0dae436f546347b4963dd9454868f93",
       "bytes": 1739
     },
     {
       "path": "feeds/json/ag-consumer-protection.json",
-      "sha256": "3fe582ffb3b06bb43c2e376423ab0df30a1bb2393f98d6f3a8b7d2d76410db1b",
+      "sha256": "fcd4dbf64684f01ae23dbc53b76db270b2a0aa742f7d26e1cd6882d96a3c0fa3",
       "bytes": 2409
     },
     {
       "path": "feeds/json/ag-opinions.json",
-      "sha256": "7c4dbcc7a24eef66856d93d5815e8e17b31cf023715879b4e3fb2ca8448045fe",
+      "sha256": "b7d40fb511f85974ff371d940c065267c47d0268a3ff4734e89bfa2beb9e6abd",
       "bytes": 1356
     },
     {
       "path": "feeds/json/ag-press-releases.json",
-      "sha256": "fe9762d1b374080fae6a02ba9a40e67947538d953326c2e2b8225c0ab8614fcb",
+      "sha256": "696d46995c583e5004a8deefb0a115821ea6e416d3d8c70970fa08a503643cb9",
       "bytes": 107829
     },
     {
       "path": "feeds/json/agency-bep-meetings.json",
-      "sha256": "f59721321407bbbcc10cab9db8d221214f6ea95b5701cb6b45237b0d7016c038",
+      "sha256": "1166c512a325ac9aaa4fd432d73165785dd3364181ecea79da8bc72ccb702465",
       "bytes": 9348
     },
     {
       "path": "feeds/json/agency-bfi-news-notices.json",
-      "sha256": "31416aca54d7472c91ea86f11e4fc807a819fba6547596ad0811def86e039ac5",
+      "sha256": "f88561eef114e2cfe5b5f9b736f242499a2ab8ae0a8d7c0c9fe5728b2afa1ea4",
       "bytes": 54440
     },
     {
       "path": "feeds/json/agency-bureau-insurance-bulletins.json",
-      "sha256": "df0d186b02c1529066dec02b8c72748a0f23f31e671d9c7c15e112acb1af95a2",
+      "sha256": "50a9e5f03c5e8ead37977e9a9ab9de280b301432cc4e5987840537f68c1182cb",
       "bytes": 64628
     },
     {
       "path": "feeds/json/agency-dacf-newsroom.json",
-      "sha256": "ff9dd33148198f7565e613e812dba735bbeb2d9432fe564fc012d1d6e8c97521",
+      "sha256": "5158ee7978e0bb0eb51ed8be18139e6dc43c69a303b2d0f28daca99455290f75",
       "bytes": 83058
     },
     {
       "path": "feeds/json/agency-dep-news.json",
-      "sha256": "cdfe31ab192bbd65f7898a7f3c7c6b5b2462f11980fca314551045a4d66e08b8",
+      "sha256": "db096e1deb74f4132cfbe8846644cab58bef3d715bde08358954ce16f322eb94",
       "bytes": 92360
     },
     {
       "path": "feeds/json/agency-dhhs-news.json",
-      "sha256": "2aa8f7389479b559303ee7722e543cb29cc61ed49cbeca28205f18d8a5a2700c",
+      "sha256": "e0fc8e2e2fd47201829385406cfde1109af0c03e47431b63b0109accc22a3338",
       "bytes": 51191
     },
     {
       "path": "feeds/json/agency-ethics-commission.json",
-      "sha256": "949abb3f85311d57ff30e2857a2011f085f272d5951b9d9afc792df3ecef12f1",
+      "sha256": "0ba50908afb28279ce4fc585df5c0336629c0f6862cd8e4efebfe1de589b67b0",
       "bytes": 17752
     },
     {
       "path": "feeds/json/agency-labor-news.json",
-      "sha256": "94785a448171ea62e1071b6a7e15ec4d7e9aeca8a089c9dc30edea260f62726e",
+      "sha256": "3f80acaecfe6066ceab3b2ab79e965169cf0e2613e76f3fa66abdcaf49279756",
       "bytes": 218813
     },
     {
       "path": "feeds/json/agency-mainecare-bulletins.json",
-      "sha256": "05158d3b793d13bc793c946edf10158c68e9fb3f7959697ef788285ddbef9ea9",
+      "sha256": "671d08879c3519dfc5187030accad3c18de619653b82828295b1f57515dc38a4",
       "bytes": 383971
     },
     {
       "path": "feeds/json/agency-pfr-press-releases.json",
-      "sha256": "57279ed71848df711bacf0e596e132a329862d88bd44bcd072e85d3fa6c3665b",
+      "sha256": "0e432753258544d6f2929025f34b23757541bea4bc2eed9f20327724c332784a",
       "bytes": 38531
     },
     {
       "path": "feeds/json/agency-puc-news.json",
-      "sha256": "e18bbb4c1abb3eeb962b2fc1cd5a9358354aa11acfd9e0560314048ef91d95e0",
+      "sha256": "a4d0402b901baf34eba3c0edf143c0ba01f0533c9ebc3e941983efc289244e36",
       "bytes": 6226
     },
     {
       "path": "feeds/json/agency-real-estate-commission.json",
-      "sha256": "9402db2bcf425691068a7844144fe0531c0fae18df33731469d839b0e4384d63",
+      "sha256": "88721f65282f6de7a2b198f69da99b45f564e1aa6c613c93fa3317660dd93dcb",
       "bytes": 22183
     },
     {
       "path": "feeds/json/all.json",
-      "sha256": "020db0fc01cac984c39087e9b16807b3f5c2f840ad6264b2213f6691f601ab2e",
-      "bytes": 288324
+      "sha256": "f9cf1b45f5035558c36b649a95fd72d5bbb153a39f0ce9c92ef6027facf5a7dd",
+      "bytes": 288358
     },
     {
       "path": "feeds/json/bob-bar-rule-amendments.json",
@@ -2069,12 +2069,12 @@
     },
     {
       "path": "feeds/json/catalog.csv",
-      "sha256": "d727fd33a2b681dc0bc5f3a4b24ba59d26d827c8f7c424eeb769397676815579",
+      "sha256": "cd7f29991c6844d1c4124ae6e4ef09ab887df82c8d62cdfbfc5edcbe8710ea0d",
       "bytes": 81072
     },
     {
       "path": "feeds/json/catalog.json",
-      "sha256": "075b03282314e4140a4b9f4f03be5fffab2bae7547a2c04d4a699a766d504f95",
+      "sha256": "b544856cc552040ef5e2924a0f0dfc4cec66fd41d65c488247a79f575af4325a",
       "bytes": 183283
     },
     {
@@ -2149,8 +2149,8 @@
     },
     {
       "path": "feeds/json/category-registries-of-deeds.json",
-      "sha256": "0c6a36a88f7c4728cde1c1143a38e85a09d37b3041fbeef5ab5ecc233c6a3325",
-      "bytes": 57575
+      "sha256": "3e108fcad76b9cb9e2dcc810c73a1dbc6437867cc67af9649779b47be67f9573",
+      "bytes": 57609
     },
     {
       "path": "feeds/json/daily-digest.json",
@@ -2229,8 +2229,8 @@
     },
     {
       "path": "feeds/json/fed-meb-cmecf-entries.json",
-      "sha256": "2d4dcdcada0174a76af6d6f8c498422c48ce8ac7f0165712ad248fc0706df643",
-      "bytes": 36121
+      "sha256": "3661e5aae5c4ccdfaef8fca508e51a2f802d2fc82381cde8a70802d35019bbd8",
+      "bytes": 36264
     },
     {
       "path": "feeds/json/fed-meb-local-rules.json",
@@ -2309,17 +2309,17 @@
     },
     {
       "path": "feeds/json/gov-boards-commissions.json",
-      "sha256": "248f53d0ef9a2c4dfd7af2c247bd416dc3aad7eb19db0b521968ebe2ff6eeab9",
+      "sha256": "b4764fb774be847d946a839ab3c88e26e405466bb22ec8026d7f7944b4fcc9b3",
       "bytes": 36300
     },
     {
       "path": "feeds/json/gov-executive-orders.json",
-      "sha256": "b387af41743b9cb26a2fa9859dda128d5afc5a75dfee3fe03c8f53281194f9e7",
+      "sha256": "a562c37c70d9f40198798d71a98107c9681ccc48ac00bfb5eae453ab36339560",
       "bytes": 194361
     },
     {
       "path": "feeds/json/gov-press-releases.json",
-      "sha256": "7a2e991ee06f7301f787f5cf2acf1fe2c6ddf2a170f512a8ed0b904ac030283f",
+      "sha256": "e28451a1d065b3782e45a5498863ea9316400231fa9b8a6f6e0ac7698c76796b",
       "bytes": 113667
     },
     {
@@ -2409,37 +2409,37 @@
     },
     {
       "path": "feeds/json/mbe-announcements.json",
-      "sha256": "189778fa38b0c8558b2b995d069cb3ba023e745e1782cec8f0b2fb3686bb83ea",
+      "sha256": "06a8de75b99349988042223c8b8e7b04267598c30d4e1b01ffe40b8e8ebd05fe",
       "bytes": 14183
     },
     {
       "path": "feeds/json/mhrc-decisions.json",
-      "sha256": "d55e65fcbe9c19fe0f2052e16b2b07ebed066be7bb85628ee347ad3cffc9c149",
+      "sha256": "5ff2118679c27ef6f1d0c0e7dfed6930587f6bd5e4e5af20c1d9337676ad7542",
       "bytes": 44455
     },
     {
       "path": "feeds/json/mhrc-latest-news.json",
-      "sha256": "88de2e697a20b8b37f0abc6b89c71e8e12fda1213de1b45879f2a02dfd0b9f1b",
+      "sha256": "362266e4f0e5d5ada1d2317f7e24b370fdc29601e21b165cf84829386329dd46",
       "bytes": 66471
     },
     {
       "path": "feeds/json/mhrc-rulemaking.json",
-      "sha256": "38b56ba5841000bffd9cf4ca70a082a98e2c7b83f3e48b9880b5e06d6dea060a",
+      "sha256": "acf778bdbe8b4009adaf70e44181a8364d4cb5c28be9cc8343446450f7e9395c",
       "bytes": 4737
     },
     {
       "path": "feeds/json/mrs-rules-bulletins.json",
-      "sha256": "d911db8934b9727c3c4c089c2ef601f625525d0326450ab1a38a73853c2dda1b",
+      "sha256": "57215fc0aa657ca081ad77221e5cdba1639fc463cba89da6040a266e54cefa7b",
       "bytes": 50745
     },
     {
       "path": "feeds/json/mrs-tax-alerts.json",
-      "sha256": "6fa23213d84ca72409afa9a3bd86c197b859e92202f8bba350fc65df46f64746",
+      "sha256": "61c2b5da88cc81dbf4fa01e0b1c99401f8c6f68c734d2ac3227e7ea9ee0e935f",
       "bytes": 5428
     },
     {
       "path": "feeds/json/mrs-tax-forms.json",
-      "sha256": "8589669442da23030316c9de9ecafc7d66cc1e37ef91dcc0462651c3cd44de9b",
+      "sha256": "05e6acfe2def7af8690d7f894c1f1cba20c6062c22107bc4b80803a29250d607",
       "bytes": 2434
     },
     {
@@ -2449,8 +2449,8 @@
     },
     {
       "path": "feeds/json/probate-aroostook.json",
-      "sha256": "2aefe0c81e1e4c07afe84159f8687ca07163f87e401190f1c90abf613a1dabfc",
-      "bytes": 1725
+      "sha256": "a23b15176530a0b846e9540bd0bd6b5ca3b8a0bebe7b606fb4ce5b8edb68188a",
+      "bytes": 1859
     },
     {
       "path": "feeds/json/probate-cumberland.json",
@@ -2459,8 +2459,8 @@
     },
     {
       "path": "feeds/json/probate-franklin.json",
-      "sha256": "fb3508cb03cf0f52851178522fc00f0d56e2019b0d7b4d86d9ca6a6d8f549370",
-      "bytes": 14358
+      "sha256": "b626696c372605319f48afb799c31ed9f1221fa168f5c8d9924d57e0c18b095c",
+      "bytes": 14224
     },
     {
       "path": "feeds/json/probate-hancock.json",
@@ -2509,7 +2509,7 @@
     },
     {
       "path": "feeds/json/probate-washington.json",
-      "sha256": "4a6787c5e80c8b23e799a2eff1fc8e81bcd0d2913318e242a0634bee043f8721",
+      "sha256": "5f75d7997e5febfef17c11d09c05e0dd5fb64cc6849b0aa11a1450a05b3e415d",
       "bytes": 1690
     },
     {
@@ -2524,8 +2524,8 @@
     },
     {
       "path": "feeds/json/rod-aroostook.json",
-      "sha256": "7784f4391d4d055b2534de26f72dd40d47b95fec7ca74583af9133675f2074cb",
-      "bytes": 1705
+      "sha256": "a14b5b24249337b83f902d4d5f1c2d0c0a857c94631d8125c2f90461f26c076c",
+      "bytes": 1839
     },
     {
       "path": "feeds/json/rod-cumberland.json",
@@ -2534,8 +2534,8 @@
     },
     {
       "path": "feeds/json/rod-franklin.json",
-      "sha256": "793822f9689d3a68be94d6c5bbc17b42da2b5f6b6830ed4b4d5a5962dba6c7f8",
-      "bytes": 16484
+      "sha256": "417c6460714d11154dfa0d3e34e6a7782cb01d4b663b979b8830f2984c6d29a6",
+      "bytes": 16350
     },
     {
       "path": "feeds/json/rod-hancock.json",
@@ -2579,18 +2579,18 @@
     },
     {
       "path": "feeds/json/rod-washington.json",
-      "sha256": "3fe2493d494ddd2b83cbd7f17c99b6a8e92f7066b8faf05a220f542c2b8a542a",
+      "sha256": "4b01c55bcf1043399d7f69c6e9354b3edfd6cbbbcb06759d46b9fe3acee23318",
       "bytes": 1558
     },
     {
       "path": "feeds/json/rod-york.json",
-      "sha256": "55f45daa3ab7160d0fd14c9ef8ef144c6385fb10179a705cf6bd01a75f87da81",
-      "bytes": 11232
+      "sha256": "df38907d1f9af69b08c2e5c12367c62c2b11663a02dfbaf8b924605bd21f5a30",
+      "bytes": 11266
     },
     {
       "path": "feeds/json/role-bankruptcy.json",
-      "sha256": "a3f7ae89ebe9f19043d8a46ac31e7e3cc7d4384a34b3d26076a0494c1cfc84a5",
-      "bytes": 71764
+      "sha256": "3a36830d05aeca22313f8cc26929dae5bbea98d49b833e18051402d151895f2f",
+      "bytes": 71907
     },
     {
       "path": "feeds/json/role-business-corporate.json",
@@ -2659,128 +2659,128 @@
     },
     {
       "path": "feeds/json/sos-annual-report.json",
-      "sha256": "a4b02a6529247febd372f53e88f7bcf87ccfed1d5e40832ca7fd84a459ec3631",
+      "sha256": "18d05f4a6cd8648032b94871dd684e9391d4cf0a107b79c56f922b05a9d0d92b",
       "bytes": 4216
     },
     {
       "path": "feeds/json/sos-corporations.json",
-      "sha256": "6a8f1ed1fb72091f9267719f5c293232366f76057561e4c6f221259d29359381",
+      "sha256": "008035b067afb9ddaf86e8dd5c9a971eaef9d62cca8e3e38ebc7fd08ed08a1f5",
       "bytes": 185016
     },
     {
       "path": "feeds/json/sos-elections.json",
-      "sha256": "2b2a5a6e84737074510c7607a92b8718e37e23955c4a2e29805fbba71011d098",
+      "sha256": "20eb81a631d05f502a9d3c21f02af359eea709b1fed2fc35d1720abdeccc7ded",
       "bytes": 121477
     },
     {
       "path": "feeds/json/sos-notary-apostille.json",
-      "sha256": "dd0085c011a8b508f7b35ec87c43c19cfb7d3305236b557d0e3573dab7ada735",
+      "sha256": "dc5b213dcf3c40d7f8b00a7ad1f0fcb5a0f3b9ac66a421c80c7f391b8c17fc12",
       "bytes": 6059
     },
     {
       "path": "feeds/json/sos-rulemaking.json",
-      "sha256": "ba21edc9072a12ff01963fe178778e9ec1a6ed8ccb48dba92e3285323a2bfce1",
+      "sha256": "46b91a9b192df8f7d5d0aad2f1023a12dbdf5b53718e6b2c69b841388493a4df",
       "bytes": 26065
     },
     {
       "path": "feeds/json/sos-ucc.json",
-      "sha256": "67649d69c60045714cdd2575341a9b8dd0eae60cc4cfdef350250047be7fc0da",
+      "sha256": "f78343dfbb5da414328c6af18a5f9e4a22aea746fd57b19511da96686be93f95",
       "bytes": 6137
     },
     {
       "path": "feeds/json/wcb-announcements.json",
-      "sha256": "4070bb295a54aab3b4e21f3cb145fff123d89f75ea9a4f1052f8c904b0507d25",
+      "sha256": "a6e9f51fc61f5e364414f15556829dba0cbcdb5722db660218dba99e5d8f40d2",
       "bytes": 5256
     },
     {
       "path": "feeds/json/wcb-appellate-decisions.json",
-      "sha256": "dc2fa8b66e2eb32336953f5debe3e038640b77f68cfabc6fbe4e5cf8c2b1eafa",
+      "sha256": "774700d08f68053956a0323306c80a282039063571ac48d8703102ba796f2513",
       "bytes": 19873
     },
     {
       "path": "feeds/json/wcb-rules-current.json",
-      "sha256": "4d4912c59bfb85f533b73554f8d00bb1b530d9083dea34af0d3e68c6528bfa74",
+      "sha256": "73a22a2cfcf918d2edb6cfde3c4d995e950791181a16da394d46f903ef87f512",
       "bytes": 1430
     },
     {
       "path": "feeds/rss/ag-consumer-protection.xml",
-      "sha256": "dda55774afeb8dfcbb9df846fc77c88b581e27eec69f5fbc8883375b3a2db289",
+      "sha256": "f0fb92a04af26e45047c83144eaad921675293fbd49cede4fb65753d5194d0be",
       "bytes": 2487
     },
     {
       "path": "feeds/rss/ag-opinions.xml",
-      "sha256": "2404e75979635a68d7a3345d16b184ebd173f46848f6fe1e15473a49a903f870",
+      "sha256": "ed8393ea29108384e1f0b6df89ec25e843ed8dd274ab97fad4698410a2a5fa6e",
       "bytes": 1664
     },
     {
       "path": "feeds/rss/ag-press-releases.xml",
-      "sha256": "1e2233feb8080794e37ed74b2b1f1f7f5f351eaf16c174fef0f9a995805b0a32",
+      "sha256": "0f5d49f76ec665e023fa01ffa79a64b99d3fa5c881ebbafdb75521b58769cd31",
       "bytes": 107688
     },
     {
       "path": "feeds/rss/agency-bep-meetings.xml",
-      "sha256": "61dd7747dd64f522cddf569f54154f8e66e5d5e940f307534fe38f44aafabf44",
+      "sha256": "33919355cf231abc12b9228e7c6bf713238e3c09e584efc0e033ec5cd560c28e",
       "bytes": 9172
     },
     {
       "path": "feeds/rss/agency-bfi-news-notices.xml",
-      "sha256": "10bf41dbbb04cba93f73afb40ab2b7cb2fa5282c94907e0f47a6d0911f0e36ee",
+      "sha256": "a22cb15f7efc638a67d689a5c0f2fcaab2b2b2336672d89a76ee9a1b9c424759",
       "bytes": 54365
     },
     {
       "path": "feeds/rss/agency-bureau-insurance-bulletins.xml",
-      "sha256": "e80e595ba783c4ee3ac8b10e401b60c90e5d97d829250690bcb29ce32486b7f8",
+      "sha256": "5ba292ed38f1f2e3705687a267e10e76a989fbd02b2c2a7b1e74ee920ec3f281",
       "bytes": 54836
     },
     {
       "path": "feeds/rss/agency-dacf-newsroom.xml",
-      "sha256": "458d35e6cb6a00a4b5fc92c06845a9064fc219357fcb1d70c506a218f6a141a8",
+      "sha256": "e7b83042699384427c16bac8fc0d0249412c310d0a257455f37a1613f6a40931",
       "bytes": 78736
     },
     {
       "path": "feeds/rss/agency-dep-news.xml",
-      "sha256": "01a084bb74a77204bd7b19720eaef58717d7b9fe2bb67f142ba72b1c8147bcdd",
+      "sha256": "2014c4996d85ce9a0b2cd859da58193628ad8b948723735b156ba0871dd30660",
       "bytes": 86762
     },
     {
       "path": "feeds/rss/agency-dhhs-news.xml",
-      "sha256": "33db3fc33dcb6f3cd17a815c0d77b9fbc7e033c8c2ccd7162594de5ff50c5661",
+      "sha256": "e9a07cc4315404ee9b32510ac5a743ec1092a50169fc733e28e2633fd79dafa7",
       "bytes": 47502
     },
     {
       "path": "feeds/rss/agency-ethics-commission.xml",
-      "sha256": "445d82b9a49ce5ca8c7d379337bee3d9569e1064f5ec273e2ddfa68b2134600a",
+      "sha256": "632d428322f7204961644e657d84e301b400a0a8ffd0e960fdd90c4b5d506031",
       "bytes": 16586
     },
     {
       "path": "feeds/rss/agency-labor-news.xml",
-      "sha256": "449ee2d065b0bdd352240387297ab22460d6efe3d111dc30ba2f0e2c6b693e37",
+      "sha256": "aa65c6caf95996a3172a16a97425b9a56532dd69b325dafd92f80cdbd5c1a084",
       "bytes": 210265
     },
     {
       "path": "feeds/rss/agency-mainecare-bulletins.xml",
-      "sha256": "b4aaa31eeb1350847f0770bda947796f8bef9257dbf74d447e1a9ded46ad0939",
+      "sha256": "a23a6f4bd850ba9bdd72915e93bdcfd853eded4414c774c62069385ea1ec3012",
       "bytes": 371421
     },
     {
       "path": "feeds/rss/agency-pfr-press-releases.xml",
-      "sha256": "74b65aa615e91bbf0c25f3a1a120941eec76c0492b035646b2e1cf9d5ad7b2ae",
+      "sha256": "4bd9136bce3d150fed5d1023c20f42f6e7e4f58293a44e7a753b6175dc05a747",
       "bytes": 30941
     },
     {
       "path": "feeds/rss/agency-puc-news.xml",
-      "sha256": "4d8355263af73b3b66b5fda1a6837bb3f51b582e2184380d66bed47d50421397",
+      "sha256": "fe9ae036f839b51e91da6086c1e98efdbbafdf8c26dd34f7e25d50996e3f292e",
       "bytes": 5155
     },
     {
       "path": "feeds/rss/agency-real-estate-commission.xml",
-      "sha256": "53ae67d31ec95a29c366f0f6517c4367ee29d75d02924e97d653543667eae314",
+      "sha256": "431bb064354677e83b430a69417002bdddfc7d0d4a4d983e2a110f10e90940d4",
       "bytes": 21234
     },
     {
       "path": "feeds/rss/all.xml",
-      "sha256": "e3761315acebb4b6572af2d907b6eaeb8f523a65f71224ba943a11c8d8d806e8",
-      "bytes": 270743
+      "sha256": "9bcea940e3e9efda52e97ba5bc173e9ef0f42869deebd940057c5b393bbafe9a",
+      "bytes": 270786
     },
     {
       "path": "feeds/rss/bob-bar-rule-amendments.xml",
@@ -2804,7 +2804,7 @@
     },
     {
       "path": "feeds/rss/category-federal-maine-related.xml",
-      "sha256": "b80c1569c6835affb8b26a819e1f73c31eb5d8743496c8555e316a9a9a93bf30",
+      "sha256": "ff7e0737f87a451d63039908a103d8eac862498995bf89050aa29cf8255dcedb",
       "bytes": 106615
     },
     {
@@ -2849,7 +2849,7 @@
     },
     {
       "path": "feeds/rss/category-maine-legislature.xml",
-      "sha256": "94722f0c1d4c00565b75b47b0816024e23f8e3c784e1bf9509af644e657677ff",
+      "sha256": "11dfbca786e4972dc8a6742f661513d11a0dc13f5eefccace057067a6db539c7",
       "bytes": 8245
     },
     {
@@ -2874,8 +2874,8 @@
     },
     {
       "path": "feeds/rss/category-registries-of-deeds.xml",
-      "sha256": "294c6f305feeae5af47baaeafb68f5ac3266612630fc4ad4c5337e71ddff676b",
-      "bytes": 54202
+      "sha256": "3b7d099778d662337cbf0b8e1fcffbc18cd5b9fcb21373eba0a75376b1a3606e",
+      "bytes": 54245
     },
     {
       "path": "feeds/rss/daily-digest.xml",
@@ -2954,8 +2954,8 @@
     },
     {
       "path": "feeds/rss/fed-meb-cmecf-entries.xml",
-      "sha256": "d9d2a5961de8fa737770e98986f2202cb67fefd6b5bd4bf4026d9ceec1c8e49e",
-      "bytes": 34421
+      "sha256": "a62d3d8d0798654e0f12d2ce6bd27848cf1b91c50f55716824d958cdb8485d61",
+      "bytes": 34560
     },
     {
       "path": "feeds/rss/fed-meb-local-rules.xml",
@@ -2994,17 +2994,17 @@
     },
     {
       "path": "feeds/rss/fed-register-maine-proposed.xml",
-      "sha256": "2dc62fb9af1911dfa2b19b4794922c2011798547ae385a12ea9ede6fd25ab70d",
+      "sha256": "865a8426244d38c6caa93406ffd8ac7e6ed3b25d02486851e4c77db17bcbd491",
       "bytes": 50622
     },
     {
       "path": "feeds/rss/fed-register-maine-rules.xml",
-      "sha256": "ab82fac6627391f148df2c91a94f8da7dad2c92bd09f37fb3516012c08526694",
+      "sha256": "e732d58373918216b052d40d34ae51a7c79e260270258a9159f5f817ba2aa7d4",
       "bytes": 66349
     },
     {
       "path": "feeds/rss/fed-register-maine.xml",
-      "sha256": "61212c5bd2eeb90f06341d3c73588f9e79a0ca452b6fcf270b93f20ec5db6f54",
+      "sha256": "8c9e9dad37d98b6c85ee92ef513c77a854ad3e0f7dc37ee61610612cd6ace32f",
       "bytes": 122348
     },
     {
@@ -3034,17 +3034,17 @@
     },
     {
       "path": "feeds/rss/gov-boards-commissions.xml",
-      "sha256": "6e5b441f412769c7f09b563b3725ea1f96b2cc9d7a6cffb3691f54e7e88ec4ef",
+      "sha256": "77f4514d3d91726a1dc40e70a6d2f409aae8057fe68791cbb3c7d5153d6a8c15",
       "bytes": 30515
     },
     {
       "path": "feeds/rss/gov-executive-orders.xml",
-      "sha256": "4d07f7309f4487fd8a4f17189cb1b5572fe75ac2bf9381b90f69d22ba3481dc1",
+      "sha256": "a7308a8c5ebe92d56366fb832109023742bdef279beeffdfb04ecc06fb571b22",
       "bytes": 192855
     },
     {
       "path": "feeds/rss/gov-press-releases.xml",
-      "sha256": "29653015ab4022bee2320f4d1ae94616963fea3ce989d5270ada1b19ec62ddc1",
+      "sha256": "72e5ce1594c1206afd1e9a9246c088e07a29e5e6b65ed90436eb227a46f28779",
       "bytes": 113661
     },
     {
@@ -3114,7 +3114,7 @@
     },
     {
       "path": "feeds/rss/leg-hearings-schedule.xml",
-      "sha256": "ed7a52d18743d2842cf688cde082ed0840decfaab553393518ca441509c5eb04",
+      "sha256": "1aaa4a3be87ad2cdbac33ee3e4033f106ab2d0557d2e26291338fe306abe72a7",
       "bytes": 2564
     },
     {
@@ -3134,37 +3134,37 @@
     },
     {
       "path": "feeds/rss/mbe-announcements.xml",
-      "sha256": "722403d06d6220e741ba3b75c28b34791f2c5e54768a64a1703c8546244ef48c",
+      "sha256": "0336c3f9e0e35e54c7619faae6fcadc97983bcafe60d37b3948fe56d7c1b9290",
       "bytes": 14207
     },
     {
       "path": "feeds/rss/mhrc-decisions.xml",
-      "sha256": "2962256f4b91fa7db0acecd7cc251545590455ac9f4cc7e464e98fa1a3cb8760",
+      "sha256": "ff2adf6bd766d76dacc7bfb752e458f93faedef70b2b3ec07c6992031b5a7b81",
       "bytes": 37688
     },
     {
       "path": "feeds/rss/mhrc-latest-news.xml",
-      "sha256": "af7aaa86874fbe6edd1cc28fcb0861c8d396ff2f7eca4ce63f88c3c08a851126",
+      "sha256": "07f800544ad4470102c48a1b7557d0283a57e0b8a0f17bca73717f03e1ac7830",
       "bytes": 61897
     },
     {
       "path": "feeds/rss/mhrc-rulemaking.xml",
-      "sha256": "66bc67c68536fd2f2c27568d408e70694c554951fdceda4dcf38f8f09495e07b",
+      "sha256": "396ae9643aa9a52d2a51e0855a195fb9e2043bac4ada7bba75a87859b44e1a44",
       "bytes": 4917
     },
     {
       "path": "feeds/rss/mrs-rules-bulletins.xml",
-      "sha256": "d4e174a6f9eaa31162d8f3cc78bcee55f1d3f936617f1308954084c6c5c4fc32",
+      "sha256": "126ebfe141907b56c957d0df6ae373e4731b4609a873cde3b02b65bc43809b1c",
       "bytes": 42534
     },
     {
       "path": "feeds/rss/mrs-tax-alerts.xml",
-      "sha256": "c8aac0c7e2c02957843638ebe2e90fd76c0622bab48211ea9a46919390e96844",
+      "sha256": "b4c48f9a26b8a86eb0d9bf6c7216d4e6fea39c954625dd7dfa8232025d72d6f5",
       "bytes": 5350
     },
     {
       "path": "feeds/rss/mrs-tax-forms.xml",
-      "sha256": "3b64751aab067f9fb1e5f111dc3a11657a0e5034d18500723400fe8345d7ee71",
+      "sha256": "4eff10b402e7d8dc729d6540ced1db7d0d58311772b2d129a1f5d024c0d230cf",
       "bytes": 2719
     },
     {
@@ -3174,8 +3174,8 @@
     },
     {
       "path": "feeds/rss/probate-aroostook.xml",
-      "sha256": "9b502c65aa808628428b07b7c5f96c2ead0bd887f827ecdf499b6ca4d2a1df0b",
-      "bytes": 2059
+      "sha256": "a61bcbd4061f4be5f4515b2b5578ced3dbb012dd23b564dba923f24b37cbf85a",
+      "bytes": 2193
     },
     {
       "path": "feeds/rss/probate-cumberland.xml",
@@ -3184,8 +3184,8 @@
     },
     {
       "path": "feeds/rss/probate-franklin.xml",
-      "sha256": "13740c2e35561053c478d6132f77c03499c3001a0f0ad40285795572498d8194",
-      "bytes": 14290
+      "sha256": "46847ec631fcee4388bad556b2d0c11f48f96e41786e839d4ac0e7733384a948",
+      "bytes": 14156
     },
     {
       "path": "feeds/rss/probate-hancock.xml",
@@ -3234,7 +3234,7 @@
     },
     {
       "path": "feeds/rss/probate-washington.xml",
-      "sha256": "b2cbd4c2d41adc5bcc451d00739e92fedc4482564c6cd129f9c4992d8dea1e6b",
+      "sha256": "d65f842bdee289bcfb3428e6fc97a6e9338d924f211d87f2059ec47001f40f05",
       "bytes": 1988
     },
     {
@@ -3249,8 +3249,8 @@
     },
     {
       "path": "feeds/rss/rod-aroostook.xml",
-      "sha256": "e3009bea9f788ad247db7d94d869c4cdebd5709b5e613cb997fcf6a08fbaa735",
-      "bytes": 2053
+      "sha256": "f1782467fc838b1cc8ac887067c882eb092e46ca0df32f750a2c8abc20acec51",
+      "bytes": 2187
     },
     {
       "path": "feeds/rss/rod-cumberland.xml",
@@ -3259,8 +3259,8 @@
     },
     {
       "path": "feeds/rss/rod-franklin.xml",
-      "sha256": "231bcc2d582174ed134ce1852f98e0c3b29573b06eba90c2385a6ef3b20c4422",
-      "bytes": 16454
+      "sha256": "93edbf18f4392a0b653edd655909ebd87b9d492f50d0267a5607cc4ee83f337f",
+      "bytes": 16320
     },
     {
       "path": "feeds/rss/rod-hancock.xml",
@@ -3304,18 +3304,18 @@
     },
     {
       "path": "feeds/rss/rod-washington.xml",
-      "sha256": "14de5e4d94982de45df884fa5ebff7bbf27821acb0f5370ce80a8d3ad9bdb9fa",
+      "sha256": "c57033700c8947a76dc911d66046f5330051d43fb0e0cc885c5513593f67a07c",
       "bytes": 1861
     },
     {
       "path": "feeds/rss/rod-york.xml",
-      "sha256": "bc9cfd57f5127684527dd14b7fe78dc107fcf30b560af4aa820e6ec37e7dee17",
-      "bytes": 10633
+      "sha256": "43dd28abe0513613c8510a4c0e29b382a45fa870d38960ca370afbac40b434b8",
+      "bytes": 10676
     },
     {
       "path": "feeds/rss/role-bankruptcy.xml",
-      "sha256": "9644d7f035d8549f6c5dea5b0538d64be1ab314e777eeeb45e839ac0a541ad6b",
-      "bytes": 68925
+      "sha256": "4718e32e800389aba9188daa618bf388d2ecf1050846bdbefb192bd9105e3892",
+      "bytes": 69064
     },
     {
       "path": "feeds/rss/role-business-corporate.xml",
@@ -3339,7 +3339,7 @@
     },
     {
       "path": "feeds/rss/role-employment-labor.xml",
-      "sha256": "f90ab5572659f9f794d663a0ae3bad6560070aba76fc6ee506d584c6969eea98",
+      "sha256": "e14ca32873ecf146b64d6f63396fff7367327784c91bde3bde53f9a2458acf2c",
       "bytes": 215595
     },
     {
@@ -3349,7 +3349,7 @@
     },
     {
       "path": "feeds/rss/role-estate-probate.xml",
-      "sha256": "c8da658e204a08313e5c84afcfcca369af63f80c4caf4521a990db684fd9f5c8",
+      "sha256": "d6c943e305d21a9767875094cba03f4a19191a8e9bea5b1a90b9929c3329fb15",
       "bytes": 127886
     },
     {
@@ -3379,57 +3379,57 @@
     },
     {
       "path": "feeds/rss/role-tax.xml",
-      "sha256": "a0a2d1709b6a90864e90e21a0a86fd77fcd8dd965ef07c792769569831eb23ea",
+      "sha256": "5b7b44eb17e9f689e4df7bb63545150e9809d659853ff735df379eebeda0791b",
       "bytes": 177342
     },
     {
       "path": "feeds/rss/sos-annual-report.xml",
-      "sha256": "ff961a236be8bb114627e1558e5a8b98da1df7af07628a36c2b7e4eec77dac59",
+      "sha256": "64ee9108b3e6d6b60b0f0737d1c19ccf8fc2c8373466195b88296427138f41a3",
       "bytes": 4320
     },
     {
       "path": "feeds/rss/sos-corporations.xml",
-      "sha256": "4fade5446c67322572e68eacec5e53319e7552a3c27720bf657a525edebef7a6",
+      "sha256": "2841b6694cf85eb8cefb07d00ab0487164b784a679c1da268fd3d0f3da18bd95",
       "bytes": 182919
     },
     {
       "path": "feeds/rss/sos-elections.xml",
-      "sha256": "802121d2a4813085841fde1c744c9024079463772d614e0eab8f2b15ce333ac9",
+      "sha256": "b7df2b9c4c283a57abc9f43d132102668fc2e6d50c93dc14a72f77b5929c62c1",
       "bytes": 120444
     },
     {
       "path": "feeds/rss/sos-notary-apostille.xml",
-      "sha256": "a03a471fe658bca4220d74f566c45a4ba8e2f713034a363b1180f319a71f9261",
+      "sha256": "b1674e973b0022473be248f28903d8f1b72ed9013b063358ffd6c33a56e1bd91",
       "bytes": 6011
     },
     {
       "path": "feeds/rss/sos-rulemaking.xml",
-      "sha256": "853799d7321bd216175dc342ca6c4c131881e2032db8e4740aab5239b4ec7ca6",
+      "sha256": "71aa0efa6721526729a00aabcd88f86ed4cbeb5859f6f2a4e5bf53350cfc45ce",
       "bytes": 21708
     },
     {
       "path": "feeds/rss/sos-ucc.xml",
-      "sha256": "854bf2d22c18829e22ad80bb39f261c6868c0ddaeb1103246a22b192b94fcebf",
+      "sha256": "fc09d49f72cc06e334575d31c957627740a7ce236ae1f8d52e986e455c15b5d4",
       "bytes": 6197
     },
     {
       "path": "feeds/rss/wcb-announcements.xml",
-      "sha256": "336093df45d6b4502327c739de87d91ed910970b73a1e0d712269d264faa8bfe",
+      "sha256": "0050331a0820388980b5ba66e3c6817e969ce3c0e9300034049b7003856be628",
       "bytes": 5352
     },
     {
       "path": "feeds/rss/wcb-appellate-decisions.xml",
-      "sha256": "b8050dc116d032d5d9dee153f43ee2e543da1ff3ec800c1b959459e7eb8728fe",
+      "sha256": "69cf160d8d6393d33c817c7fe177593ae66acae5b1465ee9f41e2daa211b2fc9",
       "bytes": 18118
     },
     {
       "path": "feeds/rss/wcb-rules-current.xml",
-      "sha256": "98544c6f1f289a649ba0d04aeca70fa39a4d71438be092a2e097a6c4fe65601f",
+      "sha256": "4355fd648c32e5a08f0f1e9cfe610fdcdbc35ac1d56477abf6aea0f3d1e18bec",
       "bytes": 1779
     },
     {
       "path": "index.html",
-      "sha256": "9832cab91ad3b2382b2cb8a373fd3f1aa2f405a3a130dc327b69ee2e41cf8da1",
+      "sha256": "ab9cd111ab756baa74309981dc2aeec49ba3a7a0a9e4684247813b0bfbe870ef",
       "bytes": 77329
     },
     {
@@ -3439,7 +3439,7 @@
     },
     {
       "path": "opml/maine-government-feeds.opml",
-      "sha256": "8053138d2891b0859f3e9281ae594a90de22a60590718c662765f4a6df979c14",
+      "sha256": "b62ca80e687377ae7c60155db6badcf23771f38a4c7f70e437903f6faf953a8e",
       "bytes": 40489
     },
     {
@@ -3454,8 +3454,8 @@
     },
     {
       "path": "status.html",
-      "sha256": "0304e4c1aff04e519a600c0d94f15248c6c53f579755215da40570f3597c5076",
-      "bytes": 58267
+      "sha256": "d4d20f507611d194b6a4c62f76ad8f77217753156d3d7776fd72c8101170d28b",
+      "bytes": 57389
     },
     {
       "path": "style.css",
