@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:79e01fffbedde1b6@fed-meb-cmecf-entries.maine-government-feeds
+DTSTAMP:20261228T165007Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:[Federal Maine-Related] 21-20294 Jeffrey N. Nawfel and Lesley P. N
+ awfel
+DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
+ nsent] 60\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98933
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98933
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:22d398104de52e95@fed-meb-cmecf-entries.maine-government-feeds
 DTSTAMP:20261224T224929Z
 DTSTART;VALUE=DATE:20261224
@@ -263,9 +275,8 @@ UID:74891049509a0aca@fed-meb-cmecf-entries.maine-government-feeds
 DTSTAMP:20261201T015434Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:[Federal Maine-Related] 26-02020 Ford v. Beliveau et al
-DESCRIPTION:Type: ap Office: 2 Chapter:  Trustee: Ford\, Edmond J. [Answer
-  to Complaint] (\n39\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?10
- 1755
+DESCRIPTION:Type: ap Office: 2 Chapter:  Trustee: Ford\, Edmond J. [Object
+ ion] (\n41\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
@@ -569,17 +580,6 @@ SUMMARY:[Federal Maine-Related] 26-02018 Donovan et al v. Ames et al
 DESCRIPTION:Type: ap Office: 2 Chapter:   [Answer to Counterclaim] (\n6\n)
  \nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101698
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101698
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e0ffa8ecea9f0ceb@fed-meb-cmecf-entries.maine-government-feeds
-DTSTAMP:20260824T185931Z
-DTSTART;VALUE=DATE:20261014
-SUMMARY:[Federal Maine-Related] 19-10476 Stacey Bouchard
-DESCRIPTION:Type: bk Office: 1 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
- nsent] 160\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?96864
-URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?96864
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

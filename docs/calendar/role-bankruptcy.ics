@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:79e01fffbedde1b6@role-bankruptcy.maine-government-feeds
+DTSTAMP:20261228T165007Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:[Curated Role Feeds] 21-20294 Jeffrey N. Nawfel and Lesley P. Nawf
+ el
+DESCRIPTION:Type: bk Office: 2 Chapter: 13 Trustee: Dudley\, Andrew M. [Co
+ nsent] 60\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98933
+URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98933
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fc3e16e529175fed@role-bankruptcy.maine-government-feeds
 DTSTAMP:20261219T050230Z
 DTSTART;VALUE=DATE:20261218
@@ -638,9 +650,8 @@ UID:74891049509a0aca@role-bankruptcy.maine-government-feeds
 DTSTAMP:20261201T015434Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:[Curated Role Feeds] 26-02020 Ford v. Beliveau et al
-DESCRIPTION:Type: ap Office: 2 Chapter:  Trustee: Ford\, Edmond J. [Answer
-  to Complaint] (\n39\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?10
- 1755
+DESCRIPTION:Type: ap Office: 2 Chapter:  Trustee: Ford\, Edmond J. [Object
+ ion] (\n41\n)\nhttps://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755
 URL:https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?101755
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
@@ -864,20 +875,6 @@ DESCRIPTION:MAINE SUPREME JUDICIAL COURT Reporter of Decisions \nDecision:
  e Trust. \n \n. . . The Declara\nhttps://www.courts.maine.gov/courts/sjc/l
  awcourt/2026/26me110.pdf
 URL:https://www.courts.maine.gov/courts/sjc/lawcourt/2026/26me110.pdf
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f47ecd12c760d852@role-bankruptcy.maine-government-feeds
-DTSTAMP:20261028T223315Z
-DTSTART;VALUE=DATE:20261028
-SUMMARY:[Curated Role Feeds] General Order regarding the bankruptcy notici
- ng center service disruption 26-02 dated 2026-10-28
-DESCRIPTION:File:\n20261028_ME_GO_26-02_BNC_Outage-1.pdf\nhttps://www.meb.
- uscourts.gov/content/general-order-regarding-bankruptcy-noticing-center-se
- rvice-disruption-26-02-dated-2026-10-28
-URL:https://www.meb.uscourts.gov/content/general-order-regarding-bankruptc
- y-noticing-center-service-disruption-26-02-dated-2026-10-28
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
