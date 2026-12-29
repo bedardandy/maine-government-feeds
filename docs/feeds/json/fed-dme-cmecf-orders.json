@@ -6,6 +6,60 @@
   "description": "The court's public CM/ECF RSS feed (verified live on the court's CourtInfo page): recent docket entries of type order/order-cr from the last 24 hours, free without a PACER login. Highest-frequency signal source for federal litigators. The upstream window is only 24 hours deep, so items rotate out quickly; the archive feed preserves them.",
   "items": [
     {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71407#d3e8555c02a1fc3a",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71407",
+      "title": "2:26-cv-00513 COLVIN v. GRACE BAILEY NAVIGATION COMPANY INC et al",
+      "content_text": "[Scheduling Order] (\n11\n)",
+      "date_published": "2026-12-28T19:29:18+00:00",
+      "_first_seen": "2026-12-29T01:49:43.215790+00:00",
+      "content_html": "[Scheduling Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113818686?caseid=71407&amp;de_seq_num=49\">11</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:26-cv-00513"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71531#f3f5473779807ad7",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71531",
+      "title": "1:26-cv-00550 JOHN DEERE CONSTRUCTION & FORESTRY COMPANY v. LJ BARTLETT LOGGING LLC et al",
+      "content_text": "[Order] (\n8\n)",
+      "date_published": "2026-12-28T18:49:43+00:00",
+      "_first_seen": "2026-12-29T01:49:43.215790+00:00",
+      "content_html": "[Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113818618?caseid=71531&amp;de_seq_num=39\">8</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00550"
+        ]
+      }
+    },
+    {
+      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68499#96200d626c688f24",
+      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68499",
+      "title": "2:25-cv-00356 CAREY v. TOWN OF RUMFORD",
+      "content_text": "[Order on Motion for Leave to File] (\n38\n)",
+      "date_published": "2026-12-28T16:55:16+00:00",
+      "_first_seen": "2026-12-29T01:49:43.215790+00:00",
+      "content_html": "[Order on Motion for Leave to File] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113818501?caseid=68499&amp;de_seq_num=186\">38</a>)",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court docket activity"
+      ],
+      "_meta": {
+        "docket": [
+          "2:25-cv-00356"
+        ]
+      }
+    },
+    {
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?65215#7a4e9ab88b639320",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?65215",
       "title": "2:24-cr-00012-1 USA v. MCCUTCHEON",
@@ -15,7 +69,8 @@
       "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -33,7 +88,8 @@
       "content_html": "[Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113818285?caseid=64931&amp;de_seq_num=94\">17</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -51,7 +107,9 @@
       "content_html": "[Order on Motion for Entry of Default]",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate",
+        "role:environmental-land-use"
       ],
       "_meta": {
         "docket": [
@@ -69,7 +127,8 @@
       "content_html": "[Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113818232?caseid=64922&amp;de_seq_num=114\">26</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -87,7 +146,8 @@
       "content_html": "[Order] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113818220?caseid=64924&amp;de_seq_num=142\">34</a>)",
       "tags": [
         "Federal Maine-Related",
-        "District Court docket activity"
+        "District Court docket activity",
+        "role:civil-litigation-appellate"
       ],
       "_meta": {
         "docket": [
@@ -293,10 +353,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71752#a490d95775f7a44c",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71752",
       "title": "1:26-mj-00353-1 USA v. NI",
-      "content_text": "[Order of Temporary Detention] (\n11\n)",
+      "content_text": "[Judgment - Petty Offense] (\n16\n)",
       "date_published": "2026-12-22T12:59:37+00:00",
       "_first_seen": "2026-12-22T13:55:19.572404+00:00",
-      "content_html": "[Order of Temporary Detention] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113816817?caseid=71752&amp;de_seq_num=57\">11</a>)",
+      "content_html": "[Judgment - Petty Offense] (<a href=\"https://ecf.med.uscourts.gov/doc1/09113818756?caseid=71752&amp;de_seq_num=71\">16</a>)",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -619,10 +679,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70868#374d7c9545cd28e6",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70868",
       "title": "2:26-cr-00076-1 USA v. HENDRICKSON",
-      "content_text": "[Order on Motion for Extension of Time to File Revocation Report]",
+      "content_text": "[Order on Motion to Reopen Detention Hearing]",
       "date_published": "2026-12-18T18:19:44+00:00",
       "_first_seen": "2026-12-18T21:55:56.308955+00:00",
-      "content_html": "[Order on Motion for Extension of Time to File Revocation Report]",
+      "content_html": "[Order on Motion to Reopen Detention Hearing]",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -898,63 +958,6 @@
       "_meta": {
         "docket": [
           "2:22-cr-00132"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?60743#fae16320edca8414",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?60743",
-      "title": "2:21-cr-00124-1 USA v. EDWARDS",
-      "content_text": "[Order on Petition on Supervised Release (Unsealed)]",
-      "date_published": "2026-12-17T15:41:24+00:00",
-      "_first_seen": "2026-12-17T22:03:04.773473+00:00",
-      "content_html": "[Order on Petition on Supervised Release (Unsealed)]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "2:21-cr-00124"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71459#d63e004127ea03a8",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?71459",
-      "title": "1:26-cv-00532 DAVENPORT v. MCKEE et al",
-      "content_text": "[Order on Motion to Dismiss]",
-      "date_published": "2026-12-17T15:28:22+00:00",
-      "_first_seen": "2026-12-17T22:03:04.773473+00:00",
-      "content_html": "[Order on Motion to Dismiss]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:26-cv-00532"
-        ]
-      }
-    },
-    {
-      "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?49199#bd4a4b01381fa6d1",
-      "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?49199",
-      "title": "1:15-cr-00162-1 USA v. DUNSTON",
-      "content_text": "[Order on Motion to Continue]",
-      "date_published": "2026-12-17T14:01:07+00:00",
-      "_first_seen": "2026-12-17T22:03:04.773473+00:00",
-      "content_html": "[Order on Motion to Continue]",
-      "tags": [
-        "Federal Maine-Related",
-        "District Court docket activity",
-        "role:civil-litigation-appellate"
-      ],
-      "_meta": {
-        "docket": [
-          "1:15-cr-00162"
         ]
       }
     }

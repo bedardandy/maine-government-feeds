@@ -25,6 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3c1c660efabe912b@role-securities-financial.maine-government-feeds
+DTSTAMP:20261223T225426Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
+DESCRIPTION:In the week ending December 19\, the advance figure for season
+ ally adjusted initial claims was 181\,000\, unchanged from the previous we
+ ek's unrevised level of 181\,000. The 4-week moving average was 184\,500\,
+  a decrease of 2\,500 from the previous week's unrevised average of 187\,0
+ 00.\nhttp://www.dol.gov/newsroom/releases/eta/eta20261223
+URL:http://www.dol.gov/newsroom/releases/eta/eta20261223
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f2009a78d55486ca@role-securities-financial.maine-government-feeds
 DTSTAMP:20261223T225426Z
 DTSTART;VALUE=DATE:20261223
@@ -60,20 +74,6 @@ DESCRIPTION:WASHINGTON – The U.S. Department of Labor’s Employee Benef
   home and earn more on the money they’re sav\nhttp://www.dol.gov/newsroo
  m/releases/ebsa/ebsa20261223
 URL:http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3c1c660efabe912b@role-securities-financial.maine-government-feeds
-DTSTAMP:20261223T225426Z
-DTSTART;VALUE=DATE:20261223
-SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
-DESCRIPTION:In the week ending December 19\, the advance figure for season
- ally adjusted initial claims was 181\,000\, unchanged from the previous we
- ek's unrevised level of 181\,000. The 4-week moving average was 184\,500\,
-  a decrease of 2\,500 from the previous week's unrevised average of 187\,0
- 00.\nhttp://www.dol.gov/newsroom/releases/eta/eta20261223
-URL:http://www.dol.gov/newsroom/releases/eta/eta20261223
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
