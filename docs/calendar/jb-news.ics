@@ -25,6 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:430fc64f8788d819@jb-news.maine-government-feeds
+DTSTAMP:20261229T233023Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:[Maine Judicial Branch] Page updated: Maine Judicial Branch News &
+  Announcements
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nRemoved
+ :\n  - Search\n  - By keywords (in title or article):\n  - By time period:
+ \n  - All\n  - Last 7 Days\n  - Last 14 days\n  - Last 30 days\n  - Last 6
+ 0 days\n  - Last 90 days\n  - By type:\n  - All\n  - Press Releases\n  - A
+ nnouncements\n  - Opportunities for Comment\n  - Invitations for Amicus Br
+ iefs\n  - Request for Proposals\nhttps://www.courts.maine.gov/news/index.h
+ tml
+URL:https://www.courts.maine.gov/news/index.html
+CATEGORIES:Maine Judicial Branch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5703aec16f5d5f42@jb-news.maine-government-feeds
 DTSTAMP:20261222T225924Z
 DTSTART;VALUE=DATE:20261222
@@ -1059,17 +1077,6 @@ SUMMARY:[Maine Judicial Branch] 8/26/2025: Tips for Attorneys Brochure Now
   Available
 DESCRIPTION:https://www.courts.maine.gov/news/article.html?id=13257476
 URL:https://www.courts.maine.gov/news/article.html?id=13257476
-CATEGORIES:Maine Judicial Branch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:54699f568c354429@jb-news.maine-government-feeds
-DTSTAMP:20260802T083530Z
-DTSTART;VALUE=DATE:20250822
-SUMMARY:[Maine Judicial Branch] 8/22/2025: Madawaska District Court Closin
- g on November 1\, 2025
-DESCRIPTION:https://www.courts.maine.gov/news/article.html?id=13256657
-URL:https://www.courts.maine.gov/news/article.html?id=13256657
 CATEGORIES:Maine Judicial Branch
 TRANSP:TRANSPARENT
 END:VEVENT

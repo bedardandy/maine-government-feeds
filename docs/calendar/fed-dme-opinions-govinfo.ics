@@ -25,6 +25,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:c689ad5ea6374292@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261229T233321Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:[Federal Maine-Related] 23-452 - MAINE PRESS ASSOCIATION et al v. 
+ MAINE COMMISSION ON GOVERNMENTAL ETHICS AND ELECTION PRACTICES et al
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_23-cv-00452/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_23-cv-00452/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a2475447f83161c@fed-dme-opinions-govinfo.maine-government-feeds
+DTSTAMP:20261229T233321Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:[Federal Maine-Related] 25-356 - CAREY v. TOWN OF RUMFORD
+DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
+ etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
+ \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00356/context
+URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00356/context
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:de19133155fe069d@fed-dme-opinions-govinfo.maine-government-feeds
 DTSTAMP:20261224T224925Z
 DTSTART;VALUE=DATE:20261224
@@ -620,32 +645,6 @@ DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
  etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
  \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00457/context
 URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00457/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b9bca374543282c2@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261119
-SUMMARY:[Federal Maine-Related] 26-278 - UNITED STATES DEPARTMENT OF AGRIC
- ULTURE v. DOUCETTE
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00278/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00278/context
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0d0439a5d825c600@fed-dme-opinions-govinfo.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261118
-SUMMARY:[Federal Maine-Related] 25-611 - FIORE et al v. TOWN OF OXFORD et 
- al
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00611/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-2_25-cv-00611/context
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -6,6 +6,18 @@
   "description": "General Judicial Branch newsroom — a date-prefixed list of announcement links (new courthouses, eCourts rollout, bar-exam and administrative news), broader than the eFiling-specific jb-efiling-notices and the closure-focused jb-court-alerts. Same 'ul.newslist li' structure as jb-efiling-notices. Titles carry an M/D/YYYY prefix, parsed as the publication date via date_from_title — the archive lists far more than 50 items, and without real dates the feed window churned.",
   "items": [
     {
+      "id": "https://www.courts.maine.gov/news/index.html#430fc64f8788d819",
+      "url": "https://www.courts.maine.gov/news/index.html",
+      "title": "Page updated: Maine Judicial Branch News & Announcements",
+      "content_text": "This page's content changed since the last check. Visit the page directly to review the update.\n\nWhat changed (text excerpt):\nRemoved:\n  - Search\n  - By keywords (in title or article):\n  - By time period:\n  - All\n  - Last 7 Days\n  - Last 14 days\n  - Last 30 days\n  - Last 60 days\n  - Last 90 days\n  - By type:\n  - All\n  - Press Releases\n  - Announcements\n  - Opportunities for Comment\n  - Invitations for Amicus Briefs\n  - Request for Proposals",
+      "date_published": "2026-12-29T23:30:23.116949+00:00",
+      "_first_seen": "2026-12-29T23:30:23.116949+00:00",
+      "tags": [
+        "Maine Judicial Branch",
+        "Judicial Branch news"
+      ]
+    },
+    {
       "id": "https://www.courts.maine.gov/news/article.html?id=13370235#5703aec16f5d5f42",
       "url": "https://www.courts.maine.gov/news/article.html?id=13370235",
       "title": "12/22/2026: SJC invites comments on proposed amendments to the Maine Rules of Probate Procedure regarding public access to and confidentiality of Probate Court records. Comments due by January 19, 2027.",
@@ -671,19 +683,6 @@
       "tags": [
         "Maine Judicial Branch",
         "Judicial Branch news"
-      ]
-    },
-    {
-      "id": "https://www.courts.maine.gov/news/article.html?id=13256657#54699f568c354429",
-      "url": "https://www.courts.maine.gov/news/article.html?id=13256657",
-      "title": "8/22/2025: Madawaska District Court Closing on November 1, 2025",
-      "content_text": "8/22/2025: Madawaska District Court Closing on November 1, 2025",
-      "date_published": "2025-08-22T00:00:00+00:00",
-      "_first_seen": "2026-08-02T08:35:30.161910+00:00",
-      "tags": [
-        "Maine Judicial Branch",
-        "Judicial Branch news",
-        "role:civil-litigation-appellate"
       ]
     }
   ]

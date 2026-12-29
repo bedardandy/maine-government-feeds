@@ -24,6 +24,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2c4dc4417942d273@role-environmental-land-use.maine-government-feeds
+DTSTAMP:20261229T233331Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:[Curated Role Feeds] 1:26-cv-00218 UNITED STATES DEPARTMENT OF AGR
+ ICULTURE v. JORDAN et al
+DESCRIPTION:[Order on Motion for Miscellaneous Relief 1]\nhttps://ecf.med.
+ uscourts.gov/cgi-bin/DktRpt.pl?70377
+URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?70377
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0f2e70faafad6adc@role-environmental-land-use.maine-government-feeds
 DTSTAMP:20261229T014950Z
 DTSTART;VALUE=DATE:20261228
@@ -799,19 +811,6 @@ DESCRIPTION:The Environmental Protection Agency (EPA) is proposing to appr
 URL:https://www.federalregister.gov/documents/2026/11/05/2026-22592/air-pl
  an-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-
  maintenance-im
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b9bca374543282c2@role-environmental-land-use.maine-government-feeds
-DTSTAMP:20261123T172601Z
-DTSTART;VALUE=DATE:20261119
-SUMMARY:[Curated Role Feeds] 26-278 - UNITED STATES DEPARTMENT OF AGRICULT
- URE v. DOUCETTE
-DESCRIPTION:Metadata download\nDescriptive Metadata (MODS)\nPreservation M
- etadata (PREMIS)\nAll Content and Metadata files\, including granules\nZIP
- \nhttps://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00278/context
-URL:https://www.govinfo.gov/app/details/USCOURTS-med-1_26-cv-00278/context
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
