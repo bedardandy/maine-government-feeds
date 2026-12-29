@@ -25,6 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:bacc265bd8225ecd@jb-rules-proposed.maine-government-feeds
+DTSTAMP:20261229T145525Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:[Maine Judicial Branch] Page updated: Maine Judicial Branch Propos
+ ed Rule Amendments
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nRemoved
+ :\n  - COURT ALERTS IN EFFECT.\n  - See Active Alerts\nhttps://www.courts.
+ maine.gov/rules/proposed.html
+URL:https://www.courts.maine.gov/rules/proposed.html
+CATEGORIES:Maine Judicial Branch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e4db80dafa5ae1db@jb-rules-proposed.maine-government-feeds
 DTSTAMP:20261223T055302Z
 DTSTART;VALUE=DATE:20261223

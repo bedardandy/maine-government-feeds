@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:014197ddaa999175@role-civil-litigation-appellate.maine-government-feeds
+DTSTAMP:20261229T145700Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:[Curated Role Feeds] Carey v. Town of Rumford
+DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE SETH T. CAREY\,
+  ) ) Plaintiff ) ) v. ) No. 2:25-cv-00356-SDN\nOriginal document\nhttps://
+ www.courtlistener.com/opinion/11456700/carey-v-town-of-rumford/
+URL:https://www.courtlistener.com/opinion/11456700/carey-v-town-of-rumford/
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d3e8555c02a1fc3a@role-civil-litigation-appellate.maine-government-feeds
 DTSTAMP:20261229T014943Z
 DTSTART;VALUE=DATE:20261228
@@ -654,20 +666,6 @@ SUMMARY:[Curated Role Feeds] 2:25-cv-00040 HERRICK v. SOCIAL SECURITY ADMI
 DESCRIPTION:[Order on Motion for Attorney Fees] (\n26\n)\nhttps://ecf.med.
  uscourts.gov/cgi-bin/DktRpt.pl?67318
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?67318
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:133b393297b28474@role-civil-litigation-appellate.maine-government-feeds
-DTSTAMP:20261219T050218Z
-DTSTART;VALUE=DATE:20261218
-SUMMARY:[Curated Role Feeds] 25-1627 President and Fellows of Harvard Coll
- ege v. United States Department of Homeland Security
-DESCRIPTION:[ Order ]\nOriginating Case Number:1:25-cv-11472-ADB\nDistrict
-  of Massachusetts\, Boston\n[\nPDF\n] [\nAdditional Case Information\n]\n[
-  Issued:12/18/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/files/opnfile
- s/25-1627O-01A.pdf
-URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1627O-01A.pdf
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
