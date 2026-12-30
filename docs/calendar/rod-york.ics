@@ -24,6 +24,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:173f1cb9426e9c5f@rod-york.maine-government-feeds
+DTSTAMP:20261230T061117Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:[Registries of Deeds] Page updated: York County Registry of Deeds
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + Dec 22\nRemoved:\n  - 6 days ago\nhttps://www.yorkcountymaine.gov/reg
+ istry-of-deeds
+URL:https://www.yorkcountymaine.gov/registry-of-deeds
+CATEGORIES:Registries of Deeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e94481ffcbac55ac@rod-york.maine-government-feeds
 DTSTAMP:20261228T164954Z
 DTSTART;VALUE=DATE:20261228
