@@ -25,6 +25,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:22b3431d915d3a27@leg-hearings-schedule.maine-government-feeds
+DTSTAMP:20261231T142419Z
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T100000
+SUMMARY:[Maine Legislature] Work Session: LD 1 (SP0008) — Appropriations
+  and Financial Affairs — Mon Jan 4\, 2027 9:00 AM
+DESCRIPTION:An Act to Provide Emergency Heating Relief\nLocation: State Ho
+ use\, Room 228\nCommittee: Appropriations and Financial Affairs\nSponsor: 
+ President Matthea Daughtry of Cumberland\nhttps://legislature.maine.gov/bi
+ lls/display_ps.asp?paper=SP0008&snum=133
+URL:https://legislature.maine.gov/bills/display_ps.asp?paper=SP0008&snum=1
+ 33
+CATEGORIES:Maine Legislature
+LOCATION:State House\, Room 228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12c38f3fe334abb7@leg-hearings-schedule.maine-government-feeds
 DTSTAMP:20261223T133835Z
 DTSTART;TZID=America/New_York:20261230T120000

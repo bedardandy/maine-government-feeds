@@ -6,6 +6,34 @@
   "description": "Every item from every monitored source in one feed, newest first. Items carry category tags for filtering/routing.",
   "items": [
     {
+      "id": "https://legislature.maine.gov/bills/display_ps.asp?paper=SP0008&snum=133#22b3431d915d3a27",
+      "url": "https://legislature.maine.gov/bills/display_ps.asp?paper=SP0008&snum=133",
+      "title": "Work Session: LD 1 (SP0008) — Appropriations and Financial Affairs — Mon Jan 4, 2027 9:00 AM — Maine Legislature Public Hearings & Work Sessions (structured schedule)",
+      "content_text": "An Act to Provide Emergency Heating Relief\nLocation: State House, Room 228\nCommittee: Appropriations and Financial Affairs\nSponsor: President Matthea Daughtry of Cumberland",
+      "date_published": "2027-01-04T09:00:00+00:00",
+      "_first_seen": "2026-12-31T14:24:19.402597+00:00",
+      "tags": [
+        "Maine Legislature",
+        "Committee notices"
+      ],
+      "_meta": {
+        "ld": 1
+      }
+    },
+    {
+      "id": "https://www.federalregister.gov/documents/2027/01/04/2026-26671/temporary-protected-status-ukraine-#acd08ae4e0daa28c",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26671/temporary-protected-status-ukraine-",
+      "title": "Temporary Protected Status: Ukraine — Federal Register — Public Inspection Documents Matching 'Maine'",
+      "content_text": "FR DOC #: 2026-26671; Publication Date: 2027-01-04; 166 KB; 22 pages",
+      "date_published": "2026-12-31T13:45:00+00:00",
+      "_first_seen": "2026-12-31T14:25:48.918601+00:00",
+      "content_html": "FR DOC #: 2026-26671; Publication Date: 2027-01-04; 166 KB; 22 pages",
+      "tags": [
+        "Federal Maine-Related",
+        "Federal Register Maine-related saved search"
+      ]
+    },
+    {
       "id": "https://www.mebaroverseers.org/#578969c9ee9bcb0d",
       "url": "https://www.mebaroverseers.org/",
       "title": "Page updated: Maine Board of Overseers of the Bar — General News — Maine Board of Overseers of the Bar — General News",
@@ -14,7 +42,9 @@
       "_first_seen": "2026-12-31T06:12:29.027939+00:00",
       "tags": [
         "Maine Attorney Regulation",
-        "General news/announcements"
+        "General news/announcements",
+        "role:professional-responsibility",
+        "role:business-corporate"
       ]
     },
     {
@@ -26,7 +56,9 @@
       "_first_seen": "2026-12-31T06:08:32.468473+00:00",
       "tags": [
         "Maine Judicial Branch",
-        "Jury/court closure notices"
+        "Jury/court closure notices",
+        "role:civil-litigation-appellate",
+        "role:estate-probate"
       ]
     },
     {
@@ -124,10 +156,10 @@
       "id": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68196#c9a623b837f2a167",
       "url": "https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68196",
       "title": "1:25-cv-00258 UNITED STATES DEPARTMENT OF AGRICULTURE v. DEROCHE et al — U.S. District Court, District of Maine — CM/ECF Docket Entries (public RSS)",
-      "content_text": "[Order on Motion to Reopen Case]",
+      "content_text": "[Order on Motion to Extend Time]",
       "date_published": "2026-12-30T17:09:33+00:00",
       "_first_seen": "2026-12-30T23:35:15.152979+00:00",
-      "content_html": "[Order on Motion to Reopen Case]",
+      "content_html": "[Order on Motion to Extend Time]",
       "tags": [
         "Federal Maine-Related",
         "District Court docket activity",
@@ -275,6 +307,24 @@
       ]
     },
     {
+      "id": "https://www.courtlistener.com/opinion/11458695/thompson-v-somerset-county-jail/#43b374d0c8944b14",
+      "url": "https://www.courtlistener.com/opinion/11458695/thompson-v-somerset-county-jail/",
+      "title": "Thompson v. Somerset County Jail — U.S. District Court, District of Maine — Opinions",
+      "content_text": "UNITED STATES DISTRICT COURT DISTRICT OF MAINE KEITH D. THOMPSON, ) ) Plaintiff, ) ) v. ) 1:26-cv-00567-JAW\nOriginal document",
+      "date_published": "2026-12-30T08:00:00+00:00",
+      "_first_seen": "2026-12-31T14:25:33.413615+00:00",
+      "content_html": "<p>UNITED STATES DISTRICT COURT DISTRICT OF MAINE KEITH D. THOMPSON, ) ) Plaintiff, ) ) v. ) 1:26-cv-00567-JAW</p><br/>\n<a href=\"/opinion/11458695/thompson-v-somerset-county-jail/\">Original document</a>",
+      "tags": [
+        "Federal Maine-Related",
+        "District Court opinions"
+      ],
+      "_meta": {
+        "docket": [
+          "1:26-cv-00567-JAW"
+        ]
+      }
+    },
+    {
       "id": "https://kennebec.gov/probate/#f387039831bdf21b",
       "url": "https://kennebec.gov/probate/",
       "title": "Page updated: Kennebec County Probate Court — Kennebec County Probate Court",
@@ -376,7 +426,7 @@
       "content_text": "Type: bk Office: 1 Chapter: 7 Trustee: Hull, Nathaniel R. [Objection] (\n20\n)",
       "date_published": "2026-12-29T22:23:18+00:00",
       "_first_seen": "2026-12-29T23:33:32.380533+00:00",
-      "content_html": "Type: bk Office: 1 Chapter: 7 Trustee: Hull, Nathaniel R. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005647734?caseid=101960&amp;pdf_header=&amp;de_seq_num=95\">20</a>)",
+      "content_html": "Type: bk Office: 1 Chapter: 7 Trustee: Hull, Nathaniel R. [Objection] (<a href=\"https://ecf.meb.uscourts.gov/doc1/09005647734?pdf_header=&amp;caseid=101960&amp;de_seq_num=95\">20</a>)",
       "tags": [
         "Federal Maine-Related",
         "Bankruptcy Court docket activity",
@@ -3364,53 +3414,6 @@
       "_meta": {
         "docket": [
           "26-20094"
-        ]
-      }
-    },
-    {
-      "id": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested#0dc1d39ef7d6d2c8",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election — U.S. Securities and Exchange Commission — Press Releases",
-      "content_text": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
-      "date_published": "2026-12-16T14:30:24+00:00",
-      "_first_seen": "2026-12-16T17:08:13.099066+00:00",
-      "content_html": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
-      "tags": [
-        "Federal Practice Areas",
-        "Securities",
-        "role:securities-financial",
-        "role:business-corporate"
-      ]
-    },
-    {
-      "id": "https://www.federalregister.gov/documents/2026/12/17/2026-25663/response-to-public-comments-united-states-et-al-v-cal-maine-foods-inc-et-al-#dd1ba5f99673de9e",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25663/response-to-public-comments-united-states-et-al-v-cal-maine-foods-inc-et-al-",
-      "title": "Response to Public Comments: United States et al. v. Cal-Maine Foods, Inc. et al. — Federal Register — Public Inspection Documents Matching 'Maine'",
-      "content_text": "FR DOC #: 2026-25663; Publication Date: 2026-12-17; 129 KB; 18 pages",
-      "date_published": "2026-12-16T13:45:00+00:00",
-      "_first_seen": "2026-12-16T17:08:11.328973+00:00",
-      "content_html": "FR DOC #: 2026-25663; Publication Date: 2026-12-17; 129 KB; 18 pages",
-      "tags": [
-        "Federal Maine-Related",
-        "Federal Register Maine-related saved search"
-      ]
-    },
-    {
-      "id": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98853#0d883b6bf37ac360",
-      "url": "https://ecf.meb.uscourts.gov/cgi-bin/DktRpt.pl?98853",
-      "title": "21-20239 Jeremy B. LaRose — U.S. Bankruptcy Court, District of Maine — CM/ECF Docket Entries (public RSS)",
-      "content_text": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 37",
-      "date_published": "2026-12-16T13:27:09+00:00",
-      "_first_seen": "2026-12-16T17:08:02.623391+00:00",
-      "content_html": "Type: bk Office: 2 Chapter: 13 Trustee: Dudley, Andrew M. [Consent] 37",
-      "tags": [
-        "Federal Maine-Related",
-        "Bankruptcy Court docket activity",
-        "role:bankruptcy"
-      ],
-      "_meta": {
-        "docket": [
-          "21-20239"
         ]
       }
     }

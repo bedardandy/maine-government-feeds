@@ -25,6 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:43b374d0c8944b14@role-civil-litigation-appellate.maine-government-feeds
+DTSTAMP:20261231T142533Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:[Curated Role Feeds] Thompson v. Somerset County Jail
+DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE KEITH D. THOMPS
+ ON\, ) ) Plaintiff\, ) ) v. ) 1:26-cv-00567-JAW\nOriginal document\nhttps:
+ //www.courtlistener.com/opinion/11458695/thompson-v-somerset-county-jail/
+URL:https://www.courtlistener.com/opinion/11458695/thompson-v-somerset-cou
+ nty-jail/
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:120e8f07f845362e@role-civil-litigation-appellate.maine-government-feeds
 DTSTAMP:20261231T060832Z
 DTSTART;VALUE=DATE:20261231
@@ -106,7 +119,7 @@ DTSTAMP:20261230T233515Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:[Curated Role Feeds] 1:25-cv-00258 UNITED STATES DEPARTMENT OF AGR
  ICULTURE v. DEROCHE et al
-DESCRIPTION:[Order on Motion to Reopen Case]\nhttps://ecf.med.uscourts.gov
+DESCRIPTION:[Order on Motion to Extend Time]\nhttps://ecf.med.uscourts.gov
  /cgi-bin/DktRpt.pl?68196
 URL:https://ecf.med.uscourts.gov/cgi-bin/DktRpt.pl?68196
 CATEGORIES:Curated Role Feeds
@@ -733,19 +746,6 @@ DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE FREDERICK EPPIC
  em-inc/
 URL:https://www.courtlistener.com/opinion/11452843/eppich-v-fedex-ground-p
  ackage-system-inc/
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4b00cd65ece8f6d2@role-civil-litigation-appellate.maine-government-feeds
-DTSTAMP:20261222T230047Z
-DTSTART;VALUE=DATE:20261222
-SUMMARY:[Curated Role Feeds] 25-1155 Gracia Gracia v. FOMB
-DESCRIPTION:[ Published ]\nOriginating Case Number:3:17-bk-03283-LTS\nDist
- rict Court of Puerto Rico\, San Juan\n[\nPDF\n] [\nAdditional Case Informa
- tion\n]\n[ Issued:12/22/2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/fil
- es/opnfiles/25-1155P-01A.pdf
-URL:https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-1155P-01A.pdf
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

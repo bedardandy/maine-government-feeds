@@ -25,6 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:43b374d0c8944b14@fed-dme-opinions.maine-government-feeds
+DTSTAMP:20261231T142533Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:[Federal Maine-Related] Thompson v. Somerset County Jail
+DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE KEITH D. THOMPS
+ ON\, ) ) Plaintiff\, ) ) v. ) 1:26-cv-00567-JAW\nOriginal document\nhttps:
+ //www.courtlistener.com/opinion/11458695/thompson-v-somerset-county-jail/
+URL:https://www.courtlistener.com/opinion/11458695/thompson-v-somerset-cou
+ nty-jail/
+CATEGORIES:Federal Maine-Related
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:014197ddaa999175@fed-dme-opinions.maine-government-feeds
 DTSTAMP:20261229T145700Z
 DTSTART;VALUE=DATE:20261228
@@ -724,21 +737,6 @@ DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE UNITED STATES D
  culture-v-robert-g-doucette-jr-td/
 URL:https://www.courtlistener.com/opinion/11065911/united-states-departmen
  t-of-agriculture-v-robert-g-doucette-jr-td/
-CATEGORIES:Federal Maine-Related
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3770b0fab985e37a@fed-dme-opinions.maine-government-feeds
-DTSTAMP:20261123T172555Z
-DTSTART;VALUE=DATE:20261117
-SUMMARY:[Federal Maine-Related] Philip A. Fiore and Kayla B. Fogg v. Town 
- of Oxford et al.
-DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE PHILIP A. FIORE
-  and ) KAYLA B. FOGG\, ) ) Plaintiffs ) )\nOriginal document\nhttps://www.
- courtlistener.com/opinion/11064435/philip-a-fiore-and-kayla-b-fogg-v-town-
- of-oxford-et-al/
-URL:https://www.courtlistener.com/opinion/11064435/philip-a-fiore-and-kayl
- a-b-fogg-v-town-of-oxford-et-al/
 CATEGORIES:Federal Maine-Related
 TRANSP:TRANSPARENT
 END:VEVENT
