@@ -24,6 +24,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:60cc344d3d622abd@role-estate-probate.maine-government-feeds
+DTSTAMP:20261231T233440Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:[Curated Role Feeds] Page updated: Aroostook County Probate Court
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nRemoved
+ :\n  - EARLY OFFICE CLOSURE - All Administrative offices will be closing a
+ t 2pm on Wednesday\, November 25th.\n  - RFP NOTICE - RFP for Heating Fuel
+  is now open. See\n  - Bids & Proposals\n  - for complete details.\nhttps:
+ //aroostook.me.us/departments/probate/
+URL:https://aroostook.me.us/departments/probate/
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:120e8f07f845362e@role-estate-probate.maine-government-feeds
 DTSTAMP:20261231T060832Z
 DTSTART;VALUE=DATE:20261231
@@ -1411,21 +1426,6 @@ DESCRIPTION:We\, the U.S. Fish and Wildlife Service (Service)\, announce 9
  lants-90-day-findings-for-14-species
 URL:https://www.federalregister.gov/documents/2026/12/08/2026-24825/endang
  ered-and-threatened-wildlife-and-plants-90-day-findings-for-14-species
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c94f5b7245ba8aae@role-estate-probate.maine-government-feeds
-DTSTAMP:20261208T181356Z
-DTSTART;VALUE=DATE:20261207
-SUMMARY:[Curated Role Feeds] John Doe v. Sara Smith\; Maine Trust for Loca
- l News\, L3C\, d/b/a Portland Press Herald/Maine Sunday Telegram
-DESCRIPTION:UNITED STATES DISTRICT COURT DISTRICT OF MAINE JOHN DOE\, ) ) 
- Plaintiff\, ) ) v. ) No. 2:23-cv-00423-JAW\nOriginal document\nhttps://www
- .courtlistener.com/opinion/11396363/john-doe-v-sara-smith-maine-trust-for-
- local-news-l3c-dba-portland/
-URL:https://www.courtlistener.com/opinion/11396363/john-doe-v-sara-smith-m
- aine-trust-for-local-news-l3c-dba-portland/
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

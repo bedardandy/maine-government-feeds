@@ -25,6 +25,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:559dc4f204006dd9@role-securities-financial.maine-government-feeds
+DTSTAMP:20261231T233205Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:[Curated Role Feeds] Unemployment Insurance Weekly Claims Report
+DESCRIPTION:In the week ending December 26\, the advance figure for season
+ ally adjusted initial claims was 188\,000\, an increase of 6\,000 from the
+  previous week's revised level. The previous week's level was revised up b
+ y 1\,000 from 181\,000 to 182\,000. The 4-week moving average was 186\,250
+ \, an increase of 1\,750 from the previous week's unrevised average of 184
+ \,500.\nhttp://www.dol.gov/newsroom/releases/eta/eta20261231
+URL:http://www.dol.gov/newsroom/releases/eta/eta20261231
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e3b293de5bee8d77@role-securities-financial.maine-government-feeds
 DTSTAMP:20261229T233331Z
 DTSTART;VALUE=DATE:20261229
@@ -1003,19 +1018,6 @@ DESCRIPTION:The Department of Health and Human Services (HHS or "Departmen
 URL:https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-
  privacy-rule-changes-to-support-coordinated-care-and-individual-engagement
  -and-reduce
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a467fdb3f2f82ea2@role-securities-financial.maine-government-feeds
-DTSTAMP:20261123T172608Z
-DTSTART;VALUE=DATE:20261104
-SUMMARY:[Curated Role Feeds] Case: 25-1570\, Slim v Life Insurance Company
-  of North America
-DESCRIPTION:[Argued: 11-04-2026 ]\nhttps://www.ca1.uscourts.gov/sites/ca1/
- files/oralargs/25-1570_20261104.mp3
-URL:https://www.ca1.uscourts.gov/sites/ca1/files/oralargs/25-1570_20261104
- .mp3
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT
