@@ -24,6 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1d8c9a4213c9d807@role-real-estate-title.maine-government-feeds
+DTSTAMP:20270101T064432Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:[Curated Role Feeds] Page updated: Kennebec County Registry of Dee
+ ds
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + ©\n  + Kennebec County\nRemoved:\n  - © 2026 Kennebec County\nhttps
+ ://kennebec.gov/deeds/
+URL:https://kennebec.gov/deeds/
+CATEGORIES:Curated Role Feeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:173f1cb9426e9c5f@role-real-estate-title.maine-government-feeds
 DTSTAMP:20261230T061117Z
 DTSTART;VALUE=DATE:20261230
@@ -1165,20 +1179,6 @@ DESCRIPTION:This page's content changed since the last check. Visit the pa
  e/news-publications
 URL:https://www.maine.gov/pfr/professionallicensing/professions/real-estat
  e-commission/home/news-publications
-CATEGORIES:Curated Role Feeds
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:348568ddbcaa4775@role-real-estate-title.maine-government-feeds
-DTSTAMP:20261010T122710Z
-DTSTART;VALUE=DATE:20261010
-SUMMARY:[Curated Role Feeds] Page updated: Somerset County Registry of Dee
- ds
-DESCRIPTION:This page's content changed since the last check. Visit the pa
- ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
- n  + Email Somerset County\nRemoved:\n  - Email:\n  - info@somersetcounty-
- me.org\nhttps://somersetcounty-me.org/registry-of-deeds/
-URL:https://somersetcounty-me.org/registry-of-deeds/
 CATEGORIES:Curated Role Feeds
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -24,6 +24,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1d8c9a4213c9d807@rod-kennebec.maine-government-feeds
+DTSTAMP:20270101T064432Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:[Registries of Deeds] Page updated: Kennebec County Registry of De
+ eds
+DESCRIPTION:This page's content changed since the last check. Visit the pa
+ ge directly to review the update.\n\nWhat changed (text excerpt):\nAdded:\
+ n  + ©\n  + Kennebec County\nRemoved:\n  - © 2026 Kennebec County\nhttps
+ ://kennebec.gov/deeds/
+URL:https://kennebec.gov/deeds/
+CATEGORIES:Registries of Deeds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:41b15eb5050f1ce8@rod-kennebec.maine-government-feeds
 DTSTAMP:20261230T061113Z
 DTSTART;VALUE=DATE:20261230
